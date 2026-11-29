@@ -3,7 +3,7 @@ A few percentage points can separate vision-language-action policies on LIBERO, 
 We pair runs from \NPairs{} LIBERO-Spatial initial states for two OpenVLA checkpoints, testing individual preprocessing steps and preregistered meaningless changes (shams), including one-level pixel noise.
 An identical OpenVLA-7B rerun flips \SevRerunFlips{} of \NPairs{} outcomes, whereas tiny sham perturbations alone flip \ShamSevFlipsMin{} to \ShamSevFlipsMax{}, about as many as disabling JPEG compression (\SevJpegFlips{} flips) or switching to bilinear resizing (\SevBilFlips{} flips): \ShamSevRatioPct{}\% of the steps' flips above the rerun floor.
 \ObjAbstract{}
-On LIBERO-Spatial, gains offset losses, leaving OpenVLA-7B's success rate nearly unchanged, while near-ceiling OpenVLA-OFT flips \OftFlipsMin{} to \OftFlipsMax{} episodes per step.
+On LIBERO-Spatial, gains offset losses, leaving OpenVLA-7B's success rate nearly unchanged, while near-ceiling OpenVLA-OFT flips only \OftFlipsMin{} to \OftFlipsMax{} episodes per step.
 We release per-episode logs, evaluation code, and analysis scripts.
 We recommend reporting flip counts from size-matched shams alongside success-rate gaps.
 \end{abstract}
