@@ -1,10 +1,11 @@
 \begin{abstract}
-A few percentage points can separate vision-language-action policies on LIBERO, yet evaluators can resize or crop images differently without warning.
-We paired runs from the same \NPairs{} LIBERO-Spatial initial states for two OpenVLA checkpoints, testing individual preprocessing changes and preregistered sham controls, including one-level pixel noise.
-An identical rerun flipped \SevRerunFlips{} of \NPairs{} OpenVLA-7B outcomes versus \ShamSevFlipsMin{} to \ShamSevFlipsMax{} per sham, and the mean sham count above that baseline was \ShamSevRatioPct{}\% of the corresponding mean for JPEG removal and bilinear resizing.
+A few percentage points can separate vision-language-action policies on LIBERO, yet JPEG compression, resizing, and cropping vary silently across evaluation pipelines.
+We paired runs from \NPairs{} LIBERO-Spatial initial states for two OpenVLA checkpoints, testing individual preprocessing steps and preregistered shams, including one-level pixel noise.
+An identical OpenVLA-7B rerun flipped \SevRerunFlips{} of \NPairs{} outcomes, whereas tiny sham perturbations alone flipped \ShamSevFlipsMin{}--\ShamSevFlipsMax{}, nearly as many as disabling JPEG compression (\SevJpegFlips{} flips) or switching to bilinear resizing (\SevBilFlips{} flips).
 \ObjAbstract{}
-On LIBERO-Spatial, gains largely offset losses for OpenVLA-7B, while OpenVLA-OFT, near-perfect at baseline, showed fewer flips.
-We release per-episode logs, evaluation code, and analysis scripts and recommend reporting flips under size-matched shams alongside success-rate gaps.
+On LIBERO-Spatial, gains offset losses, leaving OpenVLA-7B's success rate nearly unchanged, while near-ceiling OpenVLA-OFT flipped \OftFlipsMin{}--\OftFlipsMax{} episodes per step.
+We release per-episode logs, evaluation code, and analysis scripts.
+We recommend reporting flip counts from size-matched shams alongside success-rate gaps.
 \end{abstract}
 
 \begin{indexterms}
