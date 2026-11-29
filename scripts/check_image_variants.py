@@ -1,14 +1,15 @@
 """Check the image-variant code against the official image step before any variant cell runs.
 
-On a real LIBERO-Spatial frame (task 0, initial state 0), rendered at 256x256:
+On a real frame of the suite (default LIBERO-Spatial; task 0, initial state 0), rendered at 256x256:
   - ip.resize_with_jpeg(..., "lanczos3") must equal the official resize of the evaluation code given (pixel-identical);
   - ip.resize_with_jpeg(..., "bilinear") must differ from it (the variant changes the input);
   - ip.resize_with_jpeg(..., "lanczos3", quality=94) must differ from it (the JPEG-quality sham control);
 and for render224 the env must return 224x224 camera images. The noise sham control is checked on the official
 224x224 input: every value moves by exactly one level, the same key gives the same noise (and the digest fixed in
 this file, so every machine draws the same noise), another key gives other noise, and the processor wrapper passes
-the noisy image on.
-Usage: python check_image_variants.py openvla|oft
+the noisy image on. The key of the suite is checked too: LIBERO-Spatial keeps the registered key without a suite
+field, every other suite has its name in the key and its own fixed digest.
+Usage: python check_image_variants.py openvla|oft [suite, default libero_spatial]
 """
 import hashlib
 import os
@@ -20,6 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import image_pipeline as ip  # noqa: E402
 
 which = sys.argv[1]
+suite_name = sys.argv[2] if len(sys.argv) > 2 else "libero_spatial"
 root = {"openvla": os.environ.get("OPENVLA_ROOT", "/workspace/openvla"),
         "oft": os.environ.get("OFT_ROOT", "/workspace/openvla-oft")}[which]
 sys.path.insert(0, root)
@@ -28,7 +30,7 @@ if which == "oft":  # the names the OFT evaluation script itself imported (what 
     import experiments.robot.libero.run_libero_eval as rle  # noqa: E402
 from libero.libero import benchmark  # noqa: E402
 
-suite = benchmark.get_benchmark_dict()["libero_spatial"]()
+suite = benchmark.get_benchmark_dict()[suite_name]()
 task = suite.get_task(0)
 out = {}
 for res in (256, 224):
@@ -65,6 +67,16 @@ assert step.min() == 1 and step.max() == 1, "the noise must move every value by 
 assert np.array_equal(noisy, ip.add_noise(official, KEY)), "the same key must give the same noise"
 assert not np.array_equal(noisy, ip.add_noise(official, KEY.replace("seed=1", "seed=2"))), "seeds must differ"
 print(f"{which}: noise control: every value moves by 1, mad={ip.mean_abs_diff(official, noisy):.4f}")
+# Key of the suite: LIBERO-Spatial keeps the registered key; other suites carry their name (second_suite/PLAN.md).
+assert ip.noise_key(0, 0, 0, "libero_spatial", seed=1) == KEY, "the LIBERO-Spatial key differs from the registered one"
+SUITE_DIGEST = {"libero_object": "988c79d4af697ff4f2f9a1e8143b70fb0081230321ba86b91681ca3a5a67e277"}
+if suite_name != "libero_spatial":
+    suite_key = ip.noise_key(0, 0, 0, suite_name, seed=1)
+    assert suite_key == f"noise-control|suite={suite_name}|seed=1|task=0|state=0|call=0", suite_key
+    assert suite_name in SUITE_DIGEST, f"no reference digest for {suite_name}"
+    assert hashlib.sha256(ip.noise_signs((224, 224, 3), suite_key).astype("<i2").tobytes()).hexdigest() == \
+        SUITE_DIGEST[suite_name], "noise draw of the suite key differs from the reference draw"
+    print(f"{which}: noise key of {suite_name}: {suite_key}")
 
 
 class _Recorder:

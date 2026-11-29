@@ -177,10 +177,10 @@ def prepare_observation(obs, resize_size):
 
 
 def noise_key_and_count():
-    """Key of the next processor call of this episode (task, initial state, call index); counts the call."""
+    """Key of the next processor call of this episode (task, initial state, call index, suite); counts the call."""
     index = T.noise_calls
     T.noise_calls += 1
-    return ip.noise_key(T.task_id, INIT_OFFSET + T.episode_idx, index), index
+    return ip.noise_key(T.task_id, INIT_OFFSET + T.episode_idx, index, args.task_suite_name), index
 
 
 def record_noise(index, before, after):
@@ -230,7 +230,7 @@ def run_metadata():
         "suite": args.task_suite_name,
         "checkpoint": args.pretrained_checkpoint,
         "seed": args.seed,
-        "image_pipeline": ip.settings(args.center_crop),
+        "image_pipeline": ip.settings(args.center_crop, args.task_suite_name),
         "init_offset": INIT_OFFSET,
         "oft_commit": subprocess.run(["git", "-C", OFT_ROOT, "rev-parse", "HEAD"],
                                      capture_output=True, text=True).stdout.strip(),

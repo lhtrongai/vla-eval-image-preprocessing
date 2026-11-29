@@ -1,0 +1,165 @@
+{
+  "suite": "libero_object",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "textures_look": "training (sRGB tag removed)",
+  "mujoco": "3.3.7",
+  "mujoco_gl": "egl",
+  "textures": {
+    "textures/light-gray-floor-tile.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+    "textures/tile_grigia_caldera_porcelain_floor.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+    "stable_hope_objects/salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658",
+    "stable_hope_objects/new_salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658"
+  },
+  "frames": {
+    "task0_state0_agentview256.png": {
+      "task": 0,
+      "task_description": "pick up the alphabet soup and place it in the basket",
+      "sha1": "e2185a9cc8847bb20c96af505a1ed1cfc45c054d"
+    },
+    "task0_state0_wrist256.png": {
+      "task": 0,
+      "task_description": "pick up the alphabet soup and place it in the basket",
+      "sha1": "30a2ee676afaa913c9d0fe752562386815ac998d"
+    },
+    "task0_state0_agentview224.png": {
+      "task": 0,
+      "task_description": "pick up the alphabet soup and place it in the basket",
+      "sha1": "4091faf2de287a2acc8757cff81e00ade500ebd9"
+    },
+    "task1_state0_agentview256.png": {
+      "task": 1,
+      "task_description": "pick up the cream cheese and place it in the basket",
+      "sha1": "38aa71c45cd16d9d5d0ee26d64422c26763d6619"
+    },
+    "task1_state0_wrist256.png": {
+      "task": 1,
+      "task_description": "pick up the cream cheese and place it in the basket",
+      "sha1": "8da69450321febd3870c702ac46dca170f12bba1"
+    },
+    "task1_state0_agentview224.png": {
+      "task": 1,
+      "task_description": "pick up the cream cheese and place it in the basket",
+      "sha1": "8b45133fc1163d8cc32acf8a53f66c788cf8bc70"
+    },
+    "task2_state0_agentview256.png": {
+      "task": 2,
+      "task_description": "pick up the salad dressing and place it in the basket",
+      "sha1": "ee63d12ba6c89c33455a00372b8fffb9dad9bb89"
+    },
+    "task2_state0_wrist256.png": {
+      "task": 2,
+      "task_description": "pick up the salad dressing and place it in the basket",
+      "sha1": "47049f8644fb4f080bb0a1de54c11f92fe87e1f9"
+    },
+    "task2_state0_agentview224.png": {
+      "task": 2,
+      "task_description": "pick up the salad dressing and place it in the basket",
+      "sha1": "d818bb20577137ea99667ea7779dff34e7196f37"
+    },
+    "task3_state0_agentview256.png": {
+      "task": 3,
+      "task_description": "pick up the bbq sauce and place it in the basket",
+      "sha1": "8fe30ad46b83cffd78b27d747d4b610cb5a195eb"
+    },
+    "task3_state0_wrist256.png": {
+      "task": 3,
+      "task_description": "pick up the bbq sauce and place it in the basket",
+      "sha1": "dedfdc2511d9952000bec76c353dac7cf967e667"
+    },
+    "task3_state0_agentview224.png": {
+      "task": 3,
+      "task_description": "pick up the bbq sauce and place it in the basket",
+      "sha1": "ae78c4e5e4c3f50163a90b5322c1403c200e9a8b"
+    },
+    "task4_state0_agentview256.png": {
+      "task": 4,
+      "task_description": "pick up the ketchup and place it in the basket",
+      "sha1": "6274fc3d708b8cbd11c22cb993861f37b9c4e2c7"
+    },
+    "task4_state0_wrist256.png": {
+      "task": 4,
+      "task_description": "pick up the ketchup and place it in the basket",
+      "sha1": "92f8ba03166d467b201a07c97912611eaafebbe5"
+    },
+    "task4_state0_agentview224.png": {
+      "task": 4,
+      "task_description": "pick up the ketchup and place it in the basket",
+      "sha1": "61e14e14a69f53aa0619fadc1cd20c563225b0c8"
+    },
+    "task5_state0_agentview256.png": {
+      "task": 5,
+      "task_description": "pick up the tomato sauce and place it in the basket",
+      "sha1": "ad3f8cb52c9b38cc2718f172354fb989eedd4aed"
+    },
+    "task5_state0_wrist256.png": {
+      "task": 5,
+      "task_description": "pick up the tomato sauce and place it in the basket",
+      "sha1": "e1e14171b1f91453acac130e1ff096877fbdded7"
+    },
+    "task5_state0_agentview224.png": {
+      "task": 5,
+      "task_description": "pick up the tomato sauce and place it in the basket",
+      "sha1": "6cc038ce03c761e56e8078e2f2caaca0eab865b3"
+    },
+    "task6_state0_agentview256.png": {
+      "task": 6,
+      "task_description": "pick up the butter and place it in the basket",
+      "sha1": "830a4da28494edf1aa24946022010d077bdd46ec"
+    },
+    "task6_state0_wrist256.png": {
+      "task": 6,
+      "task_description": "pick up the butter and place it in the basket",
+      "sha1": "1cea4eaccdca82d782e4ac1365d5c5707359e053"
+    },
+    "task6_state0_agentview224.png": {
+      "task": 6,
+      "task_description": "pick up the butter and place it in the basket",
+      "sha1": "cfcf47c1bbbc01011206d2ee1f4b8c0a58bdfd0e"
+    },
+    "task7_state0_agentview256.png": {
+      "task": 7,
+      "task_description": "pick up the milk and place it in the basket",
+      "sha1": "c18c610a88971654fd924f2cad7f3aa444c745b9"
+    },
+    "task7_state0_wrist256.png": {
+      "task": 7,
+      "task_description": "pick up the milk and place it in the basket",
+      "sha1": "2f18c89aee49e4a22df8f08fd5b342f26a4f5b1c"
+    },
+    "task7_state0_agentview224.png": {
+      "task": 7,
+      "task_description": "pick up the milk and place it in the basket",
+      "sha1": "261987b32e2840886bb33a2117b2bf3d0529404f"
+    },
+    "task8_state0_agentview256.png": {
+      "task": 8,
+      "task_description": "pick up the chocolate pudding and place it in the basket",
+      "sha1": "215fd4683254e65af16991e9c2aacc4f0ca9bca4"
+    },
+    "task8_state0_wrist256.png": {
+      "task": 8,
+      "task_description": "pick up the chocolate pudding and place it in the basket",
+      "sha1": "d710a4b49291b7df937dd21ee21f2925942348cb"
+    },
+    "task8_state0_agentview224.png": {
+      "task": 8,
+      "task_description": "pick up the chocolate pudding and place it in the basket",
+      "sha1": "6c5ca0d1fafa5c3a0fc873f185199a88aab28d91"
+    },
+    "task9_state0_agentview256.png": {
+      "task": 9,
+      "task_description": "pick up the orange juice and place it in the basket",
+      "sha1": "78f48049278577e3ee3491b61fda8b89f41baa16"
+    },
+    "task9_state0_wrist256.png": {
+      "task": 9,
+      "task_description": "pick up the orange juice and place it in the basket",
+      "sha1": "92748c6d26073b581279545a21bec699851d7f10"
+    },
+    "task9_state0_agentview224.png": {
+      "task": 9,
+      "task_description": "pick up the orange juice and place it in the basket",
+      "sha1": "533456f7027febf5ab366b4a4a30cd6d020a50ff"
+    }
+  }
+}

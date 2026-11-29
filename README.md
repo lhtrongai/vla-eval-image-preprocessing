@@ -121,6 +121,10 @@ Results (`results/controls/summary.md`, read once with the pre-registered rule).
 
 For OpenVLA-7B, most flips of the mild steps therefore reflect sensitivity to any change of about one intensity level, not an effect of the particular step. For OpenVLA-OFT the counts are small, and its steps, the crop above all, lose episodes the shams do not. The render-at-224 rerun on the other host CPU repeats all 500 outcomes of the October cell, and the OpenVLA-OFT stack check repeats all 500 outcomes of the October reference.
 
+## Second suite: LIBERO-Object (plan fixed before the runs)
+
+`second_suite/PLAN.md` asks whether this finding repeats on LIBERO-Object: for both policies, the reference, an identical rerun, JPEG off, bilinear and the same three sham cells, all run anew in one batch (14 cells of 500 episodes), with the per-suite checkpoints and the training-look textures. It fixes the reading rule in formulas (including when the ratio is not estimable because the steps flip too few episodes above the rerun floor), the validity checks, the text of the paper for each outcome and the budget, and it was committed with the code, the analysis script (`second_suite/analysis.py`) and its tests before any of these cells ran. How to run them, with the pod self-removal through the RunPod API: `second_suite/RUN_GUIDE.md`.
+
 ## Repository layout
 
 | Path | Contents |
@@ -138,6 +142,7 @@ For OpenVLA-7B, most flips of the mild steps therefore reflect sensitivity to an
 | `results/open_loop/` | Summary of the open-loop check (`summary.json`) and its run log. |
 | `controls/` | Plan of the sham and CPU controls (`PLAN.md`), the cells (`cells.json`), the code hashes they must run with, the pod scripts and the run guide. |
 | `scripts/sham_control_analysis.py` | Checks the control cells and applies the reading rule of `controls/PLAN.md`. |
+| `second_suite/` | Plan of the LIBERO-Object cells (`PLAN.md`), the cells (`cells.json`), the code hashes, the pod scripts (with self-removal through the RunPod API and `check_pods.ps1` for the operator's computer), the run guide, the size measurement of the shams on LIBERO-Object (`measure_sham_sizes.py`, `frames/`), the analysis (`analysis.py`) and its tests. |
 
 ## License
 

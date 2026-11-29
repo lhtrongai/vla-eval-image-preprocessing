@@ -184,10 +184,10 @@ _original_get_processor = rle.get_processor
 
 
 def noise_key_and_count():
-    """Key of the next processor call of this episode (task, initial state, call index); counts the call."""
+    """Key of the next processor call of this episode (task, initial state, call index, suite); counts the call."""
     index = T.noise_calls
     T.noise_calls += 1
-    return ip.noise_key(T.task_id, T.episode_idx, index), index
+    return ip.noise_key(T.task_id, T.episode_idx, index, args.task_suite_name), index
 
 
 def record_noise(index, before, after):
@@ -235,7 +235,7 @@ def run_metadata():
         "seed": args.seed,
         "env_seed": int(ENV_SEED) if ENV_SEED is not None else 0,
         "attn_implementation": ATTN_IMPL,
-        "image_pipeline": ip.settings(args.center_crop),
+        "image_pipeline": ip.settings(args.center_crop, args.task_suite_name),
         "openvla_commit": subprocess.run(["git", "-C", OPENVLA_ROOT, "rev-parse", "HEAD"],
                                          capture_output=True, text=True).stdout.strip(),
         "versions": el.versions(("tensorflow",)),

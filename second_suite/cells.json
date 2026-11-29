@@ -1,0 +1,584 @@
+{
+  "_about": "Cells of second_suite/PLAN.md (LIBERO-Object). Read by second_suite/run_cell.py (to run them) and second_suite/analysis.py (to check and read them).",
+  "suite": "libero_object",
+  "required_cpu": "AMD EPYC 7663 56-Core Processor",
+  "required_gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "out_root": "/workspace/runs/second_suite",
+  "code_dir": "/root/second_suite_code/scripts",
+  "python": {
+    "openvla7b": "/workspace/venvs/openvla/bin/python",
+    "oft": "/workspace/venvs/oft/bin/python"
+  },
+  "runner": {
+    "openvla7b": "run_openvla_libero_logged.py",
+    "oft": "run_oft_libero_logged.py"
+  },
+  "image_check": {
+    "openvla7b": "openvla",
+    "oft": "oft"
+  },
+  "checkpoints": {
+    "openvla7b": {
+      "repo": "openvla/openvla-7b-finetuned-libero-object",
+      "revision": "287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "unnorm_key": "libero_object"
+    },
+    "oft": {
+      "repo": "moojink/openvla-7b-oft-finetuned-libero-object",
+      "revision": "4c89574e1c538b6c102f43f0526d60a9d3650148",
+      "unnorm_key": "libero_object_no_noops"
+    }
+  },
+  "eval_code": {
+    "openvla7b": {
+      "root": "/workspace/openvla",
+      "field": "openvla_commit",
+      "commit": "c8f03f48af692657d3060c19588038c7220e9af9"
+    },
+    "oft": {
+      "root": "/workspace/openvla-oft",
+      "field": "oft_commit",
+      "commit": "e4287e94541f459edc4feabc4e181f537cd569a8"
+    }
+  },
+  "published_object_success": {
+    "openvla7b": {
+      "rate": 0.884,
+      "source": "OpenVLA (Kim et al., 2024): fine-tuned OpenVLA on LIBERO-Object, 88.4%"
+    },
+    "oft": {
+      "rate": 0.984,
+      "source": "OpenVLA-OFT (Kim et al., 2025): LIBERO-Object, 98.4%"
+    }
+  },
+  "reference_band_points": 5,
+  "libero": {
+    "package": "/workspace/LIBERO-linear/libero/libero",
+    "copy_of": "/workspace/LIBERO",
+    "config_dir": "/workspace/.libero-linear",
+    "make_copy": "/workspace/libero-vla-eval/env/make_linear_texture_assets.py",
+    "textures_sha1": {
+      "textures/light-gray-floor-tile.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+      "textures/tile_grigia_caldera_porcelain_floor.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+      "stable_hope_objects/salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658",
+      "stable_hope_objects/new_salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658"
+    }
+  },
+  "external_code_sha256": {
+    "episode_logging.py": "2c2f725108fe961d91066664e523505abfee49bb128f3f5f862d5caace034c68",
+    "per_camera_textures.py": "7c370893745ab467927be736d211b38e15c6fdccdb50f5ba2a10a0f3939159e5"
+  },
+  "max_steps": 280,
+  "num_steps_wait": 10,
+  "env": {
+    "HF_HOME": "/workspace/hf_cache",
+    "HF_HUB_ENABLE_HF_TRANSFER": "0",
+    "MUJOCO_GL": "egl",
+    "TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD": "1",
+    "TZ": "ICT-7",
+    "PYTHONPATH": "/workspace/LIBERO-linear",
+    "LIBERO_CONFIG_PATH": "/workspace/.libero-linear",
+    "SAVE_POLICY_INPUTS": "1",
+    "JPEG_ROUNDTRIP": "on"
+  },
+  "prefetch_pod": "oft-object",
+  "driver_file": "/workspace/runs/second_suite/driver.txt",
+  "pods": {
+    "openvla7b-object-reference": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-noise-seed1": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-jpeg-off": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-jpeg-q94": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-bilinear": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-noise-seed2": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "openvla7b-object-rerun": {
+      "expected_hours": 6.7,
+      "deadline_hours": 8.0,
+      "setup_limit_minutes": 45
+    },
+    "oft-object": {
+      "expected_hours": 9.2,
+      "deadline_hours": 11.0,
+      "setup_limit_minutes": 75
+    }
+  },
+  "other_pods": {
+    "api-selftest": {
+      "expected_hours": 0.1,
+      "deadline_hours": 0.25
+    },
+    "pull-logs": {
+      "expected_hours": 0.5,
+      "deadline_hours": 1.0
+    }
+  },
+  "cells": [
+    {
+      "name": "openvla7b_object_reference",
+      "model": "openvla7b",
+      "role": "reference",
+      "pod": "openvla7b-object-reference",
+      "env": {},
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "the official pipeline (JPEG round trip at quality 95, Lanczos3 resize, crop step)"
+    },
+    {
+      "name": "openvla7b_object_rerun",
+      "model": "openvla7b",
+      "role": "rerun",
+      "pod": "openvla7b-object-rerun",
+      "env": {},
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "nothing: the reference pipeline again, the floor of flips"
+    },
+    {
+      "name": "openvla7b_object_jpeg_off",
+      "model": "openvla7b",
+      "role": "comparator",
+      "pod": "openvla7b-object-jpeg-off",
+      "env": {
+        "JPEG_ROUNDTRIP": "off"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "image step: the JPEG round trip before the resize is skipped"
+    },
+    {
+      "name": "openvla7b_object_bilinear",
+      "model": "openvla7b",
+      "role": "comparator",
+      "pod": "openvla7b-object-bilinear",
+      "env": {
+        "IMAGE_VARIANT": "bilinear"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "image step: the resize uses bilinear instead of Lanczos3"
+    },
+    {
+      "name": "openvla7b_object_sham_noise_seed1",
+      "model": "openvla7b",
+      "role": "sham",
+      "pod": "openvla7b-object-noise-seed1",
+      "env": {
+        "IMAGE_VARIANT": "noise",
+        "NOISE_SEED": "1"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "sham: every processor input (after the crop step) moves by +1 or -1 level in every value, draw 1, key with the suite name"
+    },
+    {
+      "name": "openvla7b_object_sham_noise_seed2",
+      "model": "openvla7b",
+      "role": "sham",
+      "pod": "openvla7b-object-noise-seed2",
+      "env": {
+        "IMAGE_VARIANT": "noise",
+        "NOISE_SEED": "2"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "sham: the same noise, draw 2"
+    },
+    {
+      "name": "openvla7b_object_sham_jpeg_q94",
+      "model": "openvla7b",
+      "role": "sham",
+      "pod": "openvla7b-object-jpeg-q94",
+      "env": {
+        "IMAGE_VARIANT": "jpeg_q94"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {},
+          "argv": [
+            "--model_family",
+            "openvla",
+            "--pretrained_checkpoint",
+            "openvla/openvla-7b-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--seed",
+            "7"
+          ]
+        }
+      ],
+      "run_hours": 6.4,
+      "what": "sham: the JPEG round trip at quality 94 instead of 95"
+    },
+    {
+      "name": "oft_object_reference",
+      "model": "oft",
+      "role": "reference",
+      "pod": "oft-object",
+      "env": {},
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "the official pipeline (JPEG round trip at quality 95, Lanczos3 resize, crop step)"
+    },
+    {
+      "name": "oft_object_sham_noise_seed1",
+      "model": "oft",
+      "role": "sham",
+      "pod": "oft-object",
+      "env": {
+        "IMAGE_VARIANT": "noise",
+        "NOISE_SEED": "1"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "sham: every processor input (after the crop step) moves by +1 or -1 level in every value, draw 1, key with the suite name (both images)"
+    },
+    {
+      "name": "oft_object_jpeg_off",
+      "model": "oft",
+      "role": "comparator",
+      "pod": "oft-object",
+      "env": {
+        "JPEG_ROUNDTRIP": "off"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "image step: the JPEG round trip before the resize is skipped (both images)"
+    },
+    {
+      "name": "oft_object_sham_jpeg_q94",
+      "model": "oft",
+      "role": "sham",
+      "pod": "oft-object",
+      "env": {
+        "IMAGE_VARIANT": "jpeg_q94"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "sham: the JPEG round trip at quality 94 instead of 95 (both images)"
+    },
+    {
+      "name": "oft_object_bilinear",
+      "model": "oft",
+      "role": "comparator",
+      "pod": "oft-object",
+      "env": {
+        "IMAGE_VARIANT": "bilinear"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "image step: the resize uses bilinear instead of Lanczos3 (both images)"
+    },
+    {
+      "name": "oft_object_sham_noise_seed2",
+      "model": "oft",
+      "role": "sham",
+      "pod": "oft-object",
+      "env": {
+        "IMAGE_VARIANT": "noise",
+        "NOISE_SEED": "2"
+      },
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "sham: the same noise, draw 2 (both images)"
+    },
+    {
+      "name": "oft_object_rerun",
+      "model": "oft",
+      "role": "rerun",
+      "pod": "oft-object",
+      "env": {},
+      "segments": [
+        {
+          "dir": ".",
+          "env": {
+            "INIT_OFFSET": "0"
+          },
+          "argv": [
+            "--pretrained_checkpoint",
+            "moojink/openvla-7b-oft-finetuned-libero-object",
+            "--task_suite_name",
+            "libero_object",
+            "--center_crop",
+            "True",
+            "--num_trials_per_task",
+            "50",
+            "--env_img_res",
+            "256",
+            "--local_log_dir",
+            "{OUT}"
+          ]
+        }
+      ],
+      "run_hours": 1.24,
+      "what": "nothing: the reference pipeline again, the floor of flips"
+    }
+  ]
+}

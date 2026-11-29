@@ -31,7 +31,8 @@ SAVE_POLICY_INPUTS = os.environ.get("SAVE_POLICY_INPUTS", "0") == "1"
 #                official step uses; everything else is official.
 #   noise      - every image the policy receives (the processor input, after the crop step) moves by exactly one
 #                intensity level in every value, +1 or -1 drawn from SHAKE-256 of a key (NOISE_SEED, task, initial
-#                state, processor call), reflected at 0 and 255; every image step stays official.
+#                state, processor call; for every suite other than LIBERO-Spatial also the suite name, see
+#                noise_key), reflected at 0 and 255; every image step stays official.
 IMAGE_VARIANT = os.environ.get("IMAGE_VARIANT", "").lower()
 assert IMAGE_VARIANT in ("", "bilinear", "render224", "jpeg_q94", "noise"), \
     f"IMAGE_VARIANT must be bilinear, render224, jpeg_q94 or noise, got {IMAGE_VARIANT!r}"
@@ -86,9 +87,15 @@ def guarded(fn, *args, **kwargs):
         raise SystemExit(f"control step {getattr(fn, '__name__', fn)} failed: {e!r}") from e
 
 
-def noise_key(task_id, initial_state, call_index):
-    """Key of the noise drawn for one processor call; the same key gives the same noise on every machine."""
-    return f"noise-control|seed={NOISE_SEED}|task={int(task_id)}|state={int(initial_state)}|call={int(call_index)}"
+def noise_key(task_id, initial_state, call_index, suite, seed=None):
+    """Key of the noise drawn for one processor call; the same key gives the same noise on every machine.
+
+    LIBERO-Spatial keeps the key of controls/PLAN.md, which has no suite field, so a Spatial cell run from this
+    version draws exactly the noise of the registered Spatial cells. Every other suite has its name in the key
+    (second_suite/PLAN.md), so two suites never share a draw. `seed` defaults to NOISE_SEED."""
+    seed = NOISE_SEED if seed is None else seed
+    head = "noise-control|" if suite == "libero_spatial" else f"noise-control|suite={suite}|"
+    return f"{head}seed={int(seed)}|task={int(task_id)}|state={int(initial_state)}|call={int(call_index)}"
 
 
 def noise_signs(shape, key):
@@ -169,12 +176,17 @@ def save_png(path, img):
     Image.fromarray(np.asarray(img, dtype=np.uint8)).save(path)
 
 
-def settings(center_crop):
+def settings(center_crop, suite=None):
+    """Image settings of a run, for run_meta.json. With a suite, a noise run also records the key of its first
+    processor call (task 0, initial state 0, call 0), which shows the key format that ran."""
     s = {"jpeg_roundtrip": JPEG_ROUNDTRIP, "center_crop": center_crop, "save_policy_inputs": SAVE_POLICY_INPUTS,
          "resize_method": "bilinear" if IMAGE_VARIANT == "bilinear" else "lanczos3",
          "render_resolution": RENDER_RESOLUTION, "image_variant": IMAGE_VARIANT or "none", "jpeg_quality": JPEG_QUALITY}
     if IMAGE_VARIANT == "noise":
+        fields = "seed|task|state|call" if suite in (None, "libero_spatial") else "suite|seed|task|state|call"
         s["noise_seed"] = NOISE_SEED
         s["noise"] = ("+1 or -1 on every value of every processor input (after the crop step), from SHAKE-256 of "
-                      "the key noise-control|seed|task|state|call, reflected at 0 and 255")
+                      f"the key noise-control|{fields}, reflected at 0 and 255")
+        if suite is not None:
+            s["noise_key_first"] = noise_key(0, 0, 0, suite)
     return s
