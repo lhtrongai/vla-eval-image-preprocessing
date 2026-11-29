@@ -12,6 +12,8 @@ Reads (nothing here is typed by hand):
   ANALYSIS_JSON (optional)                          output of `second_suite/analysis.py --json`: the LIBERO-Object
                                                     cells and the sentences of the writing branch of the plan.
 Without ANALYSIS_JSON every LIBERO-Object outcome is a placeholder; pass it only once the reading is final.
+The sentences are used as printed, except that the two policy sentences of the abstract are joined into one with
+their shared opening given once, which second_suite/PLAN.md section 6 allows.
 
 Writes generated/numbers_ral.tex (macros used by the RA-L text in addition to paper/generated/numbers.tex),
 generated/table_main.tex (Table I) and figures/flips_net.pdf (Fig. 2).
@@ -149,6 +151,23 @@ LEAD = {"repeats": "We find that", "does not repeat": SPATIAL_CONCLUSION[:-len("
         "the two policies differ": SPATIAL_CONCLUSION[:-len(" on LIBERO-Spatial.")]}
 
 
+OPENING = "On LIBERO-Object, with every cell run anew, "
+
+
+def join_policy_sentences(sentences):
+    """Join consecutive abstract sentences that both open with OPENING into one sentence that gives the opening
+    once, as second_suite/PLAN.md section 6 allows: the period of the first becomes a semicolon and the second
+    loses its opening. No other character changes (checked below)."""
+    out = []
+    for s in sentences:
+        if out and s.startswith(OPENING) and out[-1].startswith(OPENING) and out[-1].endswith("."):
+            out[-1] = out[-1][:-1] + "; " + s[len(OPENING):]
+        else:
+            out.append(s)
+    assert " ".join(out).replace("; ", ". " + OPENING) == " ".join(sentences), "the join changed more than allowed"
+    return out
+
+
 def pending(slot):
     return r"\textbf{[LIBERO-Object, " + slot + r": sentence of the pre-registered writing branch, pending]}"
 
@@ -169,7 +188,8 @@ else:
     else:                                           # not answered: the first sentence stays unchanged
         first = SPATIAL_CONCLUSION
     M.update(ObjReady="Y", ObjBranch=branch, ObjTitle=w["title"], ObjMethods=" ".join(map(tex_text, w["methods"])),
-             ObjAbstract=" ".join(map(tex_text, w["abstract"])), ObjResults=" ".join(map(tex_text, w["results"])),
+             ObjAbstract=" ".join(map(tex_text, join_policy_sentences(w["abstract"]))),
+             ObjResults=" ".join(map(tex_text, w["results"])),
              ObjDiscussion=tex_text(w["discussion"]) if w["discussion"] else "", ObjConclusionFirst=tex_text(first),
              ObjLimitations=tex_text(w["limitations"]))
 

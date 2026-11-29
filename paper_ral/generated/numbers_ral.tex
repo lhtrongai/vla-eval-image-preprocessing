@@ -17,12 +17,12 @@
 \newcommand{\ObjSizeBil}{0.98}
 \newcommand{\ObjSizeQ}{0.67}
 \newcommand{\ObjMinExcess}{10}
-\newcommand{\ObjReady}{N}
-\newcommand{\ObjBranch}{pending}
-\newcommand{\ObjTitle}{Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial}
-\newcommand{\ObjMethods}{\textbf{[LIBERO-Object, setup: sentence of the pre-registered writing branch, pending]}}
-\newcommand{\ObjAbstract}{\textbf{[LIBERO-Object, abstract: sentence of the pre-registered writing branch, pending]}}
-\newcommand{\ObjResults}{\textbf{[LIBERO-Object, results: sentence of the pre-registered writing branch, pending]}}
-\newcommand{\ObjDiscussion}{\textbf{[LIBERO-Object, discussion: sentence of the pre-registered writing branch, pending]}}
-\newcommand{\ObjConclusionFirst}{A meaningless change of about one intensity level flips at least half as many episodes above an identical-rerun floor as the image steps of the evaluator on LIBERO-Spatial. \textbf{[LIBERO-Object, conclusion: sentence of the pre-registered writing branch, pending]}}
-\newcommand{\ObjLimitations}{\textbf{[LIBERO-Object, limitations: sentence of the pre-registered writing branch, pending]}}
+\newcommand{\ObjReady}{Y}
+\newcommand{\ObjBranch}{repeats}
+\newcommand{\ObjTitle}{Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial and LIBERO-Object}
+\newcommand{\ObjMethods}{LIBERO-Object renders with the training-look textures: with the textures as shipped, MuJoCo 3.3.3 and later render its scenes about 26\% darker than the images the training data was rendered from, and OpenVLA-7B falls from the published 88.4\% to about 69\%. LIBERO-Spatial keeps the shipped textures: there the tag changes under 0.3\% of the pixels, and the registered reference cells reproduce the published rates (OpenVLA-7B 425 of 500, 85.0\%, against 84.7\%; OpenVLA-OFT 495 of 500, 99.0\%, against 97.6\%). Before any LIBERO-Object outcome was read, the reference cell of each policy had to lie within 5 points of the success rate published for its checkpoint: OpenVLA-7B 449 of 500 against 88.4\% and OpenVLA-OFT 486 of 500 against 98.4\%.}
+\newcommand{\ObjAbstract}{On LIBERO-Object, with every cell run anew, a meaningless change of the same size flips 70 to 82 OpenVLA-7B episodes, 87\% of the steps' flips above an identical-rerun floor of 0; a meaningless change of the same size flips 7 to 14 OpenVLA-OFT episodes, 61\% of the steps' flips above an identical-rerun floor of 0. The finding therefore holds on a second suite.}
+\newcommand{\ObjResults}{On LIBERO-Object (10 tasks $\times$ 50 stored initial states, the per-suite checkpoints of both policies, the same hardware and software as on LIBERO-Spatial, every cell run anew in one batch): For OpenVLA-7B, the identical rerun flips 0 of 500 episodes, JPEG off and bilinear flip 92 and 85, and the sham cells flip 70 (noise draw 1), 79 (noise draw 2) and 82 (JPEG quality 94). The shams flip 87\% of the steps' flips above the rerun floor (bootstrap 95\% interval 76\% to 100\%), against 94\% on LIBERO-Spatial: at least half, as on LIBERO-Spatial. For OpenVLA-OFT, the identical rerun flips 0 of 500 episodes, JPEG off and bilinear flip 18 and 17, and the sham cells flip 11 (noise draw 1), 14 (noise draw 2) and 7 (JPEG quality 94). The shams flip 61\% of the steps' flips above the rerun floor (bootstrap 95\% interval 40\% to 85\%), against 63\% on LIBERO-Spatial: at least half, as on LIBERO-Spatial. The interval contains one half, so this reading is close to the cutoff. Under the estimability rule of the LIBERO-Object plan, the LIBERO-Spatial ratio of OpenVLA-OFT, whose steps flip 8.5 episodes on average against 0 for its rerun, would count as not estimable; its registered reading (R = 0.63, many flips, close to the cutoff) is kept.}
+\newcommand{\ObjDiscussion}{The same reading on two suites with different scenes and tasks makes it unlikely that the fragility belongs to one set of scenes.}
+\newcommand{\ObjConclusionFirst}{We find that on two LIBERO suites, a meaningless change of about one intensity level flips at least half as many OpenVLA-7B and OpenVLA-OFT episodes above an identical-rerun floor as the image steps of the evaluator.}
+\newcommand{\ObjLimitations}{Two suites of one benchmark, with one fine-tuned checkpoint per suite and policy.}

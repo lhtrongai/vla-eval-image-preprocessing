@@ -1,6 +1,6 @@
 # Paper source, IEEE Robotics and Automation Letters version
 
-LaTeX source of the RA-L Letter "Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial". The title gains "and LIBERO-Object" or changes its policies only as `second_suite/PLAN.md` (section 6) fixes for the LIBERO-Object reading. The earlier version of the paper, in the TMLR template, stays unchanged in `../paper/`.
+LaTeX source of the RA-L Letter "Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial and LIBERO-Object". The title follows the LIBERO-Object reading as `second_suite/PLAN.md` (section 6) fixes it: both policies read many flips there, so it names both suites. The earlier version of the paper, in the TMLR template, stays unchanged in `../paper/`.
 
 ## Build
 
@@ -29,11 +29,10 @@ Inputs of `make_ral_assets.py`:
 - `../paper/generated/all_numbers.json`: the twelve LIBERO-Spatial cells, written by `make_assets.py` from the result files (the same numbers as `numbers.tex`; the script checks a few of them against it).
 - `../results/controls/summary.json`: the LIBERO-Spatial sham cells and their pre-registered reading (`scripts/sham_control_analysis.py`).
 - `../second_suite/cells.json` and `../second_suite/sham_sizes.json`: design constants of the LIBERO-Object plan (step budget, published success rates, band of the reference check, sizes of the changes on first frames). No outcome.
-- The output of `second_suite/analysis.py --json`, passed with `--object`, once the LIBERO-Object reading is final. Until then every LIBERO-Object outcome in the text, Table I and Fig. 2 is a marked placeholder. With it, the script fills Table I, adds the LIBERO-Object row of Fig. 2 and sets the sentences of the writing branch (title, setup, abstract, results, discussion, conclusion, limitations) exactly as the analysis prints them:
+- The output of `second_suite/analysis.py --json`, passed with `--object`: `../results/second_suite/summary.json`, the reading committed with the LIBERO-Object results. Without it every LIBERO-Object outcome in the text, Table I and Fig. 2 is a marked placeholder. With it, the script fills Table I, adds the LIBERO-Object row of Fig. 2 and sets the sentences of the writing branch (title, setup, abstract, results, discussion, conclusion, limitations) as the analysis prints them. The one change: the two policy sentences of the abstract are joined into one, with their shared opening "On LIBERO-Object, with every cell run anew," given once, as `second_suite/PLAN.md` section 6 allows; the script checks that nothing else changes.
 
 ```bash
-python3 second_suite/analysis.py --json /tmp/object_reading.json      # from the repository root
-cd paper_ral && python3 scripts/make_ral_assets.py .. . --object /tmp/object_reading.json
+cd paper_ral && python3 scripts/make_ral_assets.py .. . --object ../results/second_suite/summary.json
 ```
 
 Fig. 1 is `../paper/figures/pipeline.pdf` and Table II is `../paper/generated/table_openloop.tex`, both from `make_assets.py`.
