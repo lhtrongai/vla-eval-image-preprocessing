@@ -1,0 +1,7 @@
+2026-11-29 18:33:12 API_OK, pod 80r6gjvlgj0a8z, hard cap 2026-11-30 02:30:48
+2026-11-29 18:33:13 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-11-29 18:35:27 API_OK, pod dqsg18cb2hl02d, hard cap 2026-11-30 02:35:02
+2026-11-29 18:35:27 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-11-29 18:36:39 API_OK, pod wh0vdlfnmc12i7, hard cap 2026-11-30 02:36:10
+2026-11-29 18:36:40 pod setup
+2026-11-29 18:43:06 STARTED

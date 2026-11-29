@@ -1,0 +1,5 @@
+2026-11-29 11:43:06 chain start openvla7b-object-reference pod wh0vdlfnmc12i7: openvla7b_object_reference
+2026-11-29 11:43:06 start openvla7b_object_reference /workspace/runs/second_suite/openvla7b_object_reference
+2026-11-29 17:56:18 end openvla7b_object_reference rc=0 episodes=500
+2026-11-29 17:56:19 chain finished openvla7b-object-reference pod wh0vdlfnmc12i7
+2026-11-29 17:58:48 watchdog: chain finished, packing the logs and removing the pod

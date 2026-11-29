@@ -1,0 +1,112 @@
+{
+  "cell": "openvla7b_object_sham_noise_seed2",
+  "attempt": 1,
+  "out_dir": "/workspace/runs/second_suite/openvla7b_object_sham_noise_seed2",
+  "config": {
+    "name": "openvla7b_object_sham_noise_seed2",
+    "model": "openvla7b",
+    "role": "sham",
+    "pod": "openvla7b-object-noise-seed2",
+    "env": {
+      "IMAGE_VARIANT": "noise",
+      "NOISE_SEED": "2"
+    },
+    "segments": [
+      {
+        "dir": ".",
+        "env": {},
+        "argv": [
+          "--model_family",
+          "openvla",
+          "--pretrained_checkpoint",
+          "openvla/openvla-7b-finetuned-libero-object",
+          "--task_suite_name",
+          "libero_object",
+          "--center_crop",
+          "True",
+          "--num_trials_per_task",
+          "50",
+          "--seed",
+          "7"
+        ]
+      }
+    ],
+    "run_hours": 6.4,
+    "what": "sham: the same noise, draw 2"
+  },
+  "cpu": "AMD EPYC 7663 56-Core Processor",
+  "gpu": [
+    "NVIDIA RTX PRO 4500 Blackwell"
+  ],
+  "gpu_driver": [
+    "595.112.07"
+  ],
+  "pod_id": "bp2ezu17n2ppg9",
+  "start": "2026-11-29 11:54:51",
+  "segments": [
+    {
+      "dir": ".",
+      "argv": [
+        "/root/second_suite_code/scripts/run_openvla_libero_logged.py",
+        "--model_family",
+        "openvla",
+        "--pretrained_checkpoint",
+        "openvla/openvla-7b-finetuned-libero-object",
+        "--task_suite_name",
+        "libero_object",
+        "--center_crop",
+        "True",
+        "--num_trials_per_task",
+        "50",
+        "--seed",
+        "7"
+      ],
+      "env": {
+        "HF_HOME": "/workspace/hf_cache",
+        "HF_HUB_ENABLE_HF_TRANSFER": "0",
+        "IMAGE_VARIANT": "noise",
+        "JPEG_ROUNDTRIP": "on",
+        "LIBERO_CONFIG_PATH": "/workspace/.libero-linear",
+        "MUJOCO_GL": "egl",
+        "NOISE_SEED": "2",
+        "OUT_DIR": "/workspace/runs/second_suite/openvla7b_object_sham_noise_seed2",
+        "PYTHONPATH": "/workspace/LIBERO-linear",
+        "SAVE_POLICY_INPUTS": "1",
+        "TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD": "1",
+        "TZ": "ICT-7"
+      },
+      "rc": 0,
+      "start": "2026-11-29 11:54:51",
+      "end": "2026-11-29 18:00:09"
+    }
+  ],
+  "repo_commit": "f369fb0bd59a99c98127c3d59e5fce7a2257be93",
+  "code_sha256": {
+    "scripts/image_pipeline.py": "04d4e9edced98498ef820d85703490cb755cccb5f644a84fa322b2a1a5fdb8dd",
+    "scripts/run_openvla_libero_logged.py": "da538622bab9862df45eecb2650686dee3c1c246831d1920f315bfc47b8e07fb",
+    "scripts/run_oft_libero_logged.py": "9c1ff0baf633993c22bee66bf1346a78b904887487126e9132c3958f93308fd8",
+    "scripts/check_image_variants.py": "c96b827a9770aa8e6dbd53750ddfeddfb335b5c176778837122e3fd0007b61d7",
+    "scripts/sham_control_analysis.py": "0af81dbbdd745781daffa1cd455a7837783d2fc180f8415e05f02d49518d670a",
+    "scripts/exact_bootstrap.py": "4f400561952435a6e067c7ceab6a27b6e3938a23b3c6a8891100b28bb342e92d",
+    "second_suite/PLAN.md": "1069cc012c723325dc86824a9a7e804597754e0d342020bbc99811560c5c505a",
+    "second_suite/RUN_GUIDE.md": "b0f5ea3e04821f7135159a9987ed1555b1e67073cc2a18bb317feca496b8b62d",
+    "second_suite/cells.json": "99616a88c1161a4265916d523aac8c6691baae7c7f0b0b18f31b27643ee1838a",
+    "second_suite/run_cell.py": "61dd5c85d9a62f1489045c4e3a0ed7a26401c422d2a4998ed3256ee7f8ece976",
+    "second_suite/run_pod.sh": "907e754a927ee153380120862e65407b61d4f104ab4ebbd9e2085c0abb1dc2fa",
+    "second_suite/pod_api.sh": "7367c42de3698559b19b83edc5d6f9b4699074cb436f766512d4f57ef0bf1073",
+    "second_suite/watchdog.sh": "6709991c413bb78e634bce08ec3c5fa3a3d0f45a789d90627bf090a7a82cf367",
+    "second_suite/pack_logs.sh": "bf5e487d98cbbc6e7106c9726739153e65889a13d6a7c19b7327993c2020c225",
+    "second_suite/pull_logs.sh": "b071606c43966c6081415bb367e827306c5c92deaa554521b680ce2c016ebfd7",
+    "second_suite/check_pods.ps1": "ac5a69d75fabd1983711942683d35b14dd8d31f6e6ea4a87070d5b1e87dc8dd4",
+    "second_suite/measure_sham_sizes.py": "d1a63a5b212ef0fd721aed5ddf95ff42ce08afab155734155239de4e57c88a69",
+    "second_suite/sham_sizes.json": "d9455793712921a43bef5b595847f808e96f7c81e9648dacb2390fdae3a1d341",
+    "second_suite/frames/frames.json": "30e349c03ee76598155ea29f277f0c1f11602d0730849bd3849c513116fb6fbb",
+    "second_suite/analysis.py": "050309978b3de6d7bda060c9b87a4ad4953362efef0ef210dbc20566fdc3b876",
+    "second_suite/test_analysis.py": "b739840baddfaaaad94008597ed396f834bfb13895cda1eb89dfc08e3c695e7f",
+    "second_suite/test_pod_scripts.py": "98d0fb2e152248a3e3b6ef541f4223e8accdf1055e8436f101722a27182ffaa9",
+    "second_suite/test_shared_code.py": "4cdd04f5fbf8079a8de737fce42c927766978900238a31738a059d1c3c47c15a"
+  },
+  "end": "2026-11-29 18:00:09",
+  "rc": 0,
+  "episodes": 500
+}

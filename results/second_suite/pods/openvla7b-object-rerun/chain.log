@@ -1,0 +1,5 @@
+2026-11-29 11:53:30 chain start openvla7b-object-rerun pod lhrs0jdf85lhtc: openvla7b_object_rerun
+2026-11-29 11:53:31 start openvla7b_object_rerun /workspace/runs/second_suite/openvla7b_object_rerun
+2026-11-29 17:50:22 end openvla7b_object_rerun rc=0 episodes=500
+2026-11-29 17:50:22 chain finished openvla7b-object-rerun pod lhrs0jdf85lhtc
+2026-11-29 17:53:10 watchdog: chain finished, packing the logs and removing the pod

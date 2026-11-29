@@ -1,0 +1,5 @@
+2026-11-29 11:55:13 chain start openvla7b-object-bilinear pod 5mjziss1agr6fj: openvla7b_object_bilinear
+2026-11-29 11:55:13 start openvla7b_object_bilinear /workspace/runs/second_suite/openvla7b_object_bilinear
+2026-11-29 18:07:05 end openvla7b_object_bilinear rc=0 episodes=500
+2026-11-29 18:07:05 chain finished openvla7b-object-bilinear pod 5mjziss1agr6fj
+2026-11-29 18:08:54 watchdog: chain finished, packing the logs and removing the pod

@@ -1,0 +1,79 @@
+{
+  "argv": [
+    "--model_family",
+    "openvla",
+    "--pretrained_checkpoint",
+    "openvla/openvla-7b-finetuned-libero-object",
+    "--task_suite_name",
+    "libero_object",
+    "--center_crop",
+    "True",
+    "--num_trials_per_task",
+    "50",
+    "--seed",
+    "7"
+  ],
+  "suite": "libero_object",
+  "checkpoint": "openvla/openvla-7b-finetuned-libero-object",
+  "seed": "7",
+  "env_seed": 0,
+  "attn_implementation": "sdpa",
+  "image_pipeline": {
+    "jpeg_roundtrip": "on",
+    "center_crop": "True",
+    "save_policy_inputs": true,
+    "resize_method": "lanczos3",
+    "render_resolution": 256,
+    "image_variant": "noise",
+    "jpeg_quality": 95,
+    "noise_seed": 2,
+    "noise": "+1 or -1 on every value of every processor input (after the crop step), from SHAKE-256 of the key noise-control|suite|seed|task|state|call, reflected at 0 and 255",
+    "noise_key_first": "noise-control|suite=libero_object|seed=2|task=0|state=0|call=0"
+  },
+  "openvla_commit": "c8f03f48af692657d3060c19588038c7220e9af9",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "mujoco": "3.3.7",
+    "robosuite": "1.4.1",
+    "numpy": "1.26.4",
+    "gymnasium": null,
+    "transformers": "4.40.1",
+    "tensorflow": "2.16.2"
+  },
+  "libero_package": "/workspace/LIBERO-linear/libero/libero",
+  "textures": {
+    "assets_dir": "/workspace/LIBERO-linear/libero/libero/assets",
+    "files": {
+      "textures/light-gray-floor-tile.png": {
+        "sha1": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+        "srgb_tag": false
+      },
+      "textures/tile_grigia_caldera_porcelain_floor.png": {
+        "sha1": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+        "srgb_tag": false
+      },
+      "stable_hope_objects/salad_dressing/texture_map.png": {
+        "sha1": "5300cb4f97e8031e5314aee4941c5e111eaa0658",
+        "srgb_tag": false
+      },
+      "stable_hope_objects/new_salad_dressing/texture_map.png": {
+        "sha1": "5300cb4f97e8031e5314aee4941c5e111eaa0658",
+        "srgb_tag": false
+      }
+    },
+    "srgb_tagged_files": 0
+  },
+  "start_time": "2026-11-29 18:55:45",
+  "code_sha256": {
+    "run_openvla_libero_logged.py": "da538622bab9862df45eecb2650686dee3c1c246831d1920f315bfc47b8e07fb",
+    "image_pipeline.py": "04d4e9edced98498ef820d85703490cb755cccb5f644a84fa322b2a1a5fdb8dd",
+    "episode_logging.py": "2c2f725108fe961d91066664e523505abfee49bb128f3f5f862d5caace034c68"
+  },
+  "host": "e74755100b4b",
+  "runpod_pod_id": "bp2ezu17n2ppg9",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "gpu_driver": "595.112.07",
+  "cpu": "AMD EPYC 7663 56-Core Processor",
+  "mujoco_gl": "egl",
+  "checkpoint_snapshot": "/workspace/hf_cache/hub/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3"
+}

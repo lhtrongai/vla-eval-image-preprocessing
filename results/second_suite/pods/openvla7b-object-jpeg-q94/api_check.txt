@@ -1,0 +1,6 @@
+2026-11-29 18:55:56 ICT
+pod id: 6sv7bixxo75nym
+key from: RUNPOD_API_KEY (present)
+GET /pods/{id}: HTTP 200, status RUNNING, name openvla7b-object-jpeg-q94
+created_epoch: 1795953328
+API_OK

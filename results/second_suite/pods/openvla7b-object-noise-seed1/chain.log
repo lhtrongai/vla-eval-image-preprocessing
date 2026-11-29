@@ -1,0 +1,5 @@
+2026-11-29 11:44:56 chain start openvla7b-object-noise-seed1 pod tsrs48lh5bh1ac: openvla7b_object_sham_noise_seed1
+2026-11-29 11:44:56 start openvla7b_object_sham_noise_seed1 /workspace/runs/second_suite/openvla7b_object_sham_noise_seed1
+2026-11-29 17:44:23 end openvla7b_object_sham_noise_seed1 rc=0 episodes=500
+2026-11-29 17:44:24 chain finished openvla7b-object-noise-seed1 pod tsrs48lh5bh1ac
+2026-11-29 17:46:37 watchdog: chain finished, packing the logs and removing the pod

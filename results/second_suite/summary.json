@@ -1,0 +1,640 @@
+{
+  "batch_gpu_driver": "595.112.07",
+  "cells": {
+    "openvla7b_object_reference": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "openvla7b_object_rerun": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 449,
+      "lost": 0,
+      "gained": 0,
+      "flips": 0,
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "ub_loss": 0.0,
+      "p": 1.0,
+      "band": 0.0,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "openvla7b_object_jpeg_off": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 435,
+      "lost": 53,
+      "gained": 39,
+      "flips": 92,
+      "diff": -2.8,
+      "lo": -6.6,
+      "hi": 1.0,
+      "ub_loss": 6.0,
+      "p": 0.17498389846296153,
+      "band": 3.759931914277172,
+      "inside_band": true,
+      "flips_per_task": [
+        9,
+        12,
+        4,
+        26,
+        7,
+        8,
+        9,
+        2,
+        8,
+        7
+      ]
+    },
+    "openvla7b_object_bilinear": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 440,
+      "lost": 47,
+      "gained": 38,
+      "flips": 85,
+      "diff": -1.8,
+      "lo": -5.4,
+      "hi": 1.8,
+      "ub_loss": 4.8,
+      "p": 0.38566942011927957,
+      "band": 3.614061427258812,
+      "inside_band": true,
+      "flips_per_task": [
+        9,
+        12,
+        8,
+        12,
+        7,
+        10,
+        7,
+        4,
+        5,
+        11
+      ]
+    },
+    "openvla7b_object_sham_noise_seed1": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 453,
+      "lost": 33,
+      "gained": 37,
+      "flips": 70,
+      "diff": 0.8,
+      "lo": -2.4,
+      "hi": 4.0,
+      "ub_loss": 2.0,
+      "p": 0.7202027723528613,
+      "band": 3.2797073040135762,
+      "inside_band": true,
+      "flips_per_task": [
+        6,
+        11,
+        7,
+        14,
+        3,
+        9,
+        7,
+        1,
+        7,
+        5
+      ]
+    },
+    "openvla7b_object_sham_noise_seed2": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 434,
+      "lost": 47,
+      "gained": 32,
+      "flips": 79,
+      "diff": -3.0,
+      "lo": -6.4,
+      "hi": 0.4,
+      "ub_loss": 6.0,
+      "p": 0.11466035574580126,
+      "band": 3.484172211587711,
+      "inside_band": true,
+      "flips_per_task": [
+        7,
+        9,
+        6,
+        14,
+        6,
+        12,
+        11,
+        2,
+        7,
+        5
+      ]
+    },
+    "openvla7b_object_sham_jpeg_q94": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 445,
+      "lost": 43,
+      "gained": 39,
+      "flips": 82,
+      "diff": -0.8,
+      "lo": -4.4,
+      "hi": 2.8,
+      "ub_loss": 3.8,
+      "p": 0.7406528413457828,
+      "band": 3.5497109741498676,
+      "inside_band": true,
+      "flips_per_task": [
+        10,
+        11,
+        7,
+        15,
+        8,
+        9,
+        8,
+        1,
+        8,
+        5
+      ]
+    },
+    "oft_object_reference": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "oft_object_sham_noise_seed1": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 491,
+      "lost": 3,
+      "gained": 8,
+      "flips": 11,
+      "diff": 1.0,
+      "lo": -0.2,
+      "hi": 2.4,
+      "ub_loss": 0.0,
+      "p": 0.2265625,
+      "band": 1.3001169178193168,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        3,
+        4,
+        0
+      ]
+    },
+    "oft_object_jpeg_off": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 486,
+      "lost": 9,
+      "gained": 9,
+      "flips": 18,
+      "diff": 0.0,
+      "lo": -1.6,
+      "hi": 1.6,
+      "ub_loss": 1.4,
+      "p": 1.0,
+      "band": 1.6631151493507597,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        0,
+        1,
+        5,
+        0,
+        1,
+        1,
+        4,
+        6,
+        0
+      ]
+    },
+    "oft_object_sham_jpeg_q94": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 489,
+      "lost": 2,
+      "gained": 5,
+      "flips": 7,
+      "diff": 0.6,
+      "lo": -0.4,
+      "hi": 1.6,
+      "ub_loss": 0.2,
+      "p": 0.453125,
+      "band": 1.0371345139373196,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0
+      ]
+    },
+    "oft_object_bilinear": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 489,
+      "lost": 7,
+      "gained": 10,
+      "flips": 17,
+      "diff": 0.6,
+      "lo": -1.0,
+      "hi": 2.2,
+      "ub_loss": 0.8,
+      "p": 0.629058837890625,
+      "band": 1.616257405242123,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        2,
+        1,
+        6,
+        0,
+        1,
+        0,
+        1,
+        6,
+        0
+      ]
+    },
+    "oft_object_sham_noise_seed2": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 486,
+      "lost": 7,
+      "gained": 7,
+      "flips": 14,
+      "diff": 0.0,
+      "lo": -1.4,
+      "hi": 1.4,
+      "ub_loss": 1.2,
+      "p": 1.0,
+      "band": 1.466729695615385,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        0,
+        1,
+        5,
+        0,
+        1,
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    "oft_object_rerun": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ],
+      "k": 486,
+      "lost": 0,
+      "gained": 0,
+      "flips": 0,
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "ub_loss": 0.0,
+      "p": 1.0,
+      "band": 0.0,
+      "inside_band": true,
+      "flips_per_task": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "readings": {
+    "openvla7b": {
+      "floor": 0,
+      "jpeg_off": 92,
+      "bilinear": 85,
+      "comparator": 88.5,
+      "excess": 88.5,
+      "cells": [
+        "openvla7b_object_sham_noise_seed1",
+        "openvla7b_object_sham_noise_seed2",
+        "openvla7b_object_sham_jpeg_q94"
+      ],
+      "sham_flips": [
+        70,
+        79,
+        82
+      ],
+      "total_flips": 231,
+      "fallback": false,
+      "reference_success": 449,
+      "floor_high": false,
+      "status": "many",
+      "ratio": 0.8700564971751412,
+      "ratio_ci": [
+        0.7557932263814617,
+        1.0019273456602327
+      ],
+      "ratio_undefined_draws": 0,
+      "total_needed": 133,
+      "close_to_cutoff": false,
+      "ratio_vs_rerun_as_reference": 0.8700564971751412,
+      "also_reported": {
+        "pool_episodes": 133,
+        "pool_share_of_episodes": 0.266,
+        "per_sham_cell": {
+          "openvla7b_object_sham_noise_seed1": {
+            "flips_vs_rerun": 70,
+            "share_of_flips_in_pool": 0.6714285714285714,
+            "same_success_step_share": 0.06971153846153846,
+            "flips_per_task": [
+              6,
+              11,
+              7,
+              14,
+              3,
+              9,
+              7,
+              1,
+              7,
+              5
+            ],
+            "inside_band": true
+          },
+          "openvla7b_object_sham_noise_seed2": {
+            "flips_vs_rerun": 79,
+            "share_of_flips_in_pool": 0.620253164556962,
+            "same_success_step_share": 0.05472636815920398,
+            "flips_per_task": [
+              7,
+              9,
+              6,
+              14,
+              6,
+              12,
+              11,
+              2,
+              7,
+              5
+            ],
+            "inside_band": true
+          },
+          "openvla7b_object_sham_jpeg_q94": {
+            "flips_vs_rerun": 82,
+            "share_of_flips_in_pool": 0.7073170731707317,
+            "same_success_step_share": 0.03940886699507389,
+            "flips_per_task": [
+              10,
+              11,
+              7,
+              15,
+              8,
+              9,
+              8,
+              1,
+              8,
+              5
+            ],
+            "inside_band": true
+          }
+        },
+        "noise1_vs_noise2_flips": 75
+      }
+    },
+    "oft": {
+      "floor": 0,
+      "jpeg_off": 18,
+      "bilinear": 17,
+      "comparator": 17.5,
+      "excess": 17.5,
+      "cells": [
+        "oft_object_sham_noise_seed1",
+        "oft_object_sham_noise_seed2",
+        "oft_object_sham_jpeg_q94"
+      ],
+      "sham_flips": [
+        11,
+        14,
+        7
+      ],
+      "total_flips": 32,
+      "fallback": false,
+      "reference_success": 486,
+      "floor_high": false,
+      "status": "many",
+      "ratio": 0.6095238095238095,
+      "ratio_ci": [
+        0.39681467181467184,
+        0.8484848484848485
+      ],
+      "ratio_undefined_draws": 0,
+      "total_needed": 27,
+      "close_to_cutoff": true,
+      "ratio_vs_rerun_as_reference": 0.6095238095238095,
+      "also_reported": {
+        "pool_episodes": 26,
+        "pool_share_of_episodes": 0.052,
+        "per_sham_cell": {
+          "oft_object_sham_noise_seed1": {
+            "flips_vs_rerun": 11,
+            "share_of_flips_in_pool": 0.9090909090909091,
+            "same_success_step_share": 0.32712215320910976,
+            "flips_per_task": [
+              0,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              3,
+              4,
+              0
+            ],
+            "inside_band": true
+          },
+          "oft_object_sham_noise_seed2": {
+            "flips_vs_rerun": 14,
+            "share_of_flips_in_pool": 0.7142857142857143,
+            "same_success_step_share": 0.33820459290187893,
+            "flips_per_task": [
+              0,
+              0,
+              1,
+              5,
+              0,
+              1,
+              1,
+              2,
+              3,
+              1
+            ],
+            "inside_band": true
+          },
+          "oft_object_sham_jpeg_q94": {
+            "flips_vs_rerun": 7,
+            "share_of_flips_in_pool": 1.0,
+            "same_success_step_share": 0.30785123966942146,
+            "flips_per_task": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              3,
+              2,
+              0
+            ],
+            "inside_band": true
+          }
+        },
+        "noise1_vs_noise2_flips": 9
+      }
+    },
+    "branch": "repeats",
+    "spatial": {
+      "openvla7b": {
+        "ratio": 0.9403973509933775,
+        "ci": [
+          0.807255552823539,
+          1.1023622047244095
+        ],
+        "reading": "many"
+      },
+      "oft": {
+        "ratio": 0.6274509803921569,
+        "ci": [
+          0.2962962962962963,
+          1.0416666666666667
+        ],
+        "reading": "many"
+      }
+    }
+  },
+  "reference_check": {
+    "openvla7b": {
+      "band": [
+        417,
+        467
+      ],
+      "inside": true
+    },
+    "oft": {
+      "band": [
+        467,
+        500
+      ],
+      "inside": true
+    }
+  },
+  "writing": {
+    "branch": "repeats",
+    "title": "Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial and LIBERO-Object",
+    "methods": [
+      "LIBERO-Object renders with the training-look textures: with the textures as shipped, MuJoCo 3.3.3 and later render its scenes about 26% darker than the images the training data was rendered from, and OpenVLA-7B falls from the published 88.4% to about 69%.",
+      "LIBERO-Spatial keeps the shipped textures: there the tag changes under 0.3% of the pixels, and the registered reference cells reproduce the published rates (OpenVLA-7B 425 of 500, 85.0%, against 84.7%; OpenVLA-OFT 495 of 500, 99.0%, against 97.6%).",
+      "Before any LIBERO-Object outcome was read, the reference cell of each policy had to lie within 5 points of the success rate published for its checkpoint: OpenVLA-7B 449 of 500 against 88.4% and OpenVLA-OFT 486 of 500 against 98.4%."
+    ],
+    "abstract": [
+      "On LIBERO-Object, with every cell run anew, a meaningless change of the same size flips 70 to 82 OpenVLA-7B episodes, 87% of the steps' flips above an identical-rerun floor of 0.",
+      "On LIBERO-Object, with every cell run anew, a meaningless change of the same size flips 7 to 14 OpenVLA-OFT episodes, 61% of the steps' flips above an identical-rerun floor of 0.",
+      "The finding therefore holds on a second suite."
+    ],
+    "results": [
+      "On LIBERO-Object (10 tasks x 50 stored initial states, the per-suite checkpoints of both policies, the same hardware and software as on LIBERO-Spatial, every cell run anew in one batch):",
+      "For OpenVLA-7B, the identical rerun flips 0 of 500 episodes, JPEG off and bilinear flip 92 and 85, and the sham cells flip 70 (noise draw 1), 79 (noise draw 2) and 82 (JPEG quality 94).",
+      "The shams flip 87% of the steps' flips above the rerun floor (bootstrap 95% interval 76% to 100%), against 94% on LIBERO-Spatial: at least half, as on LIBERO-Spatial.",
+      "For OpenVLA-OFT, the identical rerun flips 0 of 500 episodes, JPEG off and bilinear flip 18 and 17, and the sham cells flip 11 (noise draw 1), 14 (noise draw 2) and 7 (JPEG quality 94).",
+      "The shams flip 61% of the steps' flips above the rerun floor (bootstrap 95% interval 40% to 85%), against 63% on LIBERO-Spatial: at least half, as on LIBERO-Spatial.",
+      "The interval contains one half, so this reading is close to the cutoff.",
+      "Under the estimability rule of the LIBERO-Object plan, the LIBERO-Spatial ratio of OpenVLA-OFT, whose steps flip 8.5 episodes on average against 0 for its rerun, would count as not estimable; its registered reading (R = 0.63, many flips, close to the cutoff) is kept."
+    ],
+    "discussion": "The same reading on two suites with different scenes and tasks makes it unlikely that the fragility belongs to one set of scenes.",
+    "conclusion": "... on two LIBERO suites, a meaningless change of about one intensity level flips at least half as many OpenVLA-7B and OpenVLA-OFT episodes above an identical-rerun floor as the image steps of the evaluator.",
+    "limitations": "Two suites of one benchmark, with one fine-tuned checkpoint per suite and policy."
+  }
+}

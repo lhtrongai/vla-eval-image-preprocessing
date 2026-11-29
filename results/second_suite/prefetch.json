@@ -1,0 +1,15 @@
+{
+  "time": "2026-11-29 18:26:26",
+  "checkpoints": {
+    "openvla7b": {
+      "repo": "openvla/openvla-7b-finetuned-libero-object",
+      "revision": "287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "unnorm_key": "libero_object"
+    },
+    "oft": {
+      "repo": "moojink/openvla-7b-oft-finetuned-libero-object",
+      "revision": "4c89574e1c538b6c102f43f0526d60a9d3650148",
+      "unnorm_key": "libero_object_no_noops"
+    }
+  }
+}

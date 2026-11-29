@@ -1,0 +1,5 @@
+2026-11-29 11:53:24 chain start openvla7b-object-jpeg-off pod 9r0xzfm4wf6i0u: openvla7b_object_jpeg_off
+2026-11-29 11:53:24 start openvla7b_object_jpeg_off /workspace/runs/second_suite/openvla7b_object_jpeg_off
+2026-11-29 17:58:47 end openvla7b_object_jpeg_off rc=0 episodes=500
+2026-11-29 17:58:48 chain finished openvla7b-object-jpeg-off pod 9r0xzfm4wf6i0u
+2026-11-29 18:01:04 watchdog: chain finished, packing the logs and removing the pod

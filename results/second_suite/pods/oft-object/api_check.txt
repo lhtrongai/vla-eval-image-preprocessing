@@ -1,0 +1,6 @@
+2026-11-29 18:21:18 ICT
+pod id: m0vr2b5t5del9s
+key from: RUNPOD_API_KEY (present)
+GET /pods/{id}: HTTP 200, status RUNNING, name oft-object
+created_epoch: 1795951055
+API_OK
