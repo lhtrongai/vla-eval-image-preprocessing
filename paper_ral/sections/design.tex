@@ -1,0 +1,42 @@
+\section{Study Design}
+\label{sec:design}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{pipeline.pdf}
+\caption{The image steps of the official OpenVLA evaluation on LIBERO. (a) The frame rendered by MuJoCo, after the \RotationDeg-degree rotation. (b) After step one, a JPEG encode and decode at quality \JpegQuality, and step two, a Lanczos3 resize to \InputRes{} with antialiasing. (c) The policy input after step three, a center crop of \CropAreaPct\% of the area resized back to \InputRes. (d) Where step one changes image (b): the absolute change per pixel, averaged over the color channels, in intensity levels; a visualization, not an input. The change sits on object edges, in $\DctBlock \times \DctBlock$ blocks, and its mean over the image is \FrameMeanDiff{} levels.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Pipeline, image steps and meaningless changes}
+\label{sec:variants}
+
+The reference pipeline is the official OpenVLA evaluation on LIBERO~\cite{openvlacode}; OpenVLA-OFT applies the same steps to its third-person and wrist cameras~\cite{oftcode}. Each cell changes one thing and applies it to every image the policy receives:
+\begin{itemize}
+\item \emph{Identical rerun}: nothing; its flips are the floor of the stack.
+\item \emph{Image steps}: JPEG off (the same resize without the round trip); bilinear resize (step two with a bilinear kernel); crop step off (the script's own switch: objects appear about \Zoom\% smaller and a band of about \Border{} pixels returns on each side); render at \InputRes{} (no downsampling, so the JPEG blocks and the filter act at another scale).
+\item \emph{Meaningless changes (shams)}: every value of every policy input moves by exactly one intensity level, up or down, with signs drawn from a keyed hash that is new at every query and identical in every rerun (two draws); or the JPEG round trip encodes at quality \ShamJpegQuality{} instead of \JpegQuality.
+\end{itemize}
+We measure an image change as the mean absolute difference over all pixels and color channels of the policy input, and call its unit an \emph{intensity level}. On CPU-rendered first frames, the bilinear kernel changes the input by \EdaBil{} levels, JPEG off by \EdaJpeg, rendering at \InputRes{} by \EdaRend{} and the crop step by \EdaCrop; the shams change it by \ShamSizeNoise{} (noise) and \ShamSizeQ{} levels (quality \ShamJpegQuality), the size of the two mildest steps. For scale, the mildest ImageNet-C JPEG corruption changes it by \EdaCone{} levels~\cite{imagenetc}. Before the variant cells ran, a check confirmed that the rewritten resize reproduces the official step pixel for pixel.
+
+\subsection{Protocol}
+\label{sec:protocol}
+
+LIBERO-Spatial has \NTasks{} tasks, each asking the robot to place a black bowl on a plate and differing in where the target bowl is, with \NStates{} stored initial states per task, so each cell has \NPairs{} episodes: \SettleSteps{} settle steps and at most \PolicySteps{} policy steps, with success when the goal predicate holds. We evaluate the released per-suite checkpoints unchanged. OpenVLA-7B picks each action dimension among \Bins{} discrete bins, greedily and one action per query; OpenVLA-OFT regresses chunks of \Chunk{} continuous actions from the third-person and wrist images and the robot state. Their authors report \ExtOpenvlaSpatial\% and \ExtOftSpatial\% on this suite~\cite{openvla,oft}. The two share a vision backbone but differ in action head, inputs and fine-tuning, so a difference between them is a lead, not an attribution. Every cell ran on one \GpuName{} GPU with MuJoCo \MujocoVersion~\cite{mujoco}; the main cells ran between \FirstRunDate{} and \LastRunDate{} \Year. The reference cells ran the original evaluation scripts, which do not record the host CPU; every other cell ran in a harness that calls those scripts and replaces only the image function of the step being changed, on \CpuMain{} hosts except two cells, which are rerun on such a host in Section~\ref{sec:floor}. It logs the placement of the cabinet and stove fixtures and hashes of the first frames, which agree across the cells of a model in every pair (except the cells rendered at \InputRes, whose frames differ by design), so paired episodes start from the same scene. \SharedCells{} cells (the reference and crop-off cells of both models) are also used in a separate study by the same author, which asks a different question and does not report their results.
+
+\subsection{Paired statistics and what was fixed in advance}
+\label{sec:stats}
+
+For a cell against its reference, let $L$ count the pairs that succeed under the reference and fail under the cell, $G$ the reverse, and $f = L + G$ the flips. The paired change in success is $(G - L)/n$. We report it with a percentile bootstrap interval over the paired episodes, computed exactly (a resample is fixed by how many lost and gained pairs it draws, so the percentiles are those of infinitely many resamples), and with the exact McNemar test~\cite{mcnemar1947}, which uses only the flips. If a change has no systematic effect, each flip is a loss or a gain with probability one half, and under the normal approximation
+\begin{equation}
+G - L \in \pm 1.96\sqrt{f} \ \text{episodes, that is,} \ \frac{G - L}{n} \in \pm \frac{1.96\sqrt{f}}{n},
+\label{eq:band}
+\end{equation}
+with \AlphaPct\% probability: the band of Fig.~\ref{fig:flips}. Near full success a cell can gain only among the reference failures, which caps $G - L$ at twice their number minus $f$.
+
+Two sets of decisions were fixed before the cells they concern. The primary comparison (JPEG off against the reference for OpenVLA-7B, with \ThresholdPts{} points as the smallest loss that matters), the Holm correction~\cite{holm1979} of the \NSecondary{} secondary comparisons, and a rule that turned the primary result into a one-sided bound if more than \DiscThreshold\% of pilot pairs flipped were written down before the variant cells ran, but after a pilot on initial states \SplitA{} and without a public timestamp; the \OutPairs{} states outside the pilot are therefore reported separately. The sham cells and their reading were fixed in a plan pushed to a public repository before any of them ran. With $F$ the flips of the rerun, $C$ the mean flips of JPEG off and bilinear, and $S$ the mean flips of the sham cells, the ratio
+\begin{equation}
+R = \frac{S - F}{C - F}
+\label{eq:ratio}
+\end{equation}
+is the share of the steps' flips above the floor that a meaningless change of the same size also produces. The plan reads $R$ of at least one half as many flips; its bootstrap interval is descriptive.

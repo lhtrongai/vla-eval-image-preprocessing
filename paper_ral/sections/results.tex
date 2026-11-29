@@ -1,0 +1,35 @@
+\section{Results on LIBERO-Spatial}
+\label{sec:results}
+
+\input{generated/table_main}
+
+\subsection{The floor of the stack}
+\label{sec:floor}
+
+With the official pipeline, OpenVLA-7B succeeds in \SevRefK{} of \NPairs{} episodes (\SevRefPct\%, Wilson interval [\SevRefLo, \SevRefHi]~\cite{wilson1927}), which contains the published \ExtOpenvlaSpatial\%, and OpenVLA-OFT in \OftRefK{} (\OftRefPct\%), \OftRefVsPub{} points above the published \ExtOftSpatial\%. Our stack is close to deterministic. The OpenVLA-OFT rerun repeats all \NPairs{} outcomes, and so does a second OpenVLA-OFT rerun in the batch of the sham cells, so the sham cells and the main cells share one stack. The OpenVLA-7B rerun, on another host \RerunGapDays{} days after the reference, repeats \SevRerunSame{} outcomes, and \RerunSameStep{} of the \RerunBoth{} episodes that succeed in both end at the same step. The two harness cells that ran on another host CPU (the OpenVLA-OFT crop-off cell and the OpenVLA-7B cell rendered at \InputRes) repeat all their outcomes when rerun on an \CpuMain{} host. Other stacks have higher floors: two runs of one OpenVLA-OFT configuration differed on \ExtLiRerunPct\% of episodes elsewhere~\cite{li2026paraphrase}, and a CPU change alone made OpenVLA-OFT trajectories diverge in \ExtJiangCpuTasks{} of \NTasks{} tasks~\cite{jiang2026bench}. On ours, almost every flip in a cell comes from what the cell changes.
+
+\subsection{Net effects of the image steps}
+\label{sec:effects}
+
+No step has a net effect that \NPairs{} pairs resolve (Table~\ref{tab:main}). Turning the JPEG round trip off changes OpenVLA-7B by \SevJpegDiff{} points (interval [\SevJpegLo, \SevJpegHi], $p = \SevJpegP$). The one-sided \AlphaPct\% bound on the loss, \SevJpegUB{} points, is above the \ThresholdPts{} points fixed in advance, so a loss of that size is not ruled out and the study does not license skipping the step. On the \OutPairs{} states outside the pilot the change is \OutDiff{} points ([\OutLo, \OutHi]) and on the pilot states \AblFirstDiff: the two parts point in opposite directions. None of the \NSecondary{} secondary comparisons is significant after Holm correction. The closest, the crop step on OpenVLA-OFT (\OftCropDiff{} points, $p = \OftCropP$, \OftCropHolm{} after correction), rests on one task: \OftCropTaskFiveLost{} of its \OftCropLost{} lost episodes are in task \TaskFive, and without that task the cell loses \OftCropNoFiveLost{} and gains \OftCropNoFiveGained{} episodes ($p = \OftCropNoFiveP$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{flips_net.pdf}
+\caption{Net change against flips for every paired comparison with the reference cell (\NPairs{} pairs each). Cross: the identical rerun, whose flips (dotted line) are the floor; filled markers: image steps; hollow markers: meaningless changes of about one intensity level. Shaded: the \AlphaPct\% band of Eq.~\eqref{eq:band}. For OpenVLA-7B the meaningless changes land among the steps, far from the floor. OpenVLA-OFT flips few episodes, and near full success its ceiling (dashed) caps the net change; in (b) JPEG off and render at \InputRes{} coincide. Dashed horizontal line in (a): the loss of \ThresholdPts{} points fixed in advance.}
+\label{fig:flips}
+\end{figure*}
+
+\subsection{Flips, and how many a meaningless change produces}
+\label{sec:sham}
+
+The net changes hide most of what happens (Fig.~\ref{fig:flips}). Every OpenVLA-7B step changes the outcome of \SevFlipsMin{} to \SevFlipsMax{} of the \NPairs{} episodes (\SevFlipPctMin\% to \SevFlipPctMax\%), in both directions, against \SevRerunFlips{} for the rerun; the JPEG round trip alone, a change of about \EdaJpeg{} intensity levels, flips \SevJpegFlips. The flips come from a shared pool: over the reference and the four variants, \SevAlways{} episodes always succeed, \SevNever{} always fail and \SevChange{} (\SevChangePct\%) succeed under some pipelines only. Trajectories change even when outcomes do not: of the episodes that succeed under both the reference and a step, only \SevSameStepMin\% to \SevSameStepMax\% end at the same step.
+
+Is this an effect of the particular steps, or what any change of that size produces? The meaningless changes flip \ShamSevFlipsList{} OpenVLA-7B episodes, against a floor of \SevRerunFlips{} and a mean of \SevMildMean{} for JPEG off and bilinear. The ratio of Eq.~\eqref{eq:ratio} is \ShamSevRatioPct\% (bootstrap interval \ShamSevRatioLo\% to \ShamSevRatioHi\%): many flips by the rule fixed in advance. For OpenVLA-7B, most flips of the mild steps are therefore what a change of about one intensity level produces, not an effect of the step. OpenVLA-OFT flips far fewer episodes: \ShamOftFlipsList{} under the shams, \OftFlipsMin{} to \OftFlipsMax{} under the steps, mostly losses, and \OftRerunFlips{} under the rerun. Its ratio, \ShamOftRatioPct\% (\ShamOftRatioLo\% to \ShamOftRatioHi\%), also reads many flips, but the interval contains one half, so the reading is close to the cutoff. Every sham cell lies inside its band.
+
+\input{../paper/generated/table_openloop}
+
+\subsection{Open-loop check}
+\label{sec:openloop}
+
+To see what a step does to the policy itself, we gave each policy identical observations through every pipeline and compared the predicted action with that of the reference pipeline, executing only the reference action (Table~\ref{tab:openloop}). Every step changes the output. On first frames, JPEG off changes at least one arm token of OpenVLA-7B in \OlSevFirstJpegChanged\% of the initial states, the bilinear kernel in \OlSevFirstBilChanged\%, rendering at \InputRes{} in \OlSevFirstRendChanged\% and the crop step in \OlSevFirstCropChanged\%. OpenVLA-OFT moves on almost every observation, but under the mild steps by only \OlOftFirstJpegMean{} to \OlOftFirstBilMean{} bins on average, against \OlOftFirstCropMean{} for the crop step. The order of the steps differs from the order of their pixel changes: the bilinear kernel moves the pixels least but moves the action more than the JPEG round trip. A changed first action does not predict a flip: with JPEG off, \OlSevFirstJpegFlipIfChanged\% of the OpenVLA-7B episodes whose first action changed flip in the closed loop, against \OlSevFirstJpegFlipIfSame\% of the others. The check is exploratory; its summaries were chosen after the closed-loop results were known.

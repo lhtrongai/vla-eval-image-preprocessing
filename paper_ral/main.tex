@@ -1,0 +1,78 @@
+% RA-L Letter. Two builds from one source:
+%   main.tex     submission build, in the format RA-L asks for a first submission and for resubmissions: a RAS
+%                conference manuscript (ieeeconf.cls, unchanged from the PaperCept LaTeX page, US letter, 10 pt)
+%   journal.tex  defines \JournalBuild and inputs this file: the IEEEtran journal format of an accepted Letter
+% Both builds are anonymous: no author, no link to any version that names the author, no identifying PDF metadata.
+\ifdefined\JournalBuild
+  \documentclass[letterpaper, 10pt, journal, twoside]{IEEEtran}
+\else
+  \documentclass[letterpaper, 10 pt, conference]{ieeeconf}
+  \IEEEoverridecommandlockouts
+  \overrideIEEEmargins
+\fi
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{cite}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}{../paper/figures/}}
+
+% Every number of the text is a macro: paper/generated/numbers.tex (paper/scripts/make_assets.py, the pipeline of the
+% TMLR version) and generated/numbers_ral.tex (scripts/make_ral_assets.py). scripts/check_numbers.py fails on any digit
+% typed in the text.
+\input{../paper/generated/numbers}
+\input{generated/numbers_ral}
+% The text is written for these readings of the LIBERO-Spatial controls; the build stops if the result files change them.
+\if F\ShamBranch\else\errmessage{The sham reading of LIBERO-Spatial changed: rewrite Sections IV-C and VI}\fi
+\if Y\ShamOftAgrees\else\errmessage{The OpenVLA-OFT sham reading changed: rewrite Section IV-C}\fi
+\if a\CpuSevCtrlReading\else\errmessage{The CPU control of the render-at-224 cell changed: rewrite Section IV-A}\fi
+
+\newcommand{\pizero}{$\pi_0$}
+\newcommand{\pifive}{$\pi_{0.5}$}
+\ifdefined\JournalBuild
+  \newenvironment{indexterms}{\begin{IEEEkeywords}}{\end{IEEEkeywords}}
+\else
+  \newenvironment{indexterms}{\begin{keywords}}{\end{keywords}}
+\fi
+
+% Anonymous mirrors of this repository and of the evaluation environment it builds on.
+\newcommand{\RepoURL}{\url{https://anonymous.4open.science/r/vla-eval-image-preprocessing-163F}}
+\newcommand{\HarnessURL}{\url{https://anonymous.4open.science/r/libero-vla-eval-DB53}}
+\hypersetup{pdftitle={\ObjTitle}, pdfauthor={}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=-1
+
+\ifdefined\JournalBuild
+  \title{\ObjTitle}
+  \markboth{IEEE Robotics and Automation Letters. Preprint Version}{Anonymous: \ObjTitle}
+\else
+  \title{\LARGE \bf \ObjTitle}
+\fi
+\author{Anonymous Authors}
+
+\begin{document}
+
+\maketitle
+\ifdefined\JournalBuild\else
+\thispagestyle{empty}
+\pagestyle{empty}
+\fi
+
+\input{sections/abstract}
+\input{sections/intro}
+\input{sections/related}
+\input{sections/design}
+\input{sections/results}
+\input{sections/object}
+\input{sections/discussion}
+\input{sections/ack}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,301 @@
+"""Build the assets of the RA-L version (paper_ral/) that the TMLR version (paper/) does not have.
+
+Usage:
+    python3 scripts/make_ral_assets.py <results_repo> <paper_ral_dir> [--object ANALYSIS_JSON]
+
+Reads (nothing here is typed by hand):
+  <results_repo>/paper/generated/all_numbers.json   the main cells, written by paper/scripts/make_assets.py from the
+                                                    result files; the same numbers as paper/generated/numbers.tex
+  <results_repo>/results/controls/summary.json      the sham cells and their reading (scripts/sham_control_analysis.py)
+  <results_repo>/second_suite/cells.json            design constants of the LIBERO-Object plan (step budget, published
+  <results_repo>/second_suite/sham_sizes.json       rates, band of the reference check, sizes of the changes)
+  ANALYSIS_JSON (optional)                          output of `second_suite/analysis.py --json`: the LIBERO-Object
+                                                    cells and the sentences of the writing branch of the plan.
+Without ANALYSIS_JSON every LIBERO-Object outcome is a placeholder; pass it only once the reading is final.
+
+Writes generated/numbers_ral.tex (macros used by the RA-L text in addition to paper/generated/numbers.tex),
+generated/table_main.tex (Table I) and figures/flips_net.pdf (Fig. 2).
+"""
+import argparse
+import glob
+import json
+import re
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
+from matplotlib import font_manager  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
+
+ap = argparse.ArgumentParser()
+ap.add_argument("repo", type=Path)
+ap.add_argument("paper", type=Path)
+ap.add_argument("--object", type=Path, default=None)
+a = ap.parse_args()
+repo, paper = a.repo, a.paper
+(paper / "generated").mkdir(exist_ok=True)
+(paper / "figures").mkdir(exist_ok=True)
+
+ALL = json.load(open(repo / "paper/generated/all_numbers.json"))
+STAT, NUM = ALL["stat"], ALL["numbers"]
+CTRL = json.load(open(repo / "results/controls/summary.json"))
+PLAN_CELLS = json.load(open(repo / "second_suite/cells.json"))
+PLAN_SIZES = json.load(open(repo / "second_suite/sham_sizes.json"))
+OBJ = json.load(open(a.object)) if a.object else None
+
+MODELS = (("openvla7b", "OpenVLA-7B", "Sev"), ("oft", "OpenVLA-OFT", "Oft"))
+STEPS = ["jpeg_off", "bilinear", "crop_off", "render224"]
+SHAMS = ["sham_noise_seed1", "sham_noise_seed2", "sham_jpeg_q94"]
+ROWNAME = {"reference": "Reference", "rerun": "Identical rerun", "jpeg_off": "JPEG off", "bilinear": "Bilinear resize",
+           "crop_off": "Crop step off", "render224": "Render at 224", "sham_noise_seed1": "Noise of one level, draw 1",
+           "sham_noise_seed2": "Noise of one level, draw 2", "sham_jpeg_q94": "JPEG quality 94"}
+KIND = {"reference": "", "rerun": "floor", "jpeg_off": "step", "bilinear": "step", "crop_off": "step",
+        "render224": "step", "sham_noise_seed1": "sham", "sham_noise_seed2": "sham", "sham_jpeg_q94": "sham"}
+OBJ_NOT_RUN = {"crop_off", "render224"}           # second_suite/PLAN.md section 1: not run on LIBERO-Object
+Z = 1.959963984540054
+
+
+def sg(x, nd=1):  # signed number as in paper/scripts/make_assets.py
+    s = f"{abs(x):.{nd}f}"
+    if float(s) == 0:
+        return "0" if nd == 0 else "0." + "0" * nd
+    return ("+" if x > 0 else "$-$") + s
+
+
+def pfmt(p):
+    return f"{p:.3f}" if p < 0.1 else f"{p:.2f}"
+
+
+def tex_text(s):
+    """A sentence printed by second_suite/analysis.py, as LaTeX (the words do not change)."""
+    s = re.sub(r"`([^`]+)`", lambda m: r"\texttt{" + m.group(1).replace("_", r"\_") + "}", s)
+    s = re.sub(r"(?<=\w) x (?=\d)", r" $\\times$ ", s)
+    return s.replace("%", r"\%").replace("±", r"$\pm$")
+
+
+# ---------------------------------------------------------------- the LIBERO-Spatial cells, one record per row
+def spatial_cell(model, kind):
+    if kind == "reference":
+        return {"k": int(NUM[f"{dict((m, p) for m, _, p in MODELS)[model]}RefK"])}
+    if kind in SHAMS:
+        c = CTRL["cells"][f"{model}_spatial_{kind}"]
+        assert c["valid"], c
+        return {k: c[k] for k in ("k", "lost", "gained", "flips", "diff", "lo", "hi", "p")}
+    s = STAT[f"{model}_spatial_{kind}"]
+    return {k: s[k] for k in ("k", "lost", "gained", "flips", "diff", "lo", "hi", "p")}
+
+
+SP = {m: {k: spatial_cell(m, k) for k in ["reference", "rerun"] + STEPS + SHAMS} for m, _, _ in MODELS}
+for m, _, p in MODELS:                              # the same numbers as paper/generated/numbers.tex
+    assert str(SP[m]["rerun"]["flips"]) == NUM[f"{p}RerunFlips"]
+    assert str(SP[m]["jpeg_off"]["flips"]) == NUM[f"{p}JpegFlips"]
+    assert sorted(SP[m][s]["flips"] for s in SHAMS) == sorted(
+        int(x) for x in re.findall(r"\d+", NUM[f"Sham{p}FlipsList"]))
+
+
+# ---------------------------------------------------------------- the LIBERO-Object cells (only with ANALYSIS_JSON)
+def object_cell(model, kind):
+    if OBJ is None or kind in OBJ_NOT_RUN:
+        return None
+    name = f"{model}_object_{kind}"
+    c = OBJ["cells"].get(name, {})
+    if kind == "reference":
+        r = OBJ["readings"].get(model, {})
+        k = r.get("reference_success")
+        return {"k": k} if k is not None else None
+    if not c.get("valid") or "flips" not in c:
+        return None
+    return {k: c[k] for k in ("k", "lost", "gained", "flips", "diff", "lo", "hi", "p")}
+
+
+OB = {m: {k: object_cell(m, k) for k in ["reference", "rerun"] + STEPS + SHAMS} for m, _, _ in MODELS}
+
+# ---------------------------------------------------------------- macros
+M = {}
+for m, _, p in MODELS:
+    r = CTRL["readings"][m]
+    M[f"{p}MildMean"] = f"{r['steps_mean']:.1f}"     # C: mean flips of JPEG off and bilinear
+    M[f"{p}ShamMean"] = f"{r['sham_mean']:.1f}"      # S: mean flips of the three sham cells
+    assert r["floor"] == SP[m]["rerun"]["flips"]
+
+# design constants of the LIBERO-Object plan, fixed before any of its cells ran (not outcomes)
+pub = PLAN_CELLS["published_object_success"]
+band = PLAN_CELLS["reference_band_points"]
+M["ObjMaxSteps"] = str(PLAN_CELLS["max_steps"])
+M["ObjSettleSteps"] = str(PLAN_CELLS["num_steps_wait"])
+M["ObjNCells"] = str(len(PLAN_CELLS["cells"]))
+M["ObjBandPts"] = str(band)
+for m, _, p in MODELS:                              # as reference_band() of second_suite/analysis.py
+    rate = pub[m]["rate"]
+    centre, half = round(rate * 500), band * 500 // 100
+    M[f"ObjPub{p}"] = f"{100 * rate:.1f}"
+    M[f"ObjBand{p}Lo"] = str(max(0, centre - half))
+    M[f"ObjBand{p}Hi"] = str(min(500, centre + half))
+sizes = PLAN_SIZES["agentview"]
+M["ObjSizeJpeg"] = f"{sizes['jpeg_off']['mean']:.2f}"
+M["ObjSizeBil"] = f"{sizes['bilinear']['mean']:.2f}"
+M["ObjSizeQ"] = f"{sizes['jpeg_q94']['mean']:.2f}"
+M["ObjMinExcess"] = "10"                            # second_suite/PLAN.md section 4, item 1
+assert re.search(r"C - F >= 10", (repo / "second_suite/PLAN.md").read_text())
+
+# the sentences of the writing branch (second_suite/PLAN.md section 6), as printed by second_suite/analysis.py
+SPATIAL_TITLE = "Outcome Fragility of Two OpenVLA Policies Under Small Evaluation Image Changes in LIBERO-Spatial"
+SPATIAL_CONCLUSION = ("A meaningless change of about one intensity level flips at least half as many episodes above "
+                      "an identical-rerun floor as the image steps of the evaluator on LIBERO-Spatial.")
+LEAD = {"repeats": "We find that", "does not repeat": SPATIAL_CONCLUSION[:-len(" on LIBERO-Spatial.")],
+        "the two policies differ": SPATIAL_CONCLUSION[:-len(" on LIBERO-Spatial.")]}
+
+
+def pending(slot):
+    return r"\textbf{[LIBERO-Object, " + slot + r": sentence of the pre-registered writing branch, pending]}"
+
+
+if OBJ is None:
+    M.update(ObjReady="N", ObjBranch="pending", ObjTitle=SPATIAL_TITLE, ObjMethods=pending("setup"),
+             ObjAbstract=pending("abstract"), ObjResults=pending("results"), ObjDiscussion=pending("discussion"),
+             ObjConclusionFirst=SPATIAL_CONCLUSION + " " + pending("conclusion"),
+             ObjLimitations=pending("limitations"))
+else:
+    w = OBJ["writing"]
+    branch = w["branch"]
+    assert w["title"].startswith("Outcome Fragility")
+    if w["conclusion"]:
+        end = w["conclusion"]
+        assert end.startswith("... ")
+        first = LEAD[branch] + " " + end[len("... "):]
+    else:                                           # not answered: the first sentence stays unchanged
+        first = SPATIAL_CONCLUSION
+    M.update(ObjReady="Y", ObjBranch=branch, ObjTitle=w["title"], ObjMethods=" ".join(map(tex_text, w["methods"])),
+             ObjAbstract=" ".join(map(tex_text, w["abstract"])), ObjResults=" ".join(map(tex_text, w["results"])),
+             ObjDiscussion=tex_text(w["discussion"]) if w["discussion"] else "", ObjConclusionFirst=tex_text(first),
+             ObjLimitations=tex_text(w["limitations"]))
+
+with open(paper / "generated/numbers_ral.tex", "w") as fh:
+    fh.write("% Generated by scripts/make_ral_assets.py. Do not edit by hand.\n")
+    for k, v in M.items():
+        fh.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
+
+
+# ---------------------------------------------------------------- Table I
+def cells_of(c, kind, suite):
+    if suite == "object" and kind in OBJ_NOT_RUN:
+        return r"\multicolumn{4}{c}{not run}"
+    if c is None:
+        return r"\multicolumn{4}{c}{pending}"
+    if kind == "reference":
+        return f"{c['k']} & \\multicolumn{{3}}{{c}}{{reference cell}}"
+    return f"{c['k']} & {c['lost']} / {c['gained']} & {sg(c['diff'])} [{sg(c['lo'])}, {sg(c['hi'])}] & {pfmt(c['p'])}"
+
+
+rows = []
+for m, name, _ in MODELS:
+    for i, kind in enumerate(["reference", "rerun"] + STEPS + SHAMS):
+        lead = name if i == 0 else ""
+        rows.append(f"{lead} & {ROWNAME[kind]} & {KIND[kind]} & {cells_of(SP[m][kind], kind, 'spatial')} & "
+                    f"{cells_of(OB[m][kind], kind, 'object')} \\\\")
+    if m == "openvla7b":
+        rows.append(r"\midrule")
+table = r"""% Generated by scripts/make_ral_assets.py from paper/generated/all_numbers.json, results/controls/summary.json
+% and, once the LIBERO-Object reading is final, the output of second_suite/analysis.py.
+\begin{table*}[t]
+\caption{Paired results, 500 episodes per cell (10 tasks $\times$ 50 stored initial states), each cell paired with the reference cell of its model and suite. Kind: floor, the identical rerun; step, an image step of the evaluator changed; sham, a meaningless change of about one intensity level. Lost / gained: episodes that succeed under the reference and fail under the cell, and the reverse; their sum is the number of flips. Change: cell minus reference, in percentage points, with a 95\% percentile bootstrap interval over the paired episodes, computed exactly. $p$: exact two-sided McNemar test, unadjusted (Section~\ref{sec:stats}).}
+\label{tab:main}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lllrrcrrrcr@{}}
+\toprule
+ & & & \multicolumn{4}{c}{LIBERO-Spatial} & \multicolumn{4}{c}{LIBERO-Object} \\
+\cmidrule(lr){4-7}\cmidrule(l){8-11}
+Model & Cell & Kind & Succ. & Lost / gained & Change [95\% interval] & $p$ & Succ. & Lost / gained & Change [95\% interval] & $p$ \\
+\midrule
+""" + "\n".join(rows) + r"""
+\bottomrule
+\end{tabular}}
+\end{table*}
+"""
+(paper / "generated/table_main.tex").write_text(table)
+
+# ---------------------------------------------------------------- Fig. 2: net change against flips, every comparison
+for f in glob.glob("/usr/share/fonts/truetype/liberation/LiberationSerif-*.ttf"):
+    font_manager.fontManager.addfont(f)
+plt.rcParams.update({"font.family": "Liberation Serif", "font.size": 7.5, "pdf.fonttype": 42,
+                     "mathtext.fontset": "custom", "mathtext.rm": "Liberation Serif",
+                     "mathtext.it": "Liberation Serif:italic", "axes.linewidth": 0.6, "xtick.major.width": 0.6,
+                     "ytick.major.width": 0.6, "axes.spines.top": False, "axes.spines.right": False})
+BLUE, ORANGE, VERM, GREY, INK = "#0072B2", "#E69F00", "#D55E00", "#666666", "#222222"
+TEXTW = 7.0
+MARK = {"jpeg_off": "o", "bilinear": "D", "crop_off": "s", "render224": "^", "sham_noise_seed1": "o",
+        "sham_noise_seed2": "o", "sham_jpeg_q94": "D"}
+suites = [("spatial", SP, "LIBERO-Spatial")] + ([("object", OB, "LIBERO-Object")] if OBJ is not None else [])
+fig, axes = plt.subplots(len(suites), 2, figsize=(TEXTW, 2.05 * len(suites)), squeeze=False,
+                         gridspec_kw={"width_ratios": [1.45, 1]})
+letters = iter("abcdefgh")
+for row, (suite, data, sname) in enumerate(suites):
+    for col, (m, name, _) in enumerate(MODELS):
+        ax = axes[row][col]
+        col_m = BLUE if m == "openvla7b" else ORANGE
+        pts = [c for c in data[m].values() if c is not None and "flips" in c]
+        xmax = max(100 if m == "openvla7b" else 22, 1.1 * max([c["flips"] for c in pts] or [0]))
+        ymax = max(26 if m == "openvla7b" else 14, 1.15 * max([abs(c["gained"] - c["lost"]) for c in pts] or [0]))
+        f = np.linspace(0, xmax, 300)
+        ax.fill_between(f, -Z * np.sqrt(f), Z * np.sqrt(f), color="#ececec", lw=0)
+        ax.plot(f, Z * np.sqrt(f), color=GREY, lw=0.6)
+        ax.plot(f, -Z * np.sqrt(f), color=GREY, lw=0.6)
+        ax.axhline(0, color=INK, lw=0.5)
+        if m == "openvla7b" and suite == "spatial":  # the smallest loss that matters, fixed for LIBERO-Spatial
+            thr = -int(NUM["ThresholdEp"])
+            ax.axhline(thr, color=VERM, lw=0.7, ls=(0, (3, 2)))
+            ax.text(xmax * 0.015, thr - 0.8, f"net loss of {NUM['ThresholdPts']} points ({NUM['ThresholdEp']} episodes)",
+                    fontsize=6, color=INK, va="top", ha="left")
+        ref = data[m]["reference"]
+        if ref is not None and 500 - ref["k"] < 50:    # near full success: G <= failures caps the net change
+            fails = 500 - ref["k"]
+            fc = np.linspace(0, xmax, 50)
+            ax.plot(fc, 2 * fails - fc, color=col_m, lw=0.8, ls=(0, (3, 1.5)))
+            ax.text(xmax * 0.42, -ymax * 0.82, f"ceiling: $G - L \\leq {2 * fails} - f$",
+                    fontsize=6, ha="right", va="center", color=INK)
+        rr = data[m]["rerun"]
+        if rr is not None:
+            ax.axvline(rr["flips"], color=INK, lw=0.6, ls=(0, (1, 1.5)))
+            ax.text(rr["flips"] + xmax * 0.012, ymax * 0.9, "rerun floor", fontsize=6, ha="left", va="top", color=INK)
+            ax.scatter(rr["flips"], rr["gained"] - rr["lost"], marker="x", s=24, color=INK, lw=1.0, zorder=4)
+        for kind in STEPS:
+            c = data[m][kind]
+            if c is not None:
+                ax.scatter(c["flips"], c["gained"] - c["lost"], marker=MARK[kind], s=24, color=col_m,
+                           edgecolor="white", lw=0.5, zorder=3)
+        for kind in SHAMS:
+            c = data[m][kind]
+            if c is not None:
+                ax.scatter(c["flips"], c["gained"] - c["lost"], marker=MARK[kind], s=24, facecolor="white",
+                           edgecolor=col_m, lw=0.9, zorder=3)
+        ax.set_xlim(0, xmax)
+        ax.set_ylim(-ymax, ymax)
+        ax.set_title(f"({next(letters)}) {name}, {sname}", fontsize=7.5, pad=3)
+        ax.tick_params(labelsize=6.5, length=2, pad=1)
+        if row == len(suites) - 1:
+            ax.set_xlabel("Episodes that change outcome, $f$ (of 500)", labelpad=1)
+        if col == 0:
+            ax.set_ylabel("Gained $-$ lost (episodes)", labelpad=1)
+hand = [Line2D([], [], marker="x", ls="", color=INK, ms=4, label="identical rerun (floor)"),
+        Line2D([], [], marker="o", ls="", color=GREY, ms=4, label="JPEG off"),
+        Line2D([], [], marker="D", ls="", color=GREY, ms=3.5, label="bilinear resize"),
+        Line2D([], [], marker="s", ls="", color=GREY, ms=4, label="crop step off"),
+        Line2D([], [], marker="^", ls="", color=GREY, ms=4, label="render at 224"),
+        Line2D([], [], marker="o", ls="", markerfacecolor="white", markeredgecolor=GREY, ms=4,
+               label="sham: noise of one level (two draws)"),
+        Line2D([], [], marker="D", ls="", markerfacecolor="white", markeredgecolor=GREY, ms=3.5,
+               label="sham: JPEG quality 94"),
+        Line2D([], [], color="#bbbbbb", lw=4, label="95% band, ±1.96√f")]
+fig.legend(handles=hand, fontsize=6.3, frameon=False, loc="lower center", ncol=4, handletextpad=0.3,
+           columnspacing=1.0, bbox_to_anchor=(0.5, 0.0))
+fig.tight_layout(pad=0.3, rect=(0, 0.13 / len(suites), 1, 1))
+fig.savefig(paper / "figures/flips_net.pdf", metadata={"CreationDate": None})
+plt.close(fig)
+
+for k, v in M.items():
+    print(f"{k} = {v}")

@@ -1,0 +1,6 @@
+\section{A Second Suite: LIBERO-Object}
+\label{sec:object}
+
+To test whether the reading belongs to one set of scenes, we repeat the design on LIBERO-Object, where grocery items stand on the floor and the robot picks one and places it in a basket. The plan, with its reading rule and the sentences for every possible outcome, was committed to the public repository before any of its \ObjNCells{} cells ran; this section, the LIBERO-Object columns of Table~\ref{tab:main} and the abstract follow it. Each policy runs anew, in one batch, with its released LIBERO-Object checkpoint: the reference, the identical rerun, JPEG off, the bilinear kernel and the three shams, with \ObjMaxSteps{} policy steps per episode; the crop step and rendering at \InputRes{} are not run. On first frames JPEG off changes the input by \ObjSizeJpeg{} levels, the bilinear kernel by \ObjSizeBil{} and the JPEG-\ShamJpegQuality{} sham by \ObjSizeQ, so the shams again match the mild steps. The ratio is estimated only if the steps flip at least \ObjMinExcess{} episodes more than the rerun, a rule stricter than the one used on LIBERO-Spatial. \ObjMethods
+
+\ObjResults

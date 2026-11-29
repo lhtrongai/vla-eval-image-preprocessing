@@ -226,3 +226,13 @@ paper/*.blg
 paper/*.log
 paper/*.synctex.gz
 paper/preprint.pdf
+paper_ral/*.aux
+paper_ral/*.bbl
+paper_ral/*.fls
+paper_ral/*.fdb_latexmk
+paper_ral/*.out
+paper_ral/*.blg
+paper_ral/*.log
+paper_ral/*.synctex.gz
+paper_ral/main.pdf
+paper_ral/journal.pdf
