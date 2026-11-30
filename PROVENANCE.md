@@ -32,3 +32,11 @@ The plan of the second suite (`second_suite/PLAN.md`: cells, sizes of the change
 | Logs, validity checks and the single reading (`results/second_suite/summary.json`, `summary.md`) committed | 2026-11-29 18:59 |
 
 Fourteen cells of 500 episodes ran on eight pods with the same host CPU model and GPU driver; thirteen pods on another CPU model removed themselves before any episode (host check of the plan). The batch billed 51.36 GPU-hours of the 70 allowed by the plan.
+
+## Four runs per pipeline and a second policy family
+
+The plan (`draws_and_second_family/PLAN.md`: cells, checks before the π0.5 cells, decision rule, readings, the sentences of every outcome, validity checks, budget) was committed and pushed before any of its cells ran, and its code, analysis script and tests (`draws_and_second_family/code_sha256.txt` and the files it lists) in a later commit, also before any cell; the commit times are in the git history.
+
+| Event | Time (UTC) |
+|---|---|
+| Plan committed and pushed (`draws_and_second_family/PLAN.md`) | 2026-11-30 19:45 |

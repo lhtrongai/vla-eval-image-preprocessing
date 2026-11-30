@@ -125,6 +125,10 @@ For OpenVLA-7B, most flips of the mild steps therefore reflect sensitivity to an
 
 `second_suite/PLAN.md` asks whether this finding repeats on LIBERO-Object: for both policies, the reference, an identical rerun, JPEG off, bilinear and the same three sham cells, all run anew in one batch (14 cells of 500 episodes), with the per-suite checkpoints and the training-look textures. It fixes the reading rule in formulas (including when the ratio is not estimable because the steps flip too few episodes above the rerun floor), the validity checks, the text of the paper for each outcome and the budget, and it was committed with the code, the analysis script (`second_suite/analysis.py`) and its tests before any of these cells ran. How to run them, with the pod self-removal through the RunPod API: `second_suite/RUN_GUIDE.md`.
 
+## Four runs per pipeline and a second policy family (plan fixed before the runs)
+
+`draws_and_second_family/PLAN.md` adds the last two experiments. First, OpenVLA-7B on LIBERO-Spatial with four runs per pipeline (one without noise and three with independent noise of one intensity level, JPEG round trip on and off) settles whether turning the JPEG round trip off costs 3 points or more, a question one run per pipeline left open. Second, π0.5 on LIBERO-10 through openpi (reference, identical rerun with the sampling noise fixed per query, three noise draws on both camera images) asks whether the same fragility holds outside the OpenVLA family, with OpenVLA-OFT on LIBERO-10 as the fallback fixed in advance. The plan fixes the cells, the checks before the π0.5 cells, the decision rule, the readings and the sentences of every outcome, the validity checks and the budget; the code, the analysis script (`draws_and_second_family/analysis.py`) and the tests were committed before any of these cells ran. How to run them: `draws_and_second_family/RUN_GUIDE.md`. Its one change to the shared code (`scripts/image_pipeline.py` lets the noise run with the JPEG round trip off) changes the hash of that file, so the analysis of `second_suite/` runs at its own commit.
+
 ## Repository layout
 
 | Path | Contents |
@@ -142,6 +146,7 @@ For OpenVLA-7B, most flips of the mild steps therefore reflect sensitivity to an
 | `results/open_loop/` | Summary of the open-loop check (`summary.json`) and its run log. |
 | `controls/` | Plan of the sham and CPU controls (`PLAN.md`), the cells (`cells.json`), the code hashes they must run with, the pod scripts and the run guide. |
 | `scripts/sham_control_analysis.py` | Checks the control cells and applies the reading rule of `controls/PLAN.md`. |
+| `draws_and_second_family/` | Plan of the four-run and second-policy cells (`PLAN.md`), the cells and pods (`cells.json`), the code hashes, the pod scripts, the π0.5 setup, policy server and LIBERO client (`pi05_*`), the run guide, the analysis (`analysis.py`) and its tests. |
 | `second_suite/` | Plan of the LIBERO-Object cells (`PLAN.md`), the cells (`cells.json`), the code hashes, the pod scripts (with self-removal through the RunPod API and `check_pods.ps1` for the operator's computer), the run guide, the size measurement of the shams on LIBERO-Object (`measure_sham_sizes.py`, `frames/`), the analysis (`analysis.py`) and its tests. |
 
 ## License

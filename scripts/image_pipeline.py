@@ -36,7 +36,7 @@ SAVE_POLICY_INPUTS = os.environ.get("SAVE_POLICY_INPUTS", "0") == "1"
 IMAGE_VARIANT = os.environ.get("IMAGE_VARIANT", "").lower()
 assert IMAGE_VARIANT in ("", "bilinear", "render224", "jpeg_q94", "noise"), \
     f"IMAGE_VARIANT must be bilinear, render224, jpeg_q94 or noise, got {IMAGE_VARIANT!r}"
-assert not (IMAGE_VARIANT and JPEG_ROUNDTRIP == "off"), "change one step at a time"
+assert not (IMAGE_VARIANT not in ("", "noise") and JPEG_ROUNDTRIP == "off"), "change one step at a time (only the noise also runs with the JPEG round trip off)"
 RENDER_RESOLUTION = 224 if IMAGE_VARIANT == "render224" else 256
 OFFICIAL_JPEG_QUALITY = 95
 JPEG_QUALITY = 94 if IMAGE_VARIANT == "jpeg_q94" else OFFICIAL_JPEG_QUALITY

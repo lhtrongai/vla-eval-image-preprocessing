@@ -1,0 +1,872 @@
+{
+ "_about": "Cells and pods of draws_and_second_family/PLAN.md. Read by draws_and_second_family/run_cell.py (to run them), run_pod.sh, the pod scripts, check_pods.ps1 and analysis.py (to check and read them).",
+ "required_cpu": "AMD EPYC 7663 56-Core Processor",
+ "required_gpu": "NVIDIA RTX PRO 4500 Blackwell",
+ "out_root": "/workspace/runs/draws_and_second_family",
+ "code_dir": "/root/draws_code/scripts",
+ "driver_file": "/workspace/runs/draws_and_second_family/driver.txt",
+ "budget": {
+  "gpu_hours": 45,
+  "usd_per_gpu_hour": 0.72,
+  "pull_logs_hours": 1.0
+ },
+ "num_steps_wait": 10,
+ "max_policy_steps": {
+  "openvla7b": 220,
+  "pi05": 520,
+  "oft": 520
+ },
+ "reference_band_points": 5,
+ "published": {
+  "pi05": {
+   "rate": "0.924",
+   "source": "openpi examples/libero/README.md at 215abfb: pi0.5 @ 30k (finetuned), LIBERO-10 92.4"
+  },
+  "oft": {
+   "rate": "0.945",
+   "source": "OpenVLA-OFT (Kim et al., 2025): LIBERO-Long (LIBERO-10), 94.5%, 500 trials"
+  }
+ },
+ "python": {
+  "openvla7b": "/workspace/venvs/openvla/bin/python",
+  "oft": "/workspace/venvs/oft/bin/python"
+ },
+ "runner": {
+  "openvla7b": "run_openvla_libero_logged.py",
+  "oft": "run_oft_libero_logged.py",
+  "pi05": "pi05_libero_runner.py"
+ },
+ "image_check": {
+  "openvla7b": [
+   "openvla",
+   "libero_spatial"
+  ],
+  "oft": [
+   "oft",
+   "libero_spatial"
+  ],
+  "_why": "check_image_variants.py holds reference noise digests for LIBERO-Spatial and LIBERO-Object only; the LIBERO-10 key of the fallback is checked by test_shared_code.py and by analysis.py on every episode"
+ },
+ "checkpoints": {
+  "openvla7b": {
+   "repo": "openvla/openvla-7b-finetuned-libero-spatial",
+   "revision": "962318cec55ac10993ff0f5f43eda9a270b4c873"
+  },
+  "oft": {
+   "repo": "moojink/openvla-7b-oft-finetuned-libero-10",
+   "revision": "95220f9a3421a7ff12d4218e73d09ade830fa9a3"
+  }
+ },
+ "eval_code": {
+  "openvla7b": {
+   "root": "/workspace/openvla",
+   "field": "openvla_commit",
+   "commit": "c8f03f48af692657d3060c19588038c7220e9af9"
+  },
+  "oft": {
+   "root": "/workspace/openvla-oft",
+   "field": "oft_commit",
+   "commit": "e4287e94541f459edc4feabc4e181f537cd569a8"
+  }
+ },
+ "libero": {
+  "openvla7b": {
+   "package": "/workspace/LIBERO/libero/libero",
+   "srgb_tagged_files": 4,
+   "textures_sha1": {
+    "textures/light-gray-floor-tile.png": "8a9382967918924988e5f8b79fd2a563c11dea3d",
+    "textures/tile_grigia_caldera_porcelain_floor.png": "8a9382967918924988e5f8b79fd2a563c11dea3d",
+    "stable_hope_objects/salad_dressing/texture_map.png": "3f4f37845ba70af0688ad5620c2b5a6954f6c983",
+    "stable_hope_objects/new_salad_dressing/texture_map.png": "3f4f37845ba70af0688ad5620c2b5a6954f6c983"
+   },
+   "_what": "the LIBERO package with its textures as shipped, as in every registered LIBERO-Spatial cell"
+  },
+  "oft": {
+   "package": "/workspace/LIBERO-linear/libero/libero",
+   "srgb_tagged_files": 0,
+   "copy_of": "/workspace/LIBERO",
+   "config_dir": "/workspace/.libero-linear",
+   "make_copy": "/workspace/libero-vla-eval/env/make_linear_texture_assets.py",
+   "textures_sha1": {
+    "textures/light-gray-floor-tile.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+    "textures/tile_grigia_caldera_porcelain_floor.png": "18d7fafc8039c66cf8d6f97d5253312b3dc49c24",
+    "stable_hope_objects/salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658",
+    "stable_hope_objects/new_salad_dressing/texture_map.png": "5300cb4f97e8031e5314aee4941c5e111eaa0658"
+   },
+   "_what": "the training-look LIBERO copy of second_suite/PLAN.md"
+  }
+ },
+ "versions": {
+  "openvla7b": {
+   "torch": "2.8.0+cu128",
+   "mujoco": "3.3.7",
+   "robosuite": "1.4.1",
+   "numpy": "1.26.4",
+   "transformers": "4.40.1",
+   "tensorflow": "2.16.2"
+  },
+  "oft": {
+   "torch": "2.8.0+cu128",
+   "mujoco": "3.3.7",
+   "robosuite": "1.4.1",
+   "numpy": "1.26.4",
+   "transformers": "4.40.1",
+   "tensorflow": "2.16.2"
+  },
+  "pi05_client": {
+   "python": "3.8",
+   "mujoco": "3.2.3",
+   "robosuite": "1.4.1",
+   "numpy": "1.22.4",
+   "torch": "1.11.0+cu113"
+  },
+  "pi05_server": {
+   "python": "3.11.9",
+   "jax": "0.5.3",
+   "jaxlib": "0.5.3",
+   "flax": "0.10.2",
+   "numpy": "1.26.4"
+  }
+ },
+ "env": {
+  "HF_HOME": "/workspace/hf_cache",
+  "HF_HUB_ENABLE_HF_TRANSFER": "0",
+  "MUJOCO_GL": "egl",
+  "TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD": "1",
+  "TZ": "ICT-7",
+  "SAVE_POLICY_INPUTS": "1"
+ },
+ "model_env": {
+  "openvla7b": {
+   "PYTHONPATH": "/workspace/LIBERO",
+   "LIBERO_CONFIG_PATH": "/workspace/.libero"
+  },
+  "oft": {
+   "PYTHONPATH": "/workspace/LIBERO-linear",
+   "LIBERO_CONFIG_PATH": "/workspace/.libero-linear"
+  }
+ },
+ "external_code_sha256": {
+  "episode_logging.py": "2c2f725108fe961d91066664e523505abfee49bb128f3f5f862d5caace034c68",
+  "per_camera_textures.py": "7c370893745ab467927be736d211b38e15c6fdccdb50f5ba2a10a0f3939159e5"
+ },
+ "pi05": {
+  "openpi_repo": "https://github.com/Physical-Intelligence/openpi.git",
+  "openpi_commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "libero_commit": "f78abd68ee283de9f9be3c8f7e2a9ad60246e95c",
+  "config": "pi05_libero",
+  "uv_version": "0.11.32",
+  "server_python": "3.11.9",
+  "client_python": "3.8",
+  "torch_index": "https://download.pytorch.org/whl/cu113",
+  "port": 8000,
+  "xla_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_autotune_level=0",
+  "action_horizon": 10,
+  "action_dim": 32,
+  "max_policy_steps": 520,
+  "checkpoint": {
+   "bucket": "openpi-assets",
+   "prefix": "checkpoints/pi05_libero/",
+   "files": {
+    "assets/physical-intelligence/libero/norm_stats.json": {
+     "size": 1914,
+     "generation": "1757354341826612",
+     "crc32c": "l595yA==",
+     "md5": "A9ECp3wKo0Ovv3VpyXu8ug=="
+    },
+    "params/_METADATA": {
+     "size": 23493,
+     "generation": "1757354341847223",
+     "crc32c": "Pv6Rvg==",
+     "md5": "h87nNUGOGM+SlQTXZuiH5w=="
+    },
+    "params/_sharding": {
+     "size": 17952,
+     "generation": "1757354341829429",
+     "crc32c": "LEfJOw==",
+     "md5": "uQbKjd0yzEAsRluwGbXx7g=="
+    },
+    "params/array_metadatas/process_0": {
+     "size": 9062,
+     "generation": "1757354341837422",
+     "crc32c": "PlgOXQ==",
+     "md5": "6L3QQHzl7m1hSqp/D9Ilrw=="
+    },
+    "params/d/98a77a52a8eb845ae4830eb7fe983979": {
+     "size": 42307,
+     "generation": "1757354341898666",
+     "crc32c": "SGdLxw==",
+     "md5": "yR0NA7yotjSH8i6fOWmjEQ=="
+    },
+    "params/manifest.ocdbt": {
+     "size": 120,
+     "generation": "1757354341840925",
+     "crc32c": "SGdLxw==",
+     "md5": "ScBVzgi9/ARq6oxG/2fzaw=="
+    },
+    "params/ocdbt.process_0/d/0eaaecefaa9720d30a32cc56e65fd345": {
+     "size": 2449323387,
+     "generation": "1757354342041664",
+     "crc32c": "RnXVZg=="
+    },
+    "params/ocdbt.process_0/d/155391c1cbf93a1be16266de052e5b48": {
+     "size": 2307885530,
+     "generation": "1757354341926731",
+     "crc32c": "Zdn1CA=="
+    },
+    "params/ocdbt.process_0/d/2b6985f48e9da86f68627a7608c5bc25": {
+     "size": 1077,
+     "generation": "1757354341840735",
+     "crc32c": "SGdLxw==",
+     "md5": "9FWQ08KGmJK/8T7dQ0vkQg=="
+    },
+    "params/ocdbt.process_0/d/475fab3ee8821662585a8cde3eb32e22": {
+     "size": 2150232827,
+     "generation": "1757354341938583",
+     "crc32c": "yuEuTQ=="
+    },
+    "params/ocdbt.process_0/d/6c54da5a6f62c20a09c0f3f8c3329e00": {
+     "size": 1608436908,
+     "generation": "1757354341906218",
+     "crc32c": "gpmyhg=="
+    },
+    "params/ocdbt.process_0/d/896bf93c5cf2e8ddd274a6ea0a2feec0": {
+     "size": 2240080987,
+     "generation": "1757354341915025",
+     "crc32c": "4+0XtA=="
+    },
+    "params/ocdbt.process_0/d/bc613ff288a162563e622d01bb60622a": {
+     "size": 217,
+     "generation": "1757354341886074",
+     "crc32c": "SGdLxw==",
+     "md5": "wenKw3gyf+/fW/vslaBp7Q=="
+    },
+    "params/ocdbt.process_0/d/bda87d9791f23df771cd2d15293780cc": {
+     "size": 2926522,
+     "generation": "1757354341848154",
+     "crc32c": "Ibt0iQ==",
+     "md5": "vYZMwVn2STx4dPZljLmW3Q=="
+    },
+    "params/ocdbt.process_0/d/efbb46173882cb35ed41ffe0c2db8a5e": {
+     "size": 1680102856,
+     "generation": "1757354341921326",
+     "crc32c": "nhZ3lQ=="
+    },
+    "params/ocdbt.process_0/manifest.ocdbt": {
+     "size": 322,
+     "generation": "1757354341843968",
+     "crc32c": "SGdLxw==",
+     "md5": "+aR0apS1rB7YibqQ1VVA7w=="
+    }
+   },
+   "total_bytes": 12439085481,
+   "written": "2025-09-08"
+  },
+  "tokenizer": {
+   "bucket": "big_vision",
+   "object": "paligemma_tokenizer.model",
+   "size": 4264023,
+   "generation": "1711547605575873",
+   "crc32c": "cKDEzw==",
+   "md5": "FCCtyYVnIKVZ6KhyhLGV4g=="
+  },
+  "client_env": {
+   "MUJOCO_GL": "egl",
+   "MUJOCO_EGL_DEVICE_ID": "0",
+   "PYOPENGL_PLATFORM": "egl",
+   "TZ": "ICT-7"
+  },
+  "homes": {
+   "volume": "/workspace/pi05",
+   "container": "/root/pi05"
+  },
+  "volume_min_free_gb": 40,
+  "check_observations": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "timing": {
+   "policy_steps": 100,
+   "setup_hours": 0.4,
+   "steps_per_episode": 320,
+   "episodes": 500,
+   "max_projected_hours": 3.6
+  },
+  "server_start_timeout_minutes": 25,
+  "checks_dir": "/workspace/runs/draws_and_second_family/pi05"
+ },
+ "prefetch_pod": "openvla7b-spatial-noise-seed3",
+ "pods": {
+  "openvla7b-spatial-noise-seed3": {
+   "expected_hours": 5.2,
+   "deadline_hours": 6.5,
+   "setup_limit_minutes": 45
+  },
+  "openvla7b-spatial-jpeg-off-noise-seed4": {
+   "expected_hours": 5.2,
+   "deadline_hours": 6.5,
+   "setup_limit_minutes": 45
+  },
+  "openvla7b-spatial-jpeg-off-noise-seed5": {
+   "expected_hours": 5.2,
+   "deadline_hours": 6.5,
+   "setup_limit_minutes": 45
+  },
+  "openvla7b-spatial-jpeg-off-noise-seed6": {
+   "expected_hours": 5.2,
+   "deadline_hours": 6.5,
+   "setup_limit_minutes": 45
+  },
+  "pi05-reference": {
+   "expected_hours": 3.3,
+   "deadline_hours": 5.5,
+   "setup_limit_minutes": 90
+  },
+  "pi05-rerun": {
+   "expected_hours": 2.9,
+   "deadline_hours": 4.5,
+   "setup_limit_minutes": 60
+  },
+  "pi05-noise-seed1": {
+   "expected_hours": 2.9,
+   "deadline_hours": 4.5,
+   "setup_limit_minutes": 60
+  },
+  "pi05-noise-seed2": {
+   "expected_hours": 2.9,
+   "deadline_hours": 4.5,
+   "setup_limit_minutes": 60
+  },
+  "pi05-noise-seed3": {
+   "expected_hours": 2.9,
+   "deadline_hours": 4.5,
+   "setup_limit_minutes": 60
+  },
+  "oft-libero10": {
+   "expected_hours": 10.4,
+   "deadline_hours": 12.5,
+   "setup_limit_minutes": 75
+  }
+ },
+ "pi05_single_pod": {
+  "label": "pi05-reference",
+  "expected_hours": 13.5,
+  "deadline_hours": 16.0,
+  "setup_limit_minutes": 90,
+  "cells": [
+   "pi05_libero10_reference",
+   "pi05_libero10_noise_seed1",
+   "pi05_libero10_noise_seed2",
+   "pi05_libero10_noise_seed3",
+   "pi05_libero10_rerun"
+  ]
+ },
+ "other_pods": {
+  "api-selftest": {
+   "expected_hours": 0.05,
+   "deadline_hours": 0.25
+  },
+  "pull-logs": {
+   "expected_hours": 0.5,
+   "deadline_hours": 1.0
+  }
+ },
+ "cells": [
+  {
+   "name": "openvla7b_spatial_sham_noise_seed3",
+   "experiment": 1,
+   "model": "openvla7b",
+   "pipeline": "jpeg_on",
+   "role": "noise",
+   "pod": "openvla7b-spatial-noise-seed3",
+   "env": {
+    "JPEG_ROUNDTRIP": "on",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "3"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--model_family",
+      "openvla",
+      "--pretrained_checkpoint",
+      "openvla/openvla-7b-finetuned-libero-spatial",
+      "--task_suite_name",
+      "libero_spatial",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "JPEG round trip on (official), every processor input (after the crop step) moves by one level, draw 3"
+  },
+  {
+   "name": "openvla7b_spatial_jpeg_off_noise_seed4",
+   "experiment": 1,
+   "model": "openvla7b",
+   "pipeline": "jpeg_off",
+   "role": "noise",
+   "pod": "openvla7b-spatial-jpeg-off-noise-seed4",
+   "env": {
+    "JPEG_ROUNDTRIP": "off",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "4"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--model_family",
+      "openvla",
+      "--pretrained_checkpoint",
+      "openvla/openvla-7b-finetuned-libero-spatial",
+      "--task_suite_name",
+      "libero_spatial",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "JPEG round trip off, every processor input (after the crop step) moves by one level, draw 4"
+  },
+  {
+   "name": "openvla7b_spatial_jpeg_off_noise_seed5",
+   "experiment": 1,
+   "model": "openvla7b",
+   "pipeline": "jpeg_off",
+   "role": "noise",
+   "pod": "openvla7b-spatial-jpeg-off-noise-seed5",
+   "env": {
+    "JPEG_ROUNDTRIP": "off",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "5"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--model_family",
+      "openvla",
+      "--pretrained_checkpoint",
+      "openvla/openvla-7b-finetuned-libero-spatial",
+      "--task_suite_name",
+      "libero_spatial",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "JPEG round trip off, every processor input (after the crop step) moves by one level, draw 5"
+  },
+  {
+   "name": "openvla7b_spatial_jpeg_off_noise_seed6",
+   "experiment": 1,
+   "model": "openvla7b",
+   "pipeline": "jpeg_off",
+   "role": "noise",
+   "pod": "openvla7b-spatial-jpeg-off-noise-seed6",
+   "env": {
+    "JPEG_ROUNDTRIP": "off",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "6"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--model_family",
+      "openvla",
+      "--pretrained_checkpoint",
+      "openvla/openvla-7b-finetuned-libero-spatial",
+      "--task_suite_name",
+      "libero_spatial",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "JPEG round trip off, every processor input (after the crop step) moves by one level, draw 6"
+  },
+  {
+   "name": "pi05_libero10_reference",
+   "experiment": 2,
+   "model": "pi05",
+   "role": "reference",
+   "pod": "pi05-reference",
+   "env": {},
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--resize_size",
+      "224",
+      "--replan_steps",
+      "5",
+      "--task_suite_name",
+      "libero_10",
+      "--num_steps_wait",
+      "10",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "pi0.5 as released (openpi image handling), fixed sampling noise per query"
+  },
+  {
+   "name": "pi05_libero10_rerun",
+   "experiment": 2,
+   "model": "pi05",
+   "role": "rerun",
+   "pod": "pi05-rerun",
+   "env": {},
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--resize_size",
+      "224",
+      "--replan_steps",
+      "5",
+      "--task_suite_name",
+      "libero_10",
+      "--num_steps_wait",
+      "10",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "identical rerun of the reference"
+  },
+  {
+   "name": "pi05_libero10_noise_seed1",
+   "experiment": 2,
+   "model": "pi05",
+   "role": "noise",
+   "pod": "pi05-noise-seed1",
+   "env": {
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "1"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--resize_size",
+      "224",
+      "--replan_steps",
+      "5",
+      "--task_suite_name",
+      "libero_10",
+      "--num_steps_wait",
+      "10",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "both camera images sent at each query move by one level, draw 1"
+  },
+  {
+   "name": "pi05_libero10_noise_seed2",
+   "experiment": 2,
+   "model": "pi05",
+   "role": "noise",
+   "pod": "pi05-noise-seed2",
+   "env": {
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "2"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--resize_size",
+      "224",
+      "--replan_steps",
+      "5",
+      "--task_suite_name",
+      "libero_10",
+      "--num_steps_wait",
+      "10",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "both camera images sent at each query move by one level, draw 2"
+  },
+  {
+   "name": "pi05_libero10_noise_seed3",
+   "experiment": 2,
+   "model": "pi05",
+   "role": "noise",
+   "pod": "pi05-noise-seed3",
+   "env": {
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "3"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {},
+     "argv": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--resize_size",
+      "224",
+      "--replan_steps",
+      "5",
+      "--task_suite_name",
+      "libero_10",
+      "--num_steps_wait",
+      "10",
+      "--num_trials_per_task",
+      "50",
+      "--seed",
+      "7"
+     ]
+    }
+   ],
+   "what": "both camera images sent at each query move by one level, draw 3"
+  },
+  {
+   "name": "oft_libero10_reference",
+   "experiment": 2,
+   "model": "oft",
+   "role": "reference",
+   "pod": "oft-libero10",
+   "fallback": true,
+   "env": {
+    "JPEG_ROUNDTRIP": "on"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {
+      "INIT_OFFSET": "0"
+     },
+     "argv": [
+      "--pretrained_checkpoint",
+      "moojink/openvla-7b-oft-finetuned-libero-10",
+      "--task_suite_name",
+      "libero_10",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--env_img_res",
+      "256",
+      "--local_log_dir",
+      "{OUT}"
+     ]
+    }
+   ],
+   "what": "the official OpenVLA-OFT pipeline on LIBERO-10 (training-look textures)"
+  },
+  {
+   "name": "oft_libero10_noise_seed1",
+   "experiment": 2,
+   "model": "oft",
+   "role": "noise",
+   "pod": "oft-libero10",
+   "fallback": true,
+   "env": {
+    "JPEG_ROUNDTRIP": "on",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "1"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {
+      "INIT_OFFSET": "0"
+     },
+     "argv": [
+      "--pretrained_checkpoint",
+      "moojink/openvla-7b-oft-finetuned-libero-10",
+      "--task_suite_name",
+      "libero_10",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--env_img_res",
+      "256",
+      "--local_log_dir",
+      "{OUT}"
+     ]
+    }
+   ],
+   "what": "every processor input (both images) moves by one level, draw 1, key with suite=libero_10"
+  },
+  {
+   "name": "oft_libero10_noise_seed2",
+   "experiment": 2,
+   "model": "oft",
+   "role": "noise",
+   "pod": "oft-libero10",
+   "fallback": true,
+   "env": {
+    "JPEG_ROUNDTRIP": "on",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "2"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {
+      "INIT_OFFSET": "0"
+     },
+     "argv": [
+      "--pretrained_checkpoint",
+      "moojink/openvla-7b-oft-finetuned-libero-10",
+      "--task_suite_name",
+      "libero_10",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--env_img_res",
+      "256",
+      "--local_log_dir",
+      "{OUT}"
+     ]
+    }
+   ],
+   "what": "every processor input (both images) moves by one level, draw 2, key with suite=libero_10"
+  },
+  {
+   "name": "oft_libero10_noise_seed3",
+   "experiment": 2,
+   "model": "oft",
+   "role": "noise",
+   "pod": "oft-libero10",
+   "fallback": true,
+   "env": {
+    "JPEG_ROUNDTRIP": "on",
+    "IMAGE_VARIANT": "noise",
+    "NOISE_SEED": "3"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {
+      "INIT_OFFSET": "0"
+     },
+     "argv": [
+      "--pretrained_checkpoint",
+      "moojink/openvla-7b-oft-finetuned-libero-10",
+      "--task_suite_name",
+      "libero_10",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--env_img_res",
+      "256",
+      "--local_log_dir",
+      "{OUT}"
+     ]
+    }
+   ],
+   "what": "every processor input (both images) moves by one level, draw 3, key with suite=libero_10"
+  },
+  {
+   "name": "oft_libero10_rerun",
+   "experiment": 2,
+   "model": "oft",
+   "role": "rerun",
+   "pod": "oft-libero10",
+   "fallback": true,
+   "env": {
+    "JPEG_ROUNDTRIP": "on"
+   },
+   "segments": [
+    {
+     "dir": ".",
+     "env": {
+      "INIT_OFFSET": "0"
+     },
+     "argv": [
+      "--pretrained_checkpoint",
+      "moojink/openvla-7b-oft-finetuned-libero-10",
+      "--task_suite_name",
+      "libero_10",
+      "--center_crop",
+      "True",
+      "--num_trials_per_task",
+      "50",
+      "--env_img_res",
+      "256",
+      "--local_log_dir",
+      "{OUT}"
+     ]
+    }
+   ],
+   "what": "identical rerun of the reference"
+  }
+ ]
+}

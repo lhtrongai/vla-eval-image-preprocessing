@@ -229,4 +229,4 @@ The pods follow section 9 of `second_suite/PLAN.md`, with its scripts copied int
 
 ## Changes after the plan commit
 
-None yet.
+1. 1 December 2026, with the code, before any cell started: what check 1 and check 5 count as running on the GPU (section 3.5), found when the code was checked against this plan. JAX that cannot load its CUDA backend can answer from the CPU without an error, so an answer alone does not show that openpi runs on the evaluation GPU. Check 1 therefore also requires that the JAX of the policy server sees exactly one device, of the plan's GPU type (NVIDIA RTX PRO 4500 Blackwell), and the server starts with `JAX_PLATFORMS=cuda,cpu`, so that a failed CUDA start stops it. The same requirement holds for the server of check 5 and, as an item of validity (section 5), for the server of every π0.5 cell. A later π0.5 pod whose server does not run on that GPU, or gives no answer, is a bad host: its cell gets a new pod, and the pod does not count toward the two check-5 failures that move the π0.5 cells to one pod; only a pod whose server ran on the GPU and returned other actions than the stored ones counts.
