@@ -16,7 +16,8 @@ The sentences are used as printed, except that the two policy sentences of the a
 their shared opening given once, which second_suite/PLAN.md section 6 allows.
 
 Writes generated/numbers_ral.tex (macros used by the RA-L text in addition to paper/generated/numbers.tex),
-generated/table_main.tex (Table I) and figures/flips_net.pdf (Fig. 2).
+generated/table_main.tex (Table I), figures/flips_bars.pdf (Fig. 1, the flips of every cell, on page 1)
+and figures/flips_net.pdf (Fig. 3, net change against flips).
 """
 import argparse
 import glob
@@ -239,7 +240,7 @@ Model & Cell & Kind & Succ. & Lost / gained & Change [95\% interval] & $p$ & Suc
 """
 (paper / "generated/table_main.tex").write_text(table)
 
-# ---------------------------------------------------------------- Fig. 2: net change against flips, every comparison
+# ---------------------------------------------------------------- Fig. 3: net change against flips, every comparison
 for f in glob.glob("/usr/share/fonts/truetype/liberation/LiberationSerif-*.ttf"):
     font_manager.fontManager.addfont(f)
 plt.rcParams.update({"font.family": "Liberation Serif", "font.size": 7.5, "pdf.fonttype": 42,
@@ -315,6 +316,79 @@ fig.legend(handles=hand, fontsize=6.3, frameon=False, loc="lower center", ncol=4
            columnspacing=1.0, bbox_to_anchor=(0.5, 0.0))
 fig.tight_layout(pad=0.3, rect=(0, 0.13 / len(suites), 1, 1))
 fig.savefig(paper / "figures/flips_net.pdf", metadata={"CreationDate": None})
+plt.close(fig)
+
+# ---------------------------------------------------------------- Fig. 1 (page 1): flips of every cell, lost and gained
+# One bar per cell, three groups: the identical rerun, the three shams, the image steps. The darker part of a bar is
+# lost, the lighter part gained. Shams are hatched, so they differ from the steps in black and white as well.
+COLW = 245.71811 / 72.27                             # \columnwidth of ieeeconf (letter, 10 pt), inches
+GROUP = {"rerun": "rerun", **{k: "sham" for k in SHAMS}, **{k: "step" for k in STEPS}}
+BAR = {"rerun": "rerun", "sham_noise_seed1": "noise 1", "sham_noise_seed2": "noise 2", "sham_jpeg_q94": "JPEG 94",
+       "jpeg_off": "JPEG off", "bilinear": "bilinear", "crop_off": "crop off", "render224": "render 224"}
+FILL = {"rerun": ("#8c8c8c", "#d2d2d2"), "sham": ("#4f8a83", "#b6d5d0"), "step": ("#a98361", "#e4d0b8")}
+HATCH_COL = ("#ffffff", "#4f8a83")                   # hatch lines on the darker and on the lighter part of a sham bar
+GAP = 0.65                                           # extra space between groups, in bar widths
+plt.rcParams["hatch.linewidth"] = 0.6
+
+
+def bar_layout(suite):
+    kinds = ["rerun"] + SHAMS + [k for k in STEPS if not (suite == "object" and k in OBJ_NOT_RUN)]
+    pos, x = [], 0.0
+    for i, k in enumerate(kinds):
+        if i and GROUP[k] != GROUP[kinds[i - 1]]:
+            x += GAP
+        pos.append(x)
+        x += 1.0
+    return kinds, pos
+
+
+lay = {s: bar_layout(s) for s in ("spatial", "object")}
+span = {s: lay[s][1][-1] + 1.0 for s in lay}          # x from -0.5 to last + 0.5
+fig, axes = plt.subplots(2, 2, figsize=(COLW, 2.85), sharey="row", squeeze=False,
+                         gridspec_kw={"width_ratios": [span["spatial"], span["object"]], "wspace": 0.08,
+                                      "hspace": 0.12})
+for row, (m, name, _) in enumerate(MODELS):
+    top = max(c["flips"] for d in (SP, OB) for c in d[m].values() if c is not None and "flips" in c)
+    for col, (suite, data, sname) in enumerate((("spatial", SP, "LIBERO-Spatial"), ("object", OB, "LIBERO-Object"))):
+        ax = axes[row][col]
+        kinds, pos = lay[suite]
+        for k, x in zip(kinds, pos):
+            c = data[m][k]
+            if c is None:
+                continue
+            g = GROUP[k]
+            for part, (val, base) in enumerate(((c["lost"], 0), (c["gained"], c["lost"]))):
+                kw = dict(hatch="////", hatchcolor=HATCH_COL[part]) if g == "sham" else {}
+                ax.bar(x, val, bottom=base, width=0.8, color=FILL[g][part], edgecolor="white", linewidth=0.4,
+                       zorder=2, **kw)
+            ax.text(x, c["flips"] + 0.015 * top, str(c["flips"]), ha="center", va="bottom", fontsize=6.2,
+                    color=INK, zorder=4)
+        if all(data[m][k] is None for k in kinds):
+            ax.text(0.5, 0.5, "pending", transform=ax.transAxes, ha="center", va="center", fontsize=6.5, color=GREY)
+        rr = data[m]["rerun"]
+        if rr is not None:                            # the floor: the flips of the identical rerun
+            ax.axhline(rr["flips"], color=INK, lw=0.8, ls=(0, (3, 1.6)), zorder=3, clip_on=False)
+        ax.set_xlim(-0.5, span[suite] - 0.5)
+        ax.set_ylim(0, 1.16 * top)
+        ax.set_xticks(pos)
+        ax.set_xticklabels([BAR[k] for k in kinds], rotation=90, fontsize=6.6)
+        ax.tick_params(axis="x", length=0, pad=2, labelbottom=(row == 1))
+        ax.tick_params(axis="y", labelsize=6.4, length=2, pad=1)
+        ax.spines["bottom"].set_color("#9a9a9a")
+        if row == 0:
+            ax.set_title(sname, fontsize=7.5, pad=2)
+        if col == 0:
+            ax.set_ylabel(f"{name}\nflips (of {NUM['NPairs']})", fontsize=7, labelpad=2)
+hand = [plt.Rectangle((0, 0), 1, 1, facecolor=FILL["sham"][0], edgecolor="white", hatch="////",
+                      hatchcolor=HATCH_COL[0], label="sham (meaningless change)"),
+        plt.Rectangle((0, 0), 1, 1, facecolor=FILL["step"][0], edgecolor="white", label="image step"),
+        plt.Rectangle((0, 0), 1, 1, facecolor="#6f6f6f", edgecolor="white", label="darker: lost"),
+        plt.Rectangle((0, 0), 1, 1, facecolor="#d2d2d2", edgecolor="white", label="lighter: gained"),
+        Line2D([], [], color=INK, lw=0.8, ls=(0, (3, 1.6)), label="identical rerun")]
+fig.legend(handles=hand, fontsize=6.4, frameon=False, loc="upper center", ncol=3, handlelength=1.4,
+           handleheight=0.9, handletextpad=0.4, columnspacing=0.9, borderaxespad=0.1, bbox_to_anchor=(0.54, 1.0))
+fig.subplots_adjust(left=0.14, right=0.995, top=0.845, bottom=0.154)
+fig.savefig(paper / "figures/flips_bars.pdf", metadata={"CreationDate": None})
 plt.close(fig)
 
 for k, v in M.items():

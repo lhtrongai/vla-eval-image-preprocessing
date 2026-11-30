@@ -6,7 +6,7 @@ LaTeX source of the RA-L Letter "Outcome Fragility of Two OpenVLA Policies Under
 
 ```bash
 cd paper_ral
-python3 scripts/make_ral_assets.py .. .     # Table I, Fig. 2 and generated/numbers_ral.tex from the result files
+python3 scripts/make_ral_assets.py .. .     # Table I, Figs. 1 and 3 and generated/numbers_ral.tex from the result files
 python3 scripts/check_numbers.py .          # fails if the text holds a number that is not a generated macro
 latexmk -pdf main.tex                       # submission build (RAS conference format, anonymous)
 latexmk -pdf journal.tex                    # the same text in the IEEEtran journal format of an accepted Letter
@@ -22,20 +22,20 @@ latexmk -pdf journal.tex                    # the same text in the IEEEtran jour
 
 ## Where every number comes from
 
-`generated/*` and `figures/flips_net.pdf` are written by `scripts/make_ral_assets.py`; do not edit them by hand. Every number in the text is a macro of `../paper/generated/numbers.tex` (written by `../paper/scripts/make_assets.py`) or of `generated/numbers_ral.tex`, and `scripts/check_numbers.py` reports any digit left in the text.
+`generated/*`, `figures/flips_bars.pdf` and `figures/flips_net.pdf` are written by `scripts/make_ral_assets.py`; do not edit them by hand. Every number in the text is a macro of `../paper/generated/numbers.tex` (written by `../paper/scripts/make_assets.py`) or of `generated/numbers_ral.tex`, and `scripts/check_numbers.py` reports any digit left in the text.
 
 Inputs of `make_ral_assets.py`:
 
 - `../paper/generated/all_numbers.json`: the twelve LIBERO-Spatial cells, written by `make_assets.py` from the result files (the same numbers as `numbers.tex`; the script checks a few of them against it).
 - `../results/controls/summary.json`: the LIBERO-Spatial sham cells and their pre-registered reading (`scripts/sham_control_analysis.py`).
 - `../second_suite/cells.json` and `../second_suite/sham_sizes.json`: design constants of the LIBERO-Object plan (step budget, published success rates, band of the reference check, sizes of the changes on first frames). No outcome.
-- The output of `second_suite/analysis.py --json`, passed with `--object`: `../results/second_suite/summary.json`, the reading committed with the LIBERO-Object results. Without it every LIBERO-Object outcome in the text, Table I and Fig. 2 is a marked placeholder. With it, the script fills Table I, adds the LIBERO-Object row of Fig. 2 and sets the sentences of the writing branch (title, setup, abstract, results, discussion, conclusion, limitations) as the analysis prints them. The one change: the two policy sentences of the abstract are joined into one, with their shared opening "On LIBERO-Object, with every cell run anew," given once, as `second_suite/PLAN.md` section 6 allows; the script checks that nothing else changes.
+- The output of `second_suite/analysis.py --json`, passed with `--object`: `../results/second_suite/summary.json`, the reading committed with the LIBERO-Object results. Without it every LIBERO-Object outcome in the text, Table I and Figs. 1 and 3 is a marked placeholder. With it, the script fills Table I, adds the LIBERO-Object panels of Figs. 1 and 3 and sets the sentences of the writing branch (title, setup, abstract, results, discussion, conclusion, limitations) as the analysis prints them. The one change: the two policy sentences of the abstract are joined into one, with their shared opening "On LIBERO-Object, with every cell run anew," given once, as `second_suite/PLAN.md` section 6 allows; the script checks that nothing else changes.
 
 ```bash
 cd paper_ral && python3 scripts/make_ral_assets.py .. . --object ../results/second_suite/summary.json
 ```
 
-Fig. 1 is `../paper/figures/pipeline.pdf` and Table II is `../paper/generated/table_openloop.tex`, both from `make_assets.py`.
+Fig. 2 is `../paper/figures/pipeline.pdf` and Table II is `../paper/generated/table_openloop.tex`, both from `make_assets.py`.
 
 ## Anonymity
 
