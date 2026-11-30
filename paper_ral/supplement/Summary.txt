@@ -1,0 +1,5 @@
+Per-episode outcomes of every evaluation cell in the paper (two OpenVLA-family policies, LIBERO-Spatial and
+LIBERO-Object, 500 paired episodes per cell: reference, identical rerun, image steps and the three meaningless
+changes), with two short Python scripts that recompute from them every count of Table I, Fig. 1 and Fig. 3: successes,
+episodes lost and gained, flips, net change, exact McNemar p-values, bootstrap intervals and the sham ratio R.
+Useful to check the reported numbers without running any simulation.

@@ -40,3 +40,7 @@ Fig. 2 is `../paper/figures/pipeline.pdf` and Table II is `../paper/generated/ta
 ## Anonymity
 
 Both builds name no author, link only to the anonymous mirrors of this repository and of the evaluation environment, and write no author, creator, producer, date or trailer identifier into the PDF.
+
+## Multimedia attachment
+
+`supplement/make_supplement.sh OUT.zip` builds the zip for the RA-L multimedia attachment from the committed files: the per-episode outcomes of every cell, `supplement/recount.py` (recounts Table I, Figs. 1 and 3 with Python only) and the paired statistics of `scripts/paired_stats.py`, with `ReadMe.txt` and `Summary.txt`. It holds no text or figures beyond those two files, as RA-L requires, and refuses to write the zip if an identifying string is found.
