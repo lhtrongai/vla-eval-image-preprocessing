@@ -17,7 +17,7 @@ files = [paper / "main.tex", paper / "journal.tex"] + sorted((paper / "sections"
 number_files = [paper.parent / "paper/generated/numbers.tex", paper / "generated/numbers_ral.tex"]
 
 # Names that contain digits but are not numbers of this study.
-NAMES = [r"OpenVLA-7B", r"Llama~2", r"Llama 2", r"DINOv2", r"RT-1", r"RT-2", r"Lanczos3", r"bfloat16", r"L1",
+NAMES = [r"OpenVLA-7B", r"LIBERO-10", r"Llama~2", r"Llama 2", r"DINOv2", r"RT-1", r"RT-2", r"Lanczos3", r"bfloat16", r"L1",
          r"\\pizero", r"\\pifive", r"A/A", r"SHAKE-256", r"ImageNet-C",
          r"\\\{0, 1\\\}", r"\[-1, 1\]"]  # the last two: notation for a binary outcome and a scaled range
 # Commands whose arguments are keys, paths or lengths, not prose.

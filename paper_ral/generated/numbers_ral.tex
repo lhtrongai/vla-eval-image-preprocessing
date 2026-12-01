@@ -26,3 +26,54 @@
 \newcommand{\ObjDiscussion}{The same reading on two suites with different scenes and tasks makes it unlikely that the fragility belongs to one set of scenes.}
 \newcommand{\ObjConclusionFirst}{We find that on two LIBERO suites, a meaningless change of about one intensity level flips at least half as many OpenVLA-7B and OpenVLA-OFT episodes above an identical-rerun floor as the image steps of the evaluator.}
 \newcommand{\ObjLimitations}{Two suites of one benchmark, with one fine-tuned checkpoint per suite and policy.}
+\newcommand{\ObjSevRerunFlips}{0}
+\newcommand{\ObjSevShamMin}{70}
+\newcommand{\ObjSevShamMax}{82}
+\newcommand{\OftRerunFlipsBoth}{0}
+\newcommand{\OftChangeFlipsMin}{4}
+\newcommand{\OftChangeFlipsMax}{18}
+\newcommand{\MujocoTagVersion}{3.3.3}
+\newcommand{\PiPubPct}{92.4}
+\newcommand{\PiBandRulePts}{5}
+\newcommand{\PiMaxSteps}{520}
+\newcommand{\PiMujocoVersion}{3.2.3}
+\newcommand{\PaperTitle}{Outcome Fragility of Three VLA Policies Under Small Evaluation Image Changes on LIBERO}
+\newcommand{\FourDecision}{R}
+\newcommand{\FourRuns}{four}
+\newcommand{\FourNoise}{three}
+\newcommand{\FourD}{$-$0.70}
+\newcommand{\FourLo}{$-$2.55}
+\newcommand{\FourHi}{+1.15}
+\newcommand{\FourU}{2.25}
+\newcommand{\FourPairings}{16}
+\newcommand{\FourPairMin}{$-$2.4}
+\newcommand{\FourPairMax}{+0.6}
+\newcommand{\FourPairRuleOut}{3}
+\newcommand{\FourDecU}{2.93}
+\newcommand{\FourQnfU}{2.10}
+\newcommand{\FourLooMaxU}{2.56}
+\newcommand{\TwoLookErrPct}{10}
+\newcommand{\FourSentences}{Averaged over four runs per pipeline, one without noise and three with independent noise of one intensity level, turning the JPEG round trip off changes OpenVLA-7B on LIBERO-Spatial by $-$0.70 points (95\% interval $-$2.55 to 1.15, paired bootstrap over episodes within tasks). The one-sided 95\% upper bound on the loss is 2.25 points, below the 3 points fixed beforehand, so a loss of 3 points is ruled out. This is the second look at that question; over both looks, the chance of wrongly ruling out a 3-point loss is at most 10\%. The 16 pairings of one run per pipeline give changes from $-$2.4 to 0.6 points, and 3 of them would rule out a 3-point loss on their own.}
+\newcommand{\PiStatus}{M}
+\newcommand{\PiCloseHalf}{Y}
+\newcommand{\PiNetsInBand}{Y}
+\newcommand{\PiRefK}{456}
+\newcommand{\PiBandLo}{437}
+\newcommand{\PiBandHi}{487}
+\newcommand{\PiRerunFlips}{2}
+\newcommand{\PiFloorSharePct}{3.0}
+\newcommand{\PiNoiseFlipsList}{36, 31 and 39}
+\newcommand{\PiSharePct}{55.0}
+\newcommand{\PiShareRound}{55}
+\newcommand{\PiShareLo}{45.0}
+\newcommand{\PiShareHi}{66.6}
+\newcommand{\PiCutoffPct}{50}
+\newcommand{\PiAlwaysFail}{17}
+\newcommand{\PiMeanFail}{41.5}
+\newcommand{\PiExpectAlways}{1.6}
+\newcommand{\PiDv}{0.35}
+\newcommand{\PiMaxRange}{4}
+\newcommand{\PiBandPts}{2.3}
+\newcommand{\SevSpatialSharePct}{62.1}
+\newcommand{\SevObjectSharePct}{82.7}
+\newcommand{\PiSentences}{\pifive{} as released draws its sampling noise at random, so its outcomes vary from run to run by design; here that noise is fixed per query so that the rerun is identical. On LIBERO-10, \pifive{} succeeds in 456 of 500 reference episodes. An identical rerun flips 2 episodes, 3.0\% of what two independent runs at the same per-task success rates would flip; three draws of one-level noise on both camera images flip 36, 31 and 39, 55.0\% of that level (bootstrap 95\% interval 45.0\% to 66.6\%), against 62.1\% and 82.7\% for OpenVLA-7B on LIBERO-Spatial and LIBERO-Object. For \pifive{} too, an identical rerun repeats almost every outcome, while a meaningless change redraws most of them. The interval contains one half, so this reading is close to the cutoff. 17 of 500 episodes fail in all four runs without and with noise, against 41.5 failures per run on average and 1.6 if the runs were independent at the same per-task rates; per-task failure counts move between these runs 0.35 times as much as binomial sampling at fixed per-task rates would, by at most 4 in one task. A change with no systematic effect therefore moves a 500-episode \pifive{} score within about plus or minus 2.3 points (95\%).}

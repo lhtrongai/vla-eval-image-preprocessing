@@ -1,7 +1,7 @@
 """Build the assets of the RA-L version (paper_ral/) that the TMLR version (paper/) does not have.
 
 Usage:
-    python3 scripts/make_ral_assets.py <results_repo> <paper_ral_dir> [--object ANALYSIS_JSON]
+    python3 scripts/make_ral_assets.py <results_repo> <paper_ral_dir> [--object ANALYSIS_JSON] [--draws DRAWS_JSON]
 
 Reads (nothing here is typed by hand):
   <results_repo>/paper/generated/all_numbers.json   the main cells, written by paper/scripts/make_assets.py from the
@@ -9,19 +9,28 @@ Reads (nothing here is typed by hand):
   <results_repo>/results/controls/summary.json      the sham cells and their reading (scripts/sham_control_analysis.py)
   <results_repo>/second_suite/cells.json            design constants of the LIBERO-Object plan (step budget, published
   <results_repo>/second_suite/sham_sizes.json       rates, band of the reference check, sizes of the changes)
+  <results_repo>/draws_and_second_family/cells.json design constants of the plan of the four-run and π0.5 cells
+                                                    (published π0.5 rate, band rule, step budget, π0.5 environment)
   ANALYSIS_JSON (optional)                          output of `second_suite/analysis.py --json`: the LIBERO-Object
                                                     cells and the sentences of the writing branch of the plan.
+  DRAWS_JSON (optional)                             results/draws_and_second_family/summary.json, written by
+                                                    draws_and_second_family/analysis.py: the four-run comparison, the
+                                                    π0.5 cells, their registered sentences and the registered title.
 Without ANALYSIS_JSON every LIBERO-Object outcome is a placeholder; pass it only once the reading is final.
 The sentences are used as printed, except that the two policy sentences of the abstract are joined into one with
-their shared opening given once, which second_suite/PLAN.md section 6 allows.
+their shared opening given once, which second_suite/PLAN.md section 6 allows. Without DRAWS_JSON the four-run and
+π0.5 results are placeholders and the title stays that of the LIBERO-Object reading. With it, the registered sentences
+of draws_and_second_family/PLAN.md (sections 2.5 and 3.9) are set word for word as analysis.py printed them.
 
 Writes generated/numbers_ral.tex (macros used by the RA-L text in addition to paper/generated/numbers.tex),
 generated/table_main.tex (Table I), figures/flips_bars.pdf (Fig. 1, the flips of every cell, on page 1)
 and figures/flips_net.pdf (Fig. 3, net change against flips).
 """
 import argparse
+import fractions
 import glob
 import json
+import math
 import re
 from pathlib import Path
 
@@ -37,6 +46,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("repo", type=Path)
 ap.add_argument("paper", type=Path)
 ap.add_argument("--object", type=Path, default=None)
+ap.add_argument("--draws", type=Path, default=None)
 a = ap.parse_args()
 repo, paper = a.repo, a.paper
 (paper / "generated").mkdir(exist_ok=True)
@@ -47,7 +57,9 @@ STAT, NUM = ALL["stat"], ALL["numbers"]
 CTRL = json.load(open(repo / "results/controls/summary.json"))
 PLAN_CELLS = json.load(open(repo / "second_suite/cells.json"))
 PLAN_SIZES = json.load(open(repo / "second_suite/sham_sizes.json"))
+DRAWS_CELLS = json.load(open(repo / "draws_and_second_family/cells.json"))
 OBJ = json.load(open(a.object)) if a.object else None
+DRAWS = json.load(open(a.draws)) if a.draws else None
 
 MODELS = (("openvla7b", "OpenVLA-7B", "Sev"), ("oft", "OpenVLA-OFT", "Oft"))
 STEPS = ["jpeg_off", "bilinear", "crop_off", "render224"]
@@ -73,9 +85,13 @@ def pfmt(p):
 
 
 def tex_text(s):
-    """A sentence printed by second_suite/analysis.py, as LaTeX (the words do not change)."""
+    """A sentence printed by second_suite/analysis.py or draws_and_second_family/analysis.py, as LaTeX (the words
+    do not change): code in typewriter, the multiplication sign, percent signs, a minus sign for negative numbers
+    and the policy name π0.5 typeset as in the rest of the text."""
     s = re.sub(r"`([^`]+)`", lambda m: r"\texttt{" + m.group(1).replace("_", r"\_") + "}", s)
     s = re.sub(r"(?<=\w) x (?=\d)", r" $\\times$ ", s)
+    s = re.sub(r"(?<![\w.])-(?=\d)", r"$-$", s)
+    s = s.replace("π0.5", r"\pifive{}")
     return s.replace("%", r"\%").replace("±", r"$\pm$")
 
 
@@ -193,6 +209,112 @@ else:
              ObjResults=" ".join(map(tex_text, w["results"])),
              ObjDiscussion=tex_text(w["discussion"]) if w["discussion"] else "", ObjConclusionFirst=tex_text(first),
              ObjLimitations=tex_text(w["limitations"]))
+    # counts of the LIBERO-Object cells used outside the sentences of the plan (opening paragraph of Section I)
+    rd = OBJ["readings"]
+    M["ObjSevRerunFlips"] = str(rd["openvla7b"]["floor"])
+    M["ObjSevShamMin"] = str(min(rd["openvla7b"]["sham_flips"]))
+    M["ObjSevShamMax"] = str(max(rd["openvla7b"]["sham_flips"]))
+    assert rd["openvla7b"]["floor"] == OB["openvla7b"]["rerun"]["flips"]
+    # OpenVLA-OFT on both suites: its reruns, and the range of flips over every sham and image step
+    assert SP["oft"]["rerun"]["flips"] == rd["oft"]["floor"] == OB["oft"]["rerun"]["flips"]
+    M["OftRerunFlipsBoth"] = str(rd["oft"]["floor"])
+    oft_changes = [c["flips"] for d in (SP, OB) for k, c in d["oft"].items()
+                   if k in STEPS + SHAMS and c is not None and "flips" in c]
+    assert len(oft_changes) == 4 + 3 + 2 + 3     # LIBERO-Spatial: four steps, three shams; LIBERO-Object: two, three
+    M["OftChangeFlipsMin"], M["OftChangeFlipsMax"] = str(min(oft_changes)), str(max(oft_changes))
+
+# the sRGB tag that the LIBERO-Object methods sentence calls "the tag" (second_suite/PLAN.md section 2)
+tag = re.search(r"MuJoCo (\d+\.\d+\.\d+) and later read the sRGB tag of PNG textures",
+                (repo / "second_suite/PLAN.md").read_text())
+M["MujocoTagVersion"] = tag.group(1)
+if OBJ is None:
+    M.update(ObjSevRerunFlips="?", ObjSevShamMin="?", ObjSevShamMax="?", OftRerunFlipsBoth="?",
+             OftChangeFlipsMin="?", OftChangeFlipsMax="?")
+else:
+    assert f"MuJoCo {tag.group(1)} and later render" in " ".join(OBJ["writing"]["methods"])
+
+
+# ---------------------------------------------------------------- the four-run and π0.5 cells (only with DRAWS_JSON)
+# design constants of draws_and_second_family/PLAN.md, fixed before any of its cells ran (not outcomes)
+pi_cells = DRAWS_CELLS["pi05"]
+PI_RATE = fractions.Fraction(DRAWS_CELLS["published"]["pi05"]["rate"])      # a string in cells.json, read exactly
+M["PiPubPct"] = f"{float(100 * PI_RATE):.1f}"
+M["PiBandRulePts"] = str(DRAWS_CELLS["reference_band_points"])
+M["PiMaxSteps"] = str(DRAWS_CELLS["max_policy_steps"]["pi05"])
+M["PiMujocoVersion"] = DRAWS_CELLS["versions"]["pi05_client"]["mujoco"]
+assert pi_cells["max_policy_steps"] == DRAWS_CELLS["max_policy_steps"]["pi05"]
+assert DRAWS_CELLS["num_steps_wait"] == int(NUM["SettleSteps"])
+WORDS = {2: "two", 3: "three", 4: "four"}
+
+
+def pct(x, nd=1):
+    return f"{100 * x:.{nd}f}"
+
+
+if DRAWS is None:
+    M.update(PaperTitle=M["ObjTitle"], FourDecision="pending", PiStatus="pending",
+             FourSentences=r"\textbf{[four runs per pipeline: registered sentences, pending]}",
+             PiSentences=r"\textbf{[second policy family: registered sentences, pending]}")
+else:
+    e1, e2, s4 = DRAWS["experiment1"], DRAWS["experiment2"], DRAWS["section4"]
+    # the text of Sections I, IV and VI is written for these readings; main.tex stops the build if they change
+    assert e1["status"] == "read" and e1["runs_per_pipeline"] == 4 and not e1["missing_or_invalid"]
+    assert e2["policy"] == "pi05" and not e2["missing_or_invalid"] and len(e2["noise_cells"]) == 3
+    assert DRAWS["reference_check"]["inside"]
+    M["PaperTitle"] = DRAWS["title"]
+    M["FourDecision"] = {"ruled out": "R", "shown": "S", "open": "O"}[e1["decision"]]
+    M["FourRuns"], M["FourNoise"] = WORDS[e1["runs_per_pipeline"]], WORDS[len(e1["cells_off"])]
+    M["FourD"], M["FourLo"], M["FourHi"] = sg(e1["D"], 2), sg(e1["lo"], 2), sg(e1["hi"], 2)
+    M["FourU"] = f"{e1['U']:.2f}"
+    pairs = e1["also_reported"]["pairings"]
+    M["FourPairings"] = str(len(pairs))
+    M["FourPairMin"] = sg(min(p["change"] for p in pairs))
+    M["FourPairMax"] = sg(max(p["change"] for p in pairs))
+    M["FourPairRuleOut"] = str(sum(int(p["rules_out"]) for p in pairs))
+    ar = e1["also_reported"]
+    assert ar["december_only"]["decision"] == ar["with_jpeg_q94"]["decision"] == "ruled out"
+    assert all(v["decision"] == "ruled out" for v in ar["leave_one_task_out"].values())
+    M["FourDecU"] = f"{ar['december_only']['U']:.2f}"
+    M["FourQnfU"] = f"{ar['with_jpeg_q94']['U']:.2f}"
+    M["FourLooMaxU"] = f"{max(v['U'] for v in ar['leave_one_task_out'].values()):.2f}"
+    looks = re.search(r"at most (\d+)%", " ".join(e1["sentences"]))
+    M["TwoLookErrPct"] = looks.group(1)
+    M["FourSentences"] = " ".join(map(tex_text, e1["sentences"]))
+    # π0.5 on LIBERO-10
+    M["PiStatus"] = {"most": "M", "part": "P", "none": "N", "no floor": "F"}[e2["status"]]
+    M["PiCloseHalf"] = "Y" if e2["close_to"] == [0.5] else "N"
+    M["PiNetsInBand"] = "Y" if e2["nets_inside_band"] else "N"
+    M["PiRefK"] = str(e2["reference_success"])
+    M["PiBandLo"], M["PiBandHi"] = str(e2["band"][0]), str(e2["band"][1])
+    M["PiRerunFlips"] = str(e2["rerun_flips"])
+    M["PiFloorSharePct"] = pct(e2["rho_floor"])
+    fl = [str(x) for x in e2["noise_flips"]]
+    M["PiNoiseFlipsList"] = ", ".join(fl[:-1]) + " and " + fl[-1]
+    M["PiSharePct"], M["PiShareRound"] = pct(e2["rho_change"]), f"{100 * e2['rho_change']:.0f}"
+    M["PiShareLo"], M["PiShareHi"] = pct(e2["rho_change_ci"][0]), pct(e2["rho_change_ci"][1])
+    M["PiCutoffPct"] = f"{100 * e2['close_to'][0]:.0f}"
+    M["PiAlwaysFail"] = str(e2["always_fail"]["always_fail"])
+    M["PiMeanFail"] = f"{e2['always_fail']['mean_failures']:.1f}"
+    M["PiExpectAlways"] = f"{e2['always_fail']['expected_if_independent']:.1f}"
+    M["PiDv"] = f"{e2['stability']['dv']:.2f}"
+    M["PiMaxRange"] = str(e2["stability"]["max_range"])
+    M["PiBandPts"] = f"{e2['band_points']:.1f}"
+    # pooled redraw shares of the OpenVLA-7B noise draws (section 4 of the plan: descriptive for cells run earlier)
+    M["SevSpatialSharePct"] = pct(s4["OpenVLA-7B, LIBERO-Spatial, JPEG round trip on"]["pooled_noise_share"])
+    M["SevObjectSharePct"] = pct(s4["OpenVLA-7B, LIBERO-Object"]["pooled_noise_share"])
+    M["PiSentences"] = " ".join(map(tex_text, e2["sentences"]))
+    # every number set above appears in the registered sentences as analysis.py printed them
+    reg = " ".join(e1["sentences"] + e2["sentences"])
+    for k in ("FourU", "FourPairings", "FourPairRuleOut", "PiRefK", "PiRerunFlips", "PiFloorSharePct", "PiSharePct",
+              "PiShareLo", "PiShareHi", "PiAlwaysFail", "PiMeanFail", "PiExpectAlways", "PiDv", "PiMaxRange",
+              "PiBandPts", "SevSpatialSharePct", "SevObjectSharePct", "PiNoiseFlipsList"):
+        assert re.search(r"(?<![\d.])" + re.escape(M[k]) + r"(?![\d])", reg), (k, M[k])
+    for k in ("FourD", "FourLo", "FourHi", "FourPairMin", "FourPairMax"):
+        v = M[k].replace("$-$", "-").lstrip("+")
+        assert re.search(r"(?<![\d.])" + re.escape(v) + r"(?![\d])", reg), (k, M[k])
+    half = fractions.Fraction(DRAWS_CELLS["reference_band_points"], 100)        # as reference_band() of analysis.py
+    band = [max(0, math.ceil(500 * (PI_RATE - half))), min(500, math.floor(500 * (PI_RATE + half)))]
+    assert band == e2["band"], (band, e2["band"])                                # the band rule of the plan, section 3.7
 
 with open(paper / "generated/numbers_ral.tex", "w") as fh:
     fh.write("% Generated by scripts/make_ral_assets.py. Do not edit by hand.\n")

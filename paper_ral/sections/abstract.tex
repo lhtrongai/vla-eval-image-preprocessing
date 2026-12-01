@@ -1,11 +1,14 @@
+% Written for the plan of the last experiments: plain words, about five to seven numbers, the same text as the PaperCept
+% abstract field (scripts/papercept_abstract.py writes it, at most 1200 characters). It paraphrases the registered
+% sentences, which stay word for word in Sections IV-D, V and VI.
 \begin{abstract}
-A few percentage points can separate vision-language-action policies on LIBERO, yet JPEG compression, resizing, and cropping vary silently across evaluation pipelines.
-We pair runs from \NPairs{} LIBERO-Spatial initial states for two OpenVLA checkpoints, testing individual preprocessing steps and preregistered meaningless changes (shams), including one-level pixel noise.
-An identical OpenVLA-7B rerun flips \SevRerunFlips{} of \NPairs{} outcomes, whereas tiny sham perturbations alone flip \ShamSevFlipsMin{} to \ShamSevFlipsMax{}, about as many as disabling JPEG compression (\SevJpegFlips{} flips) or switching to bilinear resizing (\SevBilFlips{} flips): \ShamSevRatioPct{}\% of the steps' flips above the rerun floor.
-\ObjAbstract{}
-On LIBERO-Spatial, gains offset losses, leaving OpenVLA-7B's success rate nearly unchanged, while near-ceiling OpenVLA-OFT flips only \OftFlipsMin{} to \OftFlipsMax{} episodes per step.
-We release per-episode logs, evaluation code, and analysis scripts.
-We recommend reporting flip counts from size-matched shams alongside success-rate gaps.
+Vision-language-action (VLA) policies are ranked on LIBERO by gaps of a few percentage points, yet evaluators silently differ in their image steps.
+Pairing episodes by initial state, we compare identical reruns with preregistered meaningless changes of one intensity level for three policies from two model families (OpenVLA-7B, OpenVLA-OFT, \pifive{}) on three suites.
+An OpenVLA-7B rerun flips \SevRerunFlips{} of \NPairs{} LIBERO-Spatial outcomes, whereas such a change flips \ShamSevFlipsMin{} to \ShamSevFlipsMax{}, about as many as a real image step of that size; near-ceiling OpenVLA-OFT flips far fewer.
+For \pifive{}, one-level noise redraws most outcomes, \PiShareRound\% of what two independent runs would flip, close to the one-half cutoff.
+Such a change moves a \NPairs-episode \pifive{} score within about $\pm$\PiBandPts{} points (\AlphaPct\%), the size of ranking gaps, so a single run cannot rank policies a few points apart.
+Per-task rates and averages over several draws remain comparable: four runs per pipeline rule out a \ThresholdPts-point loss from disabling JPEG compression (second look, at most \TwoLookErrPct\% error).
+We release per-episode logs, code and scripts, and recommend reporting the flips of a size-matched meaningless change next to single-run score gaps.
 \end{abstract}
 
 \begin{indexterms}

@@ -30,9 +30,15 @@
 \if F\ShamBranch\else\errmessage{The sham reading of LIBERO-Spatial changed: rewrite Sections IV-C and VI}\fi
 \if Y\ShamOftAgrees\else\errmessage{The OpenVLA-OFT sham reading changed: rewrite Section IV-C}\fi
 \if a\CpuSevCtrlReading\else\errmessage{The CPU control of the render-at-224 cell changed: rewrite Section IV-A}\fi
+% ... and for these readings of the four-run comparison and of the second policy family (draws_and_second_family/PLAN.md).
+\if R\FourDecision\else\errmessage{The four-run reading changed: rewrite Sections I, IV-D, VII and VIII and the abstract}\fi
+\if M\PiStatus\else\errmessage{The second-family reading changed: rewrite Sections I, VI, VII and VIII and the abstract}\fi
+\if Y\PiCloseHalf\else\errmessage{The second-family interval changed: rewrite its qualifier}\fi
+\if Y\PiNetsInBand\else\errmessage{The second-family net changes left their band: rewrite the score-band sentences}\fi
 
 \newcommand{\pizero}{$\pi_0$}
 \newcommand{\pifive}{$\pi_{0.5}$}
+\newcommand{\pifivesec}{\texorpdfstring{\pifive}{pi0.5}}  % in a section title (PDF bookmarks)
 \ifdefined\JournalBuild
   \newenvironment{indexterms}{\begin{IEEEkeywords}}{\end{IEEEkeywords}}
 \else
@@ -42,16 +48,16 @@
 % Anonymous mirrors of this repository and of the evaluation environment it builds on.
 \newcommand{\RepoURL}{\url{https://anonymous.4open.science/r/vla-eval-image-preprocessing-163F}}
 \newcommand{\HarnessURL}{\url{https://anonymous.4open.science/r/libero-vla-eval-DB53}}
-\hypersetup{pdftitle={\ObjTitle}, pdfauthor={}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
+\hypersetup{pdftitle={\PaperTitle}, pdfauthor={}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
 \pdfinfoomitdate=1
 \pdftrailerid{}
 \pdfsuppressptexinfo=-1
 
 \ifdefined\JournalBuild
-  \title{\ObjTitle}
-  \markboth{IEEE Robotics and Automation Letters. Preprint Version}{Anonymous: \ObjTitle}
+  \title{\PaperTitle}
+  \markboth{IEEE Robotics and Automation Letters. Preprint Version}{Anonymous: \PaperTitle}
 \else
-  \title{\LARGE \bf \ObjTitle}
+  \title{\LARGE \bf \PaperTitle}
 \fi
 \author{Anonymous Authors}
 
@@ -69,6 +75,7 @@
 \input{sections/design}
 \input{sections/results}
 \input{sections/object}
+\input{sections/pifive}
 \input{sections/discussion}
 \input{sections/ack}
 
