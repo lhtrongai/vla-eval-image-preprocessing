@@ -1,0 +1,5 @@
+2026-12-01 00:53:58 chain start pi05-noise-seed1 pod 6pi4yawxegd2lg: pi05_libero10_noise_seed1
+2026-12-01 00:53:58 start pi05_libero10_noise_seed1 /workspace/runs/draws_and_second_family/pi05_libero10_noise_seed1
+2026-12-01 02:55:47 end pi05_libero10_noise_seed1 rc=0 episodes=500
+2026-12-01 02:55:48 chain finished pi05-noise-seed1 pod 6pi4yawxegd2lg
+2026-12-01 02:57:31 watchdog: chain finished, packing the logs and removing the pod

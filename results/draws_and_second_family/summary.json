@@ -1,0 +1,941 @@
+{
+  "batch_gpu_driver": "595.112.07",
+  "experiment2_policy": "pi05",
+  "cells": {
+    "openvla7b_spatial_sham_noise_seed3": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "openvla7b_spatial_jpeg_off_noise_seed4": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "openvla7b_spatial_jpeg_off_noise_seed5": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "openvla7b_spatial_jpeg_off_noise_seed6": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "pi05_libero10_reference": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "pi05_libero10_rerun": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "pi05_libero10_noise_seed1": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "pi05_libero10_noise_seed2": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    },
+    "pi05_libero10_noise_seed3": {
+      "valid": true,
+      "problems": [],
+      "notes": [
+        "first frame differs from the majority in 0 of 500 pairs",
+        "GPU driver 595.112.07"
+      ]
+    }
+  },
+  "reference_check": {
+    "band": [
+      437,
+      487
+    ],
+    "inside": true
+  },
+  "section4": {
+    "OpenVLA-7B, LIBERO-Spatial, JPEG round trip on": {
+      "vs_reference": {
+        "reference": {
+          "flips": 0,
+          "E": 116.36,
+          "share": 0.0
+        },
+        "rerun": {
+          "flips": 3,
+          "E": 117.0,
+          "share": 0.02564102564102564
+        },
+        "jpeg_off": {
+          "flips": 74,
+          "E": 120.4,
+          "share": 0.6146179401993355
+        },
+        "crop_off": {
+          "flips": 81,
+          "E": 119.16,
+          "share": 0.6797583081570997
+        },
+        "bilinear": {
+          "flips": 83,
+          "E": 125.64,
+          "share": 0.6606176376950016
+        },
+        "render224": {
+          "flips": 92,
+          "E": 117.72,
+          "share": 0.781515460414543
+        },
+        "noise1": {
+          "flips": 61,
+          "E": 114.32,
+          "share": 0.533589923023093
+        },
+        "noise2": {
+          "flips": 83,
+          "E": 121.32,
+          "share": 0.6841411144081767
+        },
+        "jpeg_q94": {
+          "flips": 78,
+          "E": 121.6,
+          "share": 0.6414473684210527
+        },
+        "render224_cpu_control": {
+          "flips": 92,
+          "E": 117.72,
+          "share": 0.781515460414543
+        },
+        "noise3": {
+          "flips": 78,
+          "E": 121.8,
+          "share": 0.6403940886699507
+        },
+        "jpeg_off_noise4": {
+          "flips": 87,
+          "E": 122.92,
+          "share": 0.7077774162056623
+        },
+        "jpeg_off_noise5": {
+          "flips": 74,
+          "E": 119.76,
+          "share": 0.6179024716098864
+        },
+        "jpeg_off_noise6": {
+          "flips": 87,
+          "E": 123.2,
+          "share": 0.7061688311688311
+        }
+      },
+      "between_noise_draws": {
+        "noise1 vs noise2": {
+          "flips": 78,
+          "E": 118.88,
+          "share": 0.6561238223418574
+        },
+        "noise1 vs noise3": {
+          "flips": 77,
+          "E": 119.76,
+          "share": 0.6429525718102872
+        },
+        "noise2 vs noise3": {
+          "flips": 77,
+          "E": 126.4,
+          "share": 0.6091772151898734
+        }
+      },
+      "pooled_noise_share": 0.6210832587287377,
+      "reference_and_noise": {
+        "always_fail": 22,
+        "runs": 4,
+        "mean_failures": 76.0,
+        "expected_if_independent": 1.2256799999999999,
+        "dv": 0.546834880848288,
+        "range_per_task": [
+          4,
+          5,
+          2,
+          5,
+          4,
+          4,
+          5,
+          2,
+          4,
+          3
+        ],
+        "max_range": 5
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 7,
+        "runs": 12,
+        "mean_failures": 78.33333333333333,
+        "expected_if_independent": 0.00016192323619958297
+      }
+    },
+    "OpenVLA-7B, LIBERO-Spatial, JPEG round trip off": {
+      "vs_reference": {
+        "openvla7b_spatial_jpeg_off_noise_seed4": {
+          "flips": 81,
+          "E": 126.4,
+          "share": 0.6408227848101266
+        },
+        "openvla7b_spatial_jpeg_off_noise_seed5": {
+          "flips": 82,
+          "E": 124.32,
+          "share": 0.6595881595881596
+        },
+        "openvla7b_spatial_jpeg_off_noise_seed6": {
+          "flips": 81,
+          "E": 126.92,
+          "share": 0.6381972896312638
+        }
+      },
+      "between_noise_draws": {
+        "openvla7b_spatial_jpeg_off_noise_seed4 vs openvla7b_spatial_jpeg_off_noise_seed5": {
+          "flips": 87,
+          "E": 125.84,
+          "share": 0.6913541004450096
+        },
+        "openvla7b_spatial_jpeg_off_noise_seed4 vs openvla7b_spatial_jpeg_off_noise_seed6": {
+          "flips": 88,
+          "E": 129.84,
+          "share": 0.6777572396796057
+        },
+        "openvla7b_spatial_jpeg_off_noise_seed5 vs openvla7b_spatial_jpeg_off_noise_seed6": {
+          "flips": 81,
+          "E": 125.4,
+          "share": 0.6459330143540669
+        }
+      },
+      "pooled_noise_share": 0.6461179959750026,
+      "reference_and_noise": {
+        "always_fail": 22,
+        "runs": 4,
+        "mean_failures": 79.5,
+        "expected_if_independent": 1.1056640000000004,
+        "dv": 0.743474752285325,
+        "range_per_task": [
+          1,
+          6,
+          5,
+          3,
+          3,
+          5,
+          2,
+          4,
+          7,
+          7
+        ],
+        "max_range": 7
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 7,
+        "runs": 12,
+        "mean_failures": 78.33333333333333,
+        "expected_if_independent": 0.00016192323619958297
+      }
+    },
+    "OpenVLA-OFT, LIBERO-Spatial": {
+      "vs_reference": {
+        "reference": {
+          "flips": 0,
+          "E": 9.72,
+          "share": 0.0
+        },
+        "rerun": {
+          "flips": 0,
+          "E": 9.72,
+          "share": 0.0
+        },
+        "jpeg_off": {
+          "flips": 10,
+          "E": 13.52,
+          "share": 0.7396449704142012
+        },
+        "crop_off": {
+          "flips": 18,
+          "E": 21.12,
+          "share": 0.8522727272727272
+        },
+        "bilinear": {
+          "flips": 7,
+          "E": 8.8,
+          "share": 0.7954545454545454
+        },
+        "render224": {
+          "flips": 10,
+          "E": 13.56,
+          "share": 0.7374631268436578
+        },
+        "crop_off_cpu_control": {
+          "flips": 18,
+          "E": 21.12,
+          "share": 0.8522727272727272
+        },
+        "noise1": {
+          "flips": 4,
+          "E": 7.8,
+          "share": 0.5128205128205129
+        },
+        "noise2": {
+          "flips": 7,
+          "E": 10.68,
+          "share": 0.6554307116104869
+        },
+        "jpeg_q94": {
+          "flips": 5,
+          "E": 8.8,
+          "share": 0.5681818181818181
+        },
+        "rerun_stack_check": {
+          "flips": 0,
+          "E": 9.72,
+          "share": 0.0
+        }
+      },
+      "between_noise_draws": {
+        "noise1 vs noise2": {
+          "flips": 5,
+          "E": 8.72,
+          "share": 0.573394495412844
+        }
+      },
+      "pooled_noise_share": 0.5952380952380952,
+      "reference_and_noise": {
+        "always_fail": 2,
+        "runs": 3,
+        "mean_failures": 4.666666666666667,
+        "expected_if_independent": 0.005200000000000014,
+        "dv": 0.29469548133595286,
+        "range_per_task": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max_range": 1
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 1,
+        "runs": 8,
+        "mean_failures": 7.125,
+        "expected_if_independent": 9.218560000000046e-09
+      }
+    },
+    "OpenVLA-7B, LIBERO-Object": {
+      "vs_reference": {
+        "reference": {
+          "flips": 0,
+          "E": 86.68,
+          "share": 0.0
+        },
+        "rerun": {
+          "flips": 0,
+          "E": 86.68,
+          "share": 0.0
+        },
+        "jpeg_off": {
+          "flips": 92,
+          "E": 97.32,
+          "share": 0.9453349773941636
+        },
+        "bilinear": {
+          "flips": 85,
+          "E": 95.48,
+          "share": 0.8902387934645999
+        },
+        "noise1": {
+          "flips": 70,
+          "E": 82.68,
+          "share": 0.8466376390904692
+        },
+        "noise2": {
+          "flips": 79,
+          "E": 97.56,
+          "share": 0.8097580975809758
+        },
+        "jpeg_q94": {
+          "flips": 82,
+          "E": 90.08,
+          "share": 0.9103019538188277
+        }
+      },
+      "between_noise_draws": {
+        "noise1 vs noise2": {
+          "flips": 75,
+          "E": 92.44,
+          "share": 0.8113370835136304
+        }
+      },
+      "pooled_noise_share": 0.826675543719485,
+      "reference_and_noise": {
+        "always_fail": 7,
+        "runs": 3,
+        "mean_failures": 54.666666666666664,
+        "expected_if_independent": 2.2032000000000007,
+        "dv": 0.9224638394174948,
+        "range_per_task": [
+          4,
+          4,
+          5,
+          6,
+          5,
+          4,
+          2,
+          2,
+          1,
+          4
+        ],
+        "max_range": 6
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 1,
+        "runs": 6,
+        "mean_failures": 57.333333333333336,
+        "expected_if_independent": 0.05496944640000002
+      }
+    },
+    "OpenVLA-OFT, LIBERO-Object": {
+      "vs_reference": {
+        "reference": {
+          "flips": 0,
+          "E": 26.24,
+          "share": 0.0
+        },
+        "rerun": {
+          "flips": 0,
+          "E": 26.24,
+          "share": 0.0
+        },
+        "jpeg_off": {
+          "flips": 18,
+          "E": 26.64,
+          "share": 0.6756756756756757
+        },
+        "bilinear": {
+          "flips": 17,
+          "E": 24.04,
+          "share": 0.7071547420965059
+        },
+        "noise1": {
+          "flips": 11,
+          "E": 21.88,
+          "share": 0.5027422303473492
+        },
+        "noise2": {
+          "flips": 14,
+          "E": 26.84,
+          "share": 0.5216095380029806
+        },
+        "jpeg_q94": {
+          "flips": 7,
+          "E": 23.52,
+          "share": 0.2976190476190476
+        }
+      },
+      "between_noise_draws": {
+        "noise1 vs noise2": {
+          "flips": 9,
+          "E": 22.2,
+          "share": 0.40540540540540543
+        }
+      },
+      "pooled_noise_share": 0.513136288998358,
+      "reference_and_noise": {
+        "always_fail": 5,
+        "runs": 3,
+        "mean_failures": 12.333333333333334,
+        "expected_if_independent": 0.02400000000000005,
+        "dv": 0.39585296889726673,
+        "range_per_task": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          3,
+          1
+        ],
+        "max_range": 3
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 3,
+        "runs": 6,
+        "mean_failures": 12.166666666666666,
+        "expected_if_independent": 2.259200000000008e-06
+      }
+    },
+    "π0.5, LIBERO-10": {
+      "vs_reference": {
+        "pi05_libero10_rerun": {
+          "flips": 2,
+          "E": 67.56,
+          "share": 0.02960331557134399
+        },
+        "pi05_libero10_noise_seed1": {
+          "flips": 36,
+          "E": 65.96,
+          "share": 0.545785324439054
+        },
+        "pi05_libero10_noise_seed2": {
+          "flips": 31,
+          "E": 65.32,
+          "share": 0.4745866503368035
+        },
+        "pi05_libero10_noise_seed3": {
+          "flips": 39,
+          "E": 61.4,
+          "share": 0.6351791530944626
+        }
+      },
+      "between_noise_draws": {
+        "pi05_libero10_noise_seed1 vs pi05_libero10_noise_seed2": {
+          "flips": 29,
+          "E": 64.0,
+          "share": 0.453125
+        },
+        "pi05_libero10_noise_seed1 vs pi05_libero10_noise_seed3": {
+          "flips": 35,
+          "E": 59.72,
+          "share": 0.5860683188211655
+        },
+        "pi05_libero10_noise_seed2 vs pi05_libero10_noise_seed3": {
+          "flips": 32,
+          "E": 59.28,
+          "share": 0.5398110661268556
+        }
+      },
+      "pooled_noise_share": 0.5501349387585635,
+      "reference_and_noise": {
+        "always_fail": 17,
+        "runs": 4,
+        "mean_failures": 41.5,
+        "expected_if_independent": 1.6284400000000006,
+        "dv": 0.34663893555182257,
+        "range_per_task": [
+          4,
+          2,
+          2,
+          2,
+          1,
+          0,
+          3,
+          1,
+          3,
+          2
+        ],
+        "max_range": 4
+      },
+      "every_cell_but_repeats": {
+        "always_fail": 17,
+        "runs": 4,
+        "mean_failures": 41.5,
+        "expected_if_independent": 1.6284400000000006
+      }
+    }
+  },
+  "experiment1": {
+    "status": "read",
+    "runs_per_pipeline": 4,
+    "cells_on": [
+      "noise1",
+      "noise2",
+      "openvla7b_spatial_sham_noise_seed3"
+    ],
+    "cells_off": [
+      "openvla7b_spatial_jpeg_off_noise_seed4",
+      "openvla7b_spatial_jpeg_off_noise_seed5",
+      "openvla7b_spatial_jpeg_off_noise_seed6"
+    ],
+    "missing_or_invalid": [],
+    "sentences": [
+      "Averaged over four runs per pipeline, one without noise and three with independent noise of one intensity level, turning the JPEG round trip off changes OpenVLA-7B on LIBERO-Spatial by -0.70 points (95% interval -2.55 to 1.15, paired bootstrap over episodes within tasks).",
+      "The one-sided 95% upper bound on the loss is 2.25 points, below the 3 points fixed beforehand, so a loss of 3 points is ruled out. This is the second look at that question; over both looks, the chance of wrongly ruling out a 3-point loss is at most 10%.",
+      "The 16 pairings of one run per pipeline give changes from -2.4 to 0.6 points, and 3 of them would rule out a 3-point loss on their own."
+    ],
+    "also_reported": {
+      "pairings": [
+        {
+          "change": -0.8,
+          "ub_loss": 3.6,
+          "rules_out": 0.0,
+          "on": 0,
+          "off": 0
+        },
+        {
+          "change": -1.8,
+          "ub_loss": 4.8,
+          "rules_out": 0.0,
+          "on": 0,
+          "off": 1
+        },
+        {
+          "change": -0.4,
+          "ub_loss": 3.2,
+          "rules_out": 0.0,
+          "on": 0,
+          "off": 2
+        },
+        {
+          "change": -0.6,
+          "ub_loss": 3.6,
+          "rules_out": 0.0,
+          "on": 0,
+          "off": 3
+        },
+        {
+          "change": -1.4,
+          "ub_loss": 4.2,
+          "rules_out": 0.0,
+          "on": 1,
+          "off": 0
+        },
+        {
+          "change": -2.4,
+          "ub_loss": 5.4,
+          "rules_out": 0.0,
+          "on": 1,
+          "off": 1
+        },
+        {
+          "change": -1.0,
+          "ub_loss": 3.8,
+          "rules_out": 0.0,
+          "on": 1,
+          "off": 2
+        },
+        {
+          "change": -1.2,
+          "ub_loss": 4.4,
+          "rules_out": 0.0,
+          "on": 1,
+          "off": 3
+        },
+        {
+          "change": 0.2,
+          "ub_loss": 2.8,
+          "rules_out": 1.0,
+          "on": 2,
+          "off": 0
+        },
+        {
+          "change": -0.8,
+          "ub_loss": 4.0,
+          "rules_out": 0.0,
+          "on": 2,
+          "off": 1
+        },
+        {
+          "change": 0.6,
+          "ub_loss": 2.4,
+          "rules_out": 1.0,
+          "on": 2,
+          "off": 2
+        },
+        {
+          "change": 0.4,
+          "ub_loss": 2.6,
+          "rules_out": 1.0,
+          "on": 2,
+          "off": 3
+        },
+        {
+          "change": -0.4,
+          "ub_loss": 3.4,
+          "rules_out": 0.0,
+          "on": 3,
+          "off": 0
+        },
+        {
+          "change": -1.4,
+          "ub_loss": 4.4,
+          "rules_out": 0.0,
+          "on": 3,
+          "off": 1
+        },
+        {
+          "change": 0.0,
+          "ub_loss": 3.0,
+          "rules_out": 0.0,
+          "on": 3,
+          "off": 2
+        },
+        {
+          "change": -0.2,
+          "ub_loss": 3.2,
+          "rules_out": 0.0,
+          "on": 3,
+          "off": 3
+        }
+      ],
+      "december_only": {
+        "D": -0.5333333333333333,
+        "lo": -3.4,
+        "hi": 2.4,
+        "U": 2.933333333333333,
+        "L": -1.9333333333333333,
+        "decision": "ruled out",
+        "runs_on": 1,
+        "runs_off": 3,
+        "episodes": 500
+      },
+      "with_jpeg_q94": {
+        "D": -0.58,
+        "lo": -2.39,
+        "hi": 1.23,
+        "U": 2.1,
+        "L": -0.94,
+        "decision": "ruled out",
+        "runs_on": 5,
+        "runs_off": 4,
+        "episodes": 500
+      },
+      "leave_one_task_out": {
+        "0": {
+          "D": -0.7777777777777778,
+          "lo": -2.7222222222222223,
+          "hi": 1.2222222222222223,
+          "U": 2.4444444444444446,
+          "L": -0.8888888888888888,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "1": {
+          "D": -0.7777777777777778,
+          "lo": -2.7777777777777777,
+          "hi": 1.2222222222222223,
+          "U": 2.4444444444444446,
+          "L": -0.8888888888888888,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "2": {
+          "D": -0.7222222222222222,
+          "lo": -2.7777777777777777,
+          "hi": 1.3333333333333333,
+          "U": 2.4444444444444446,
+          "L": -1.0,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "3": {
+          "D": -0.8333333333333334,
+          "lo": -2.8333333333333335,
+          "hi": 1.1666666666666667,
+          "U": 2.5,
+          "L": -0.8333333333333334,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "4": {
+          "D": -0.9444444444444444,
+          "lo": -2.888888888888889,
+          "hi": 1.0,
+          "U": 2.5555555555555554,
+          "L": -0.6666666666666666,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "5": {
+          "D": -0.6111111111111112,
+          "lo": -2.611111111111111,
+          "hi": 1.3888888888888888,
+          "U": 2.2777777777777777,
+          "L": -1.0555555555555556,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "6": {
+          "D": -0.5,
+          "lo": -2.5,
+          "hi": 1.5,
+          "U": 2.1666666666666665,
+          "L": -1.1666666666666667,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "7": {
+          "D": -0.2777777777777778,
+          "lo": -2.2222222222222223,
+          "hi": 1.6666666666666667,
+          "U": 1.9444444444444444,
+          "L": -1.3888888888888888,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "8": {
+          "D": -0.6666666666666666,
+          "lo": -2.611111111111111,
+          "hi": 1.2777777777777777,
+          "U": 2.3333333333333335,
+          "L": -1.0,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        },
+        "9": {
+          "D": -0.8888888888888888,
+          "lo": -2.7222222222222223,
+          "hi": 0.9444444444444444,
+          "U": 2.4444444444444446,
+          "L": -0.6666666666666666,
+          "decision": "ruled out",
+          "runs_on": 4,
+          "runs_off": 4,
+          "episodes": 450
+        }
+      },
+      "per_task": [
+        0.0,
+        0.0,
+        -0.5,
+        0.5,
+        1.5,
+        -1.5,
+        -2.5,
+        -4.5,
+        -1.0,
+        1.0
+      ]
+    },
+    "D": -0.7,
+    "lo": -2.55,
+    "hi": 1.15,
+    "U": 2.25,
+    "L": -0.85,
+    "decision": "ruled out",
+    "runs_on": 4,
+    "runs_off": 4,
+    "episodes": 500
+  },
+  "experiment2": {
+    "policy": "pi05",
+    "reference_success": 456,
+    "band": [
+      437,
+      487
+    ],
+    "rerun_flips": 2,
+    "rho_floor": 0.02960331557134399,
+    "noise_cells": [
+      "pi05_libero10_noise_seed1",
+      "pi05_libero10_noise_seed2",
+      "pi05_libero10_noise_seed3"
+    ],
+    "noise_flips": [
+      36,
+      31,
+      39
+    ],
+    "noise_E": [
+      65.96,
+      65.32,
+      61.4
+    ],
+    "rho_change": 0.5501349387585635,
+    "mean_E": 64.22666666666666,
+    "missing_or_invalid": [],
+    "status": "most",
+    "rho_change_ci": [
+      0.44982550327590093,
+      0.6664135882098705
+    ],
+    "undefined_resamples": 0,
+    "close_to": [
+      0.5
+    ],
+    "always_fail": {
+      "always_fail": 17,
+      "runs": 4,
+      "mean_failures": 41.5,
+      "expected_if_independent": 1.6284400000000006
+    },
+    "stability": {
+      "dv": 0.34663893555182257,
+      "range_per_task": [
+        4,
+        2,
+        2,
+        2,
+        1,
+        0,
+        3,
+        1,
+        3,
+        2
+      ],
+      "max_range": 4
+    },
+    "net_changes": [
+      0.0,
+      0.6,
+      1.4
+    ],
+    "nets_inside_band": true,
+    "band_points": 2.330120454683262,
+    "sentences": [
+      "π0.5 as released draws its sampling noise at random, so its outcomes vary from run to run by design; here that noise is fixed per query so that the rerun is identical.",
+      "On LIBERO-10, π0.5 succeeds in 456 of 500 reference episodes. An identical rerun flips 2 episodes, 3.0% of what two independent runs at the same per-task success rates would flip; three draws of one-level noise on both camera images flip 36, 31 and 39, 55.0% of that level (bootstrap 95% interval 45.0% to 66.6%), against 62.1% and 82.7% for OpenVLA-7B on LIBERO-Spatial and LIBERO-Object.",
+      "For π0.5 too, an identical rerun repeats almost every outcome, while a meaningless change redraws most of them.",
+      "The interval contains one half, so this reading is close to the cutoff.",
+      "17 of 500 episodes fail in all four runs without and with noise, against 41.5 failures per run on average and 1.6 if the runs were independent at the same per-task rates; per-task failure counts move between these runs 0.35 times as much as binomial sampling at fixed per-task rates would, by at most 4 in one task.",
+      "A change with no systematic effect therefore moves a 500-episode π0.5 score within about plus or minus 2.3 points (95%)."
+    ]
+  },
+  "title": "Outcome Fragility of Three VLA Policies Under Small Evaluation Image Changes on LIBERO"
+}

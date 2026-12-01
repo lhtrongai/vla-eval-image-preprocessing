@@ -1,0 +1,5 @@
+2026-11-30 23:01:30 chain start openvla7b-spatial-jpeg-off-noise-seed6 pod yqstrhohipl3r0: openvla7b_spatial_jpeg_off_noise_seed6
+2026-11-30 23:01:30 start openvla7b_spatial_jpeg_off_noise_seed6 /workspace/runs/draws_and_second_family/openvla7b_spatial_jpeg_off_noise_seed6
+2026-12-01 03:55:24 end openvla7b_spatial_jpeg_off_noise_seed6 rc=0 episodes=500
+2026-12-01 03:55:24 chain finished openvla7b-spatial-jpeg-off-noise-seed6 pod yqstrhohipl3r0
+2026-12-01 03:57:10 watchdog: chain finished, packing the logs and removing the pod

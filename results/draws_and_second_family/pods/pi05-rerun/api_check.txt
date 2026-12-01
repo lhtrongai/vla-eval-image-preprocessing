@@ -1,0 +1,6 @@
+2026-12-01 07:56:06 ICT
+pod id: 3lzpzjn5x6fy6x
+key from: RUNPOD_API_KEY (present)
+GET /pods/{id}: HTTP 200, status RUNNING, name pi05-rerun
+created_epoch: 1796086533
+API_OK

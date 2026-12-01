@@ -1,0 +1,14 @@
+{
+  "cell": "pi05_libero10_reference",
+  "attempt": 1,
+  "dir": "/workspace/runs/draws_and_second_family/pi05_libero10_reference",
+  "model": "pi05",
+  "band": [
+    437,
+    487
+  ],
+  "inside": true,
+  "complete": true,
+  "pod_id": "cc8xdw6ksi2m2b",
+  "time": "2026-12-01 00:44:37"
+}

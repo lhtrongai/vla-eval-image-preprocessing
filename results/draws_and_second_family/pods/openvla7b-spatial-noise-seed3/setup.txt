@@ -1,0 +1,19 @@
+2026-12-01 05:39:12 API_OK, pod i9z1wd1bjtx2fh, hard cap 2026-12-01 12:08:11
+2026-12-01 05:39:13 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC-Milan Processor)
+2026-12-01 05:40:44 API_OK, pod wt1c1ol93555vq, hard cap 2026-12-01 12:10:02
+2026-12-01 05:40:44 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-12-01 05:41:55 API_OK, pod lxb499au8aq9aw, hard cap 2026-12-01 12:11:20
+2026-12-01 05:41:55 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7713 64-Core Processor)
+2026-12-01 05:43:01 API_OK, pod myoghiaoe027yz, hard cap 2026-12-01 12:12:30
+2026-12-01 05:43:01 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-12-01 05:44:17 API_OK, pod egq2m8vel97kpy, hard cap 2026-12-01 12:13:37
+2026-12-01 05:44:17 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-12-01 05:45:21 API_OK, pod 00ie7dubq3u4hz, hard cap 2026-12-01 12:14:52
+2026-12-01 05:45:22 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-12-01 05:46:36 API_OK, pod 28bzyxwnc15bme, hard cap 2026-12-01 12:16:01
+2026-12-01 05:46:37 pod setup
+2026-12-01 05:46:43 FAILED: pod setup failed (see /workspace/runs/draws_and_second_family/pods/openvla7b-spatial-noise-seed3/setup_pod.log)
+2026-12-01 05:48:25 API_OK, pod 28bzyxwnc15bme, hard cap 2026-12-01 12:16:01
+2026-12-01 05:48:26 pod setup
+2026-12-01 05:52:44 prefetch of the OpenVLA-7B checkpoint
+2026-12-01 05:53:39 STARTED

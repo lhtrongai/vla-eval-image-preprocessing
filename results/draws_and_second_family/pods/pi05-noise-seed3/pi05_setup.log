@@ -1,0 +1,18 @@
+2026-12-01 15:10:56 system packages for MuJoCo rendering with EGL (openpi's examples/libero/Dockerfile and the OpenVLA pods)
+W: https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/InRelease: Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details.
+debconf: delaying package configuration, since apt-utils is not installed
+2026-12-01 15:11:03 uv 0.11.32
+uv 0.11.32 (x86_64-unknown-linux-gnu)
+Downloading cpython-3.8.20-linux-x86_64-gnu (download) (19.9MiB)
+Downloading cpython-3.11.9-linux-x86_64-gnu (download) (20.2MiB)
+ Downloaded cpython-3.8.20-linux-x86_64-gnu (download)
+ Downloaded cpython-3.11.9-linux-x86_64-gnu (download)
+Installed 2 versions in 1.73s
+ + cpython-3.8.20-linux-x86_64-gnu (python3.8)
+ + cpython-3.11.9-linux-x86_64-gnu (python3.11)
+warning: `/root/.local/bin` is not on your PATH. To use installed Python executables, run `export PATH="/root/.local/bin:$PATH"` or `uv python update-shell`.
+2026-12-01 15:11:07 openpi at 215abfb217dbac7d5f1273282331b9b1866c0479, LIBERO submodule at f78abd68ee283de9f9be3c8f7e2a9ad60246e95c
+2026-12-01 15:11:21 server environment (Python 3.11.9, openpi's uv.lock)
+2026-12-01 15:12:09 LIBERO client environment (Python 3.8, openpi's examples/libero requirements)
+2026-12-01 15:12:44 checkpoint and tokenizer, at the generations of cells.json
+2026-12-01 15:13:51 done: run_cell.py --pi05-verify checks every file

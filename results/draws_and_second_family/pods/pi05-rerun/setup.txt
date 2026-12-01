@@ -1,0 +1,16 @@
+2026-12-01 07:49:51 API_OK, pod d4ghch9aj10z9a, hard cap 2026-12-01 12:18:58
+2026-12-01 07:49:51 rule: checks passed and the reference lies inside its band
+2026-12-01 07:49:51 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC-Milan Processor)
+2026-12-01 07:52:06 API_OK, pod jzy6f0uctf62jl, hard cap 2026-12-01 12:21:21
+2026-12-01 07:52:06 rule: checks passed and the reference lies inside its band
+2026-12-01 07:52:06 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443 24-Core Processor)
+2026-12-01 07:54:03 API_OK, pod s6s7gcta8pu4es, hard cap 2026-12-01 12:23:21
+2026-12-01 07:54:04 rule: checks passed and the reference lies inside its band
+2026-12-01 07:54:04 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7713P 64-Core Processor)
+2026-12-01 07:56:06 API_OK, pod 3lzpzjn5x6fy6x, hard cap 2026-12-01 12:25:33
+2026-12-01 07:56:06 rule: checks passed and the reference lies inside its band
+container disk
+2026-12-01 07:56:07 π0.5 installation in /root/pi05
+2026-12-01 07:59:24 π0.5 checks
+2026-12-01 07:59:58 PI05_GO
+2026-12-01 07:59:58 STARTED

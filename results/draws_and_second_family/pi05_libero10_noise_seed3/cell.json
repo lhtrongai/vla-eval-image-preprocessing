@@ -1,0 +1,228 @@
+{
+  "cell": "pi05_libero10_noise_seed3",
+  "attempt": 1,
+  "out_dir": "/workspace/runs/draws_and_second_family/pi05_libero10_noise_seed3",
+  "config": {
+    "name": "pi05_libero10_noise_seed3",
+    "experiment": 2,
+    "model": "pi05",
+    "role": "noise",
+    "pod": "pi05-noise-seed3",
+    "env": {
+      "IMAGE_VARIANT": "noise",
+      "NOISE_SEED": "3"
+    },
+    "segments": [
+      {
+        "dir": ".",
+        "env": {},
+        "argv": [
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8000",
+          "--resize_size",
+          "224",
+          "--replan_steps",
+          "5",
+          "--task_suite_name",
+          "libero_10",
+          "--num_steps_wait",
+          "10",
+          "--num_trials_per_task",
+          "50",
+          "--seed",
+          "7"
+        ]
+      }
+    ],
+    "what": "both camera images sent at each query move by one level, draw 3"
+  },
+  "cpu": "AMD EPYC 7663 56-Core Processor",
+  "gpu": [
+    "NVIDIA RTX PRO 4500 Blackwell"
+  ],
+  "gpu_driver": [
+    "595.112.07"
+  ],
+  "pod_id": "od5w75ow7stnk7",
+  "start": "2026-12-01 08:15:02",
+  "segments": [
+    {
+      "dir": ".",
+      "argv": [
+        "run",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--resize_size",
+        "224",
+        "--replan_steps",
+        "5",
+        "--task_suite_name",
+        "libero_10",
+        "--num_steps_wait",
+        "10",
+        "--num_trials_per_task",
+        "50",
+        "--seed",
+        "7"
+      ],
+      "env": {
+        "IMAGE_VARIANT": "noise",
+        "NOISE_SEED": "3",
+        "OUT_DIR": "/workspace/runs/draws_and_second_family/pi05_libero10_noise_seed3"
+      },
+      "rc": 0,
+      "start": "2026-12-01 08:15:02",
+      "end": "2026-12-01 10:14:49",
+      "server_exit": -15
+    }
+  ],
+  "repo_commit": "5b60a66866409b1271b4eb8106498ab96e0ae60f",
+  "code_sha256": {
+    "scripts/image_pipeline.py": "2b3183ef6bf0e3b67701538393b0c75c87e2f59666a6e41a70a51e9c45bc71d4",
+    "scripts/run_openvla_libero_logged.py": "da538622bab9862df45eecb2650686dee3c1c246831d1920f315bfc47b8e07fb",
+    "scripts/run_oft_libero_logged.py": "9c1ff0baf633993c22bee66bf1346a78b904887487126e9132c3958f93308fd8",
+    "scripts/check_image_variants.py": "c96b827a9770aa8e6dbd53750ddfeddfb335b5c176778837122e3fd0007b61d7",
+    "scripts/exact_bootstrap.py": "4f400561952435a6e067c7ceab6a27b6e3938a23b3c6a8891100b28bb342e92d",
+    "draws_and_second_family/PLAN.md": "4a4a2a9819eab65d9aa919f02fad9c584421706546dbe2097505a05be7711502",
+    "draws_and_second_family/RUN_GUIDE.md": "305e42231398d23ee07708b24ebe88331f8406758e558bca9e77f4f58cf3b067",
+    "draws_and_second_family/cells.json": "131b4a5315af3405689d0069dcc383900d005af7eda5299fd269817e73654820",
+    "draws_and_second_family/run_cell.py": "7d6e122ba03ef7e0df3f95e3319d3a4feead0e0b2aee08ec260d98950b74f41f",
+    "draws_and_second_family/run_pod.sh": "893654a74d11435ed05e6dc00419a15cc05769acb37c0b0065c9ca0929ad9506",
+    "draws_and_second_family/pod_api.sh": "72501aa6c4ab066b0f0c657ee247b500d6cf8050dc7bd0824e3009d0d6015aa2",
+    "draws_and_second_family/watchdog.sh": "3debcaa6e0af201070716f258ae06311f31a717d03984ce7039d9c693c251b8a",
+    "draws_and_second_family/pack_logs.sh": "f5e326fe820784591368c071eb81cddfe506bc47abc2ab56e4569db37321243b",
+    "draws_and_second_family/pull_logs.sh": "c244bdcb70eeaaa0f0b18f5388ad43435b8c79ab904d69d60b09d50f7671478c",
+    "draws_and_second_family/check_pods.ps1": "cfa0f9b131898b64d0936f719ab0e5d0a4020feaace919ea781607d594257082",
+    "draws_and_second_family/pi05_setup.sh": "b7d13e7aab4f03afcb9c886ed9de0259ac5b6b54c85d1b206023c95d47439a42",
+    "draws_and_second_family/pi05_server.py": "1a597eb5dc6ba2253afcfac4722bec3d6c7315cfd1dea8e1eed636a9b667eaf5",
+    "draws_and_second_family/pi05_libero_runner.py": "e74ffcfa781233a873339f0404e68a4e310dcde90db6e821aad53dfa0513d4d5",
+    "draws_and_second_family/analysis.py": "6d50e76c779b843599b31de1c88422c2ffa1b2e3f569ecba36409ba30ab332b6",
+    "draws_and_second_family/test_analysis.py": "22b68d03a4e828283d7279777640f42e5350ac1a38bbcfb65f92960aeaa6bc33",
+    "draws_and_second_family/test_pod_scripts.py": "706f11d6ad98b4b03c4567359e4190009a5e5699219a8dbd368192eb12901fa0",
+    "draws_and_second_family/test_shared_code.py": "f435db0cba3fdf6263e834100843a87edd874c9461b0e273c971af134fc907ee",
+    "draws_and_second_family/test_pi05.py": "3688f525e26da18b773bc92efca8a02bf3d866acb39a2176f334d535204666bd"
+  },
+  "pi05_home": "/root/pi05",
+  "xla_mode": "flags",
+  "single_pod": false,
+  "checks": {
+    "label": "pi05-reference",
+    "pod_id": "cc8xdw6ksi2m2b",
+    "time": "2026-12-01 05:41:14",
+    "mode": "reference",
+    "checks": {
+      "1_flags": {
+        "pass": true,
+        "why": "answers"
+      },
+      "1": {
+        "pass": true,
+        "xla_mode": "flags"
+      },
+      "2": {
+        "pass": true,
+        "repeat_identical_in_first_process": true,
+        "second_process_identical": true,
+        "dtype": "float64",
+        "shape": [
+          10,
+          7
+        ]
+      },
+      "3": {
+        "pass": true,
+        "summary": {
+          "answers": 3,
+          "passes": 1,
+          "repeat_identical": true,
+          "queries": 3,
+          "noise_calls": 6,
+          "noise_not_one_level": 0,
+          "key_mismatch": 0,
+          "image_mismatch": 0,
+          "dtype": "float64",
+          "shape": [
+            10,
+            7
+          ],
+          "server": {
+            "config": "pi05_libero",
+            "openpi_commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+            "checkpoint_dir": "/root/pi05/checkpoints/pi05_libero",
+            "checkpoint_sha256": {
+              "pod_id": "cc8xdw6ksi2m2b",
+              "time": "2026-12-01 05:41:14",
+              "files": {
+                "assets/physical-intelligence/libero/norm_stats.json": "b3a44bb2810436fb62917decaea58bd4d9110255df527dea21e8fd40c960bd84",
+                "params/_METADATA": "303a4e354814928e1d29b75e310f2c1ac7e7e29b62f48395b631045ca1cffc73",
+                "params/_sharding": "63f4c57ba6ff10f4132a639b9942eabcc26942eb34081be1d93bf7ddab816501",
+                "params/array_metadatas/process_0": "2b29474f08aa50922da11074deb4d7f35e30f0071a088a30f40df88edc1ebdb0",
+                "params/d/98a77a52a8eb845ae4830eb7fe983979": "93b39327a1552b06b1b6ce5190d58131297bcca66c3f2a099bbb2882df7759af",
+                "params/manifest.ocdbt": "65246951e69bd2b5118e609646bc9e8c439229bccbc1325643833aeb74f77104",
+                "params/ocdbt.process_0/d/0eaaecefaa9720d30a32cc56e65fd345": "0d4412552d4a69fba953f824a60d005ee7559822a9c1c16684906c7f0801b848",
+                "params/ocdbt.process_0/d/155391c1cbf93a1be16266de052e5b48": "ad09cf4b2cacc0628c713afbb1ee9decfd36e295fdacae111c1e0c5eeeb6cc00",
+                "params/ocdbt.process_0/d/2b6985f48e9da86f68627a7608c5bc25": "3b81b2e8afe1456a4584d19dcf600f2bb6f27beff9f061b336f06657a11d5cb5",
+                "params/ocdbt.process_0/d/475fab3ee8821662585a8cde3eb32e22": "624a529b0b5f07bf535e07eba4f823e47fdde66a3d0b38295a35ac9d60cfcf0f",
+                "params/ocdbt.process_0/d/6c54da5a6f62c20a09c0f3f8c3329e00": "1a5f80ef1aeaa82e70cca883c4d95da65bd410c8da19729d4814317533ba11f5",
+                "params/ocdbt.process_0/d/896bf93c5cf2e8ddd274a6ea0a2feec0": "c92342da7593219debce6133f148f3c24ece184ff53f9f4bac800c09fcc6dc1a",
+                "params/ocdbt.process_0/d/bc613ff288a162563e622d01bb60622a": "1e99d5876e6b8db2e12c43c8079f6b98cffac2c26bbd84e59cc505e983d146d2",
+                "params/ocdbt.process_0/d/bda87d9791f23df771cd2d15293780cc": "9c717ff13084524b74f330803421b8a261bc3009a477c933e1e1a1477a796fc3",
+                "params/ocdbt.process_0/d/efbb46173882cb35ed41ffe0c2db8a5e": "6e62d35e0689dc12779d0b2e65304823d6787fdd4ccd754c9ebd059fdc4b6765",
+                "params/ocdbt.process_0/manifest.ocdbt": "3bf70fbb0fac151675595b33aeb8203139e8809de17d606574ab606a758b3591"
+              },
+              "tokenizer": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+            },
+            "xla_mode": "flags",
+            "xla_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_autotune_level=0",
+            "jax": "0.5.3",
+            "jaxlib": "0.5.3",
+            "flax": "0.10.2",
+            "devices": [
+              "cuda:0"
+            ],
+            "device_kinds": [
+              "NVIDIA RTX PRO 4500 Blackwell"
+            ],
+            "numpy": "1.26.4",
+            "python": "3.11.9",
+            "server_code_sha256": "1a597eb5dc6ba2253afcfac4722bec3d6c7315cfd1dea8e1eed636a9b667eaf5",
+            "test_fake_policy": false,
+            "sampling": "numpy PCG64 seeded with SHAKE-256(sampling key), standard_normal (10, 32) float64 cast to float32"
+          }
+        }
+      },
+      "4": {
+        "pass": true,
+        "t": 0.04747061491012573,
+        "o": 1.1784527792930604,
+        "projected_hours": 2.673479104240735
+      }
+    },
+    "xla_mode": "flags",
+    "decision": "PI05_GO",
+    "failed_check": null,
+    "why": ""
+  },
+  "pod_checks": {
+    "label": "pi05-noise-seed3",
+    "pod_id": "od5w75ow7stnk7",
+    "time": "2026-12-01 15:15:01",
+    "check": 5,
+    "cells": [
+      "pi05_libero10_noise_seed3"
+    ],
+    "pass": true,
+    "why": "identical",
+    "actions_differ": false,
+    "xla_mode": "flags",
+    "reference_pod": "cc8xdw6ksi2m2b",
+    "decision": "PI05_GO"
+  },
+  "end": "2026-12-01 10:14:49",
+  "rc": 0,
+  "episodes": 500
+}

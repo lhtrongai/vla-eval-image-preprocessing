@@ -1,0 +1,10 @@
+2026-12-01 05:31:37 API_OK, pod ot4wyx7i7i0t8c, hard cap 2026-12-01 11:00:35
+2026-12-01 05:31:37 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7763 64-Core Processor)
+2026-12-01 05:35:26 API_OK, pod cjfkceshn71jk9, hard cap 2026-12-01 11:02:11
+2026-12-01 05:35:26 FAILED (host): CPU is not an EPYC 7663 (AMD EPYC 7443P 24-Core Processor)
+2026-12-01 05:37:49 API_OK, pod cc8xdw6ksi2m2b, hard cap 2026-12-01 11:06:37
+container disk: df shows 2457 TB (the shared storage, not this volume's quota)
+2026-12-01 05:37:50 π0.5 installation in /root/pi05
+2026-12-01 05:41:14 π0.5 checks
+2026-12-01 05:43:48 PI05_GO
+2026-12-01 05:43:48 STARTED

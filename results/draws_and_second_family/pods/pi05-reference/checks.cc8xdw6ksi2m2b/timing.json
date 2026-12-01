@@ -1,0 +1,6 @@
+{
+  "t_seconds_per_policy_step": 0.04747061491012573,
+  "o_seconds_per_episode_start": 1.1784527792930604,
+  "policy_steps": 1000,
+  "tasks": 10
+}

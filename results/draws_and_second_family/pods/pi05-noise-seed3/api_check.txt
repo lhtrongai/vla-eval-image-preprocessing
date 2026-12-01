@@ -1,0 +1,6 @@
+2026-12-01 15:10:55 ICT
+pod id: od5w75ow7stnk7
+key from: RUNPOD_API_KEY (present)
+GET /pods/{id}: HTTP 200, status RUNNING, name pi05-noise-seed3
+created_epoch: 1796112633
+API_OK

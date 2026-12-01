@@ -1,0 +1,5 @@
+2026-12-01 00:59:58 chain start pi05-rerun pod 3lzpzjn5x6fy6x: pi05_libero10_rerun
+2026-12-01 00:59:58 start pi05_libero10_rerun /workspace/runs/draws_and_second_family/pi05_libero10_rerun
+2026-12-01 02:59:43 end pi05_libero10_rerun rc=0 episodes=500
+2026-12-01 02:59:44 chain finished pi05-rerun pod 3lzpzjn5x6fy6x
+2026-12-01 03:01:31 watchdog: chain finished, packing the logs and removing the pod

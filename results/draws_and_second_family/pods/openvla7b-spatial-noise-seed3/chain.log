@@ -1,0 +1,5 @@
+2026-11-30 22:53:39 chain start openvla7b-spatial-noise-seed3 pod 28bzyxwnc15bme: openvla7b_spatial_sham_noise_seed3
+2026-11-30 22:53:39 start openvla7b_spatial_sham_noise_seed3 /workspace/runs/draws_and_second_family/openvla7b_spatial_sham_noise_seed3
+2026-12-01 03:54:29 end openvla7b_spatial_sham_noise_seed3 rc=0 episodes=500
+2026-12-01 03:54:29 chain finished openvla7b-spatial-noise-seed3 pod 28bzyxwnc15bme
+2026-12-01 03:57:16 watchdog: chain finished, packing the logs and removing the pod

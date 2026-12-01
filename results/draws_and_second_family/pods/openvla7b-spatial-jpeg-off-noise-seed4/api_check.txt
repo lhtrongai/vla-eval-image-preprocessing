@@ -1,0 +1,6 @@
+2026-12-01 06:01:06 ICT
+pod id: vjagnoqyuy5gkb
+key from: RUNPOD_API_KEY (present)
+GET /pods/{id}: HTTP 200, status RUNNING, name openvla7b-spatial-jpeg-off-noise-seed4
+created_epoch: 1796079636
+API_OK

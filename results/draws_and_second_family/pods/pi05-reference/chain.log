@@ -1,0 +1,6 @@
+2026-11-30 22:43:48 chain start pi05-reference pod cc8xdw6ksi2m2b: pi05_libero10_reference
+2026-11-30 22:43:48 start pi05_libero10_reference /workspace/runs/draws_and_second_family/pi05_libero10_reference
+2026-12-01 00:44:37 end pi05_libero10_reference rc=0 episodes=500
+2026-12-01 00:44:38 band check pi05_libero10_reference: inside
+2026-12-01 00:44:38 chain finished pi05-reference pod cc8xdw6ksi2m2b
+2026-12-01 00:47:20 watchdog: chain finished, packing the logs and removing the pod

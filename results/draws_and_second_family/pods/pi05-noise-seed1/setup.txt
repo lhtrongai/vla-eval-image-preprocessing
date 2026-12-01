@@ -1,0 +1,7 @@
+2026-12-01 07:50:02 API_OK, pod 6pi4yawxegd2lg, hard cap 2026-12-01 12:19:03
+2026-12-01 07:50:02 rule: checks passed and the reference lies inside its band
+container disk
+2026-12-01 07:50:03 π0.5 installation in /root/pi05
+2026-12-01 07:53:19 π0.5 checks
+2026-12-01 07:53:58 PI05_GO
+2026-12-01 07:53:58 STARTED

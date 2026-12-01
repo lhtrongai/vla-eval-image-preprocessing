@@ -1,0 +1,3521 @@
+Task suite: libero_spatial
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=1--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 1
+# successes: 1 (100.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=2--success=False--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: False
+# episodes completed so far: 2
+# successes: 1 (50.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=3--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 3
+# successes: 2 (66.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=4--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 4
+# successes: 3 (75.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=5--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 5
+# successes: 4 (80.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=6--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 6
+# successes: 5 (83.3%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=7--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 7
+# successes: 6 (85.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=8--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 8
+# successes: 7 (87.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=9--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 9
+# successes: 8 (88.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=10--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 10
+# successes: 9 (90.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=11--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 11
+# successes: 10 (90.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=12--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 12
+# successes: 11 (91.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=13--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 13
+# successes: 12 (92.3%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=14--success=False--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: False
+# episodes completed so far: 14
+# successes: 12 (85.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=15--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 15
+# successes: 13 (86.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=16--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 16
+# successes: 14 (87.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=17--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 17
+# successes: 15 (88.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=18--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 18
+# successes: 16 (88.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=19--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 19
+# successes: 17 (89.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=20--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 20
+# successes: 18 (90.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=21--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 21
+# successes: 19 (90.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=22--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 22
+# successes: 20 (90.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=23--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 23
+# successes: 21 (91.3%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=24--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 24
+# successes: 22 (91.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=25--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 25
+# successes: 23 (92.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=26--success=False--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: False
+# episodes completed so far: 26
+# successes: 23 (88.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=27--success=False--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: False
+# episodes completed so far: 27
+# successes: 23 (85.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=28--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 28
+# successes: 24 (85.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=29--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 29
+# successes: 25 (86.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=30--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 30
+# successes: 26 (86.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=31--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 31
+# successes: 27 (87.1%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=32--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 32
+# successes: 28 (87.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=33--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 33
+# successes: 29 (87.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=34--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 34
+# successes: 30 (88.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=35--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 35
+# successes: 31 (88.6%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=36--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 36
+# successes: 32 (88.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=37--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 37
+# successes: 33 (89.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=38--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 38
+# successes: 34 (89.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=39--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 39
+# successes: 35 (89.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=40--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 40
+# successes: 36 (90.0%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=41--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 41
+# successes: 37 (90.2%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=42--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 42
+# successes: 38 (90.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=43--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 43
+# successes: 39 (90.7%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=44--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 44
+# successes: 40 (90.9%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=45--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 45
+# successes: 41 (91.1%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=46--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 46
+# successes: 42 (91.3%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=47--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 47
+# successes: 43 (91.5%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=48--success=False--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: False
+# episodes completed so far: 48
+# successes: 43 (89.6%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=49--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 49
+# successes: 44 (89.8%)
+
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=50--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+Success: True
+# episodes completed so far: 50
+# successes: 45 (90.0%)
+Current task success rate: 0.9
+Current total success rate: 0.9
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=51--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 51
+# successes: 46 (90.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=52--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 52
+# successes: 47 (90.4%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=53--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 53
+# successes: 47 (88.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=54--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 54
+# successes: 47 (87.0%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=55--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 55
+# successes: 47 (85.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=56--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 56
+# successes: 48 (85.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=57--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 57
+# successes: 49 (86.0%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=58--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 58
+# successes: 49 (84.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=59--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 59
+# successes: 50 (84.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=60--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 60
+# successes: 51 (85.0%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=61--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 61
+# successes: 52 (85.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=62--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 62
+# successes: 53 (85.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=63--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 63
+# successes: 54 (85.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=64--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 64
+# successes: 55 (85.9%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=65--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 65
+# successes: 56 (86.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=66--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 66
+# successes: 57 (86.4%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=67--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 67
+# successes: 57 (85.1%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=68--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 68
+# successes: 58 (85.3%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=69--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 69
+# successes: 59 (85.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=70--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 70
+# successes: 60 (85.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=71--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 71
+# successes: 61 (85.9%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=72--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 72
+# successes: 62 (86.1%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=73--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 73
+# successes: 63 (86.3%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=74--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 74
+# successes: 64 (86.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=75--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 75
+# successes: 65 (86.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=76--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 76
+# successes: 66 (86.8%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=77--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 77
+# successes: 67 (87.0%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=78--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 78
+# successes: 67 (85.9%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=79--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 79
+# successes: 68 (86.1%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=80--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 80
+# successes: 69 (86.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=81--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 81
+# successes: 70 (86.4%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=82--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 82
+# successes: 71 (86.6%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=83--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 83
+# successes: 72 (86.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=84--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 84
+# successes: 73 (86.9%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=85--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 85
+# successes: 74 (87.1%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=86--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 86
+# successes: 75 (87.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=87--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 87
+# successes: 76 (87.4%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=88--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 88
+# successes: 77 (87.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=89--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 89
+# successes: 77 (86.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=90--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 90
+# successes: 78 (86.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=91--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 91
+# successes: 79 (86.8%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=92--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 92
+# successes: 80 (87.0%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=93--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 93
+# successes: 81 (87.1%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=94--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 94
+# successes: 81 (86.2%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=95--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 95
+# successes: 82 (86.3%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=96--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 96
+# successes: 83 (86.5%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=97--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 97
+# successes: 84 (86.6%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=98--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 98
+# successes: 85 (86.7%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=99--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: True
+# episodes completed so far: 99
+# successes: 86 (86.9%)
+
+Task: pick up the black bowl next to the ramekin and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=100--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+Success: False
+# episodes completed so far: 100
+# successes: 86 (86.0%)
+Current task success rate: 0.82
+Current total success rate: 0.86
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=101--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 101
+# successes: 87 (86.1%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=102--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 102
+# successes: 88 (86.3%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=103--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 103
+# successes: 89 (86.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=104--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 104
+# successes: 90 (86.5%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=105--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 105
+# successes: 91 (86.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=106--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 106
+# successes: 92 (86.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=107--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 107
+# successes: 93 (86.9%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=108--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 108
+# successes: 94 (87.0%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=109--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 109
+# successes: 95 (87.2%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=110--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 110
+# successes: 96 (87.3%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=111--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 111
+# successes: 97 (87.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=112--success=False--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: False
+# episodes completed so far: 112
+# successes: 97 (86.6%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=113--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 113
+# successes: 98 (86.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=114--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 114
+# successes: 99 (86.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=115--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 115
+# successes: 100 (87.0%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=116--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 116
+# successes: 101 (87.1%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=117--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 117
+# successes: 102 (87.2%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=118--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 118
+# successes: 103 (87.3%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=119--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 119
+# successes: 104 (87.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=120--success=False--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: False
+# episodes completed so far: 120
+# successes: 104 (86.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=121--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 121
+# successes: 105 (86.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=122--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 122
+# successes: 106 (86.9%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=123--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 123
+# successes: 107 (87.0%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=124--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 124
+# successes: 108 (87.1%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=125--success=False--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: False
+# episodes completed so far: 125
+# successes: 108 (86.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=126--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 126
+# successes: 109 (86.5%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=127--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 127
+# successes: 110 (86.6%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=128--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 128
+# successes: 111 (86.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=129--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 129
+# successes: 112 (86.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=130--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 130
+# successes: 113 (86.9%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=131--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 131
+# successes: 114 (87.0%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=132--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 132
+# successes: 115 (87.1%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=133--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 133
+# successes: 116 (87.2%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=134--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 134
+# successes: 117 (87.3%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=135--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 135
+# successes: 118 (87.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=136--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 136
+# successes: 119 (87.5%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=137--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 137
+# successes: 120 (87.6%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=138--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 138
+# successes: 121 (87.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=139--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 139
+# successes: 122 (87.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=140--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 140
+# successes: 123 (87.9%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=141--success=False--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: False
+# episodes completed so far: 141
+# successes: 123 (87.2%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=142--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 142
+# successes: 124 (87.3%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=143--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 143
+# successes: 125 (87.4%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=144--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 144
+# successes: 126 (87.5%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=145--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 145
+# successes: 127 (87.6%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=146--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 146
+# successes: 128 (87.7%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=147--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 147
+# successes: 129 (87.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=148--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 148
+# successes: 130 (87.8%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=149--success=False--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: False
+# episodes completed so far: 149
+# successes: 130 (87.2%)
+
+Task: pick up the black bowl from table center and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=150--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+Success: True
+# episodes completed so far: 150
+# successes: 131 (87.3%)
+Current task success rate: 0.9
+Current total success rate: 0.8733333333333333
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=151--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 151
+# successes: 132 (87.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=152--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 152
+# successes: 133 (87.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=153--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 153
+# successes: 134 (87.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=154--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 154
+# successes: 135 (87.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=155--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 155
+# successes: 136 (87.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=156--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 156
+# successes: 137 (87.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=157--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 157
+# successes: 138 (87.9%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=158--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 158
+# successes: 139 (88.0%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=159--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 159
+# successes: 140 (88.1%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=160--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 160
+# successes: 141 (88.1%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=161--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 161
+# successes: 142 (88.2%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=162--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 162
+# successes: 143 (88.3%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=163--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 163
+# successes: 144 (88.3%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=164--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 164
+# successes: 145 (88.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=165--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 165
+# successes: 146 (88.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=166--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 166
+# successes: 147 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=167--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 167
+# successes: 148 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=168--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 168
+# successes: 149 (88.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=169--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 169
+# successes: 150 (88.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=170--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 170
+# successes: 151 (88.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=171--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 171
+# successes: 152 (88.9%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=172--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 172
+# successes: 153 (89.0%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=173--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 173
+# successes: 154 (89.0%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=174--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 174
+# successes: 155 (89.1%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=175--success=False--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: False
+# episodes completed so far: 175
+# successes: 155 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=176--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 176
+# successes: 156 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=177--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 177
+# successes: 157 (88.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=178--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 178
+# successes: 158 (88.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=179--success=False--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: False
+# episodes completed so far: 179
+# successes: 158 (88.3%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=180--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 180
+# successes: 159 (88.3%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=181--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 181
+# successes: 160 (88.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=182--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 182
+# successes: 161 (88.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=183--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 183
+# successes: 162 (88.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=184--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 184
+# successes: 163 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=185--success=False--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: False
+# episodes completed so far: 185
+# successes: 163 (88.1%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=186--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 186
+# successes: 164 (88.2%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=187--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 187
+# successes: 165 (88.2%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=188--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 188
+# successes: 166 (88.3%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=189--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 189
+# successes: 167 (88.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=190--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 190
+# successes: 168 (88.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=191--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 191
+# successes: 169 (88.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=192--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 192
+# successes: 170 (88.5%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=193--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 193
+# successes: 171 (88.6%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=194--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 194
+# successes: 172 (88.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=195--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 195
+# successes: 173 (88.7%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=196--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 196
+# successes: 174 (88.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=197--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 197
+# successes: 175 (88.8%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=198--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 198
+# successes: 176 (88.9%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=199--success=False--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: False
+# episodes completed so far: 199
+# successes: 176 (88.4%)
+
+Task: pick up the black bowl on the cookie box and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=200--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+Success: True
+# episodes completed so far: 200
+# successes: 177 (88.5%)
+Current task success rate: 0.92
+Current total success rate: 0.885
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=201--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 201
+# successes: 178 (88.6%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=202--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 202
+# successes: 178 (88.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=203--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 203
+# successes: 179 (88.2%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=204--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 204
+# successes: 179 (87.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=205--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 205
+# successes: 180 (87.8%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=206--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 206
+# successes: 181 (87.9%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=207--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 207
+# successes: 182 (87.9%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=208--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 208
+# successes: 183 (88.0%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=209--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 209
+# successes: 184 (88.0%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=210--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 210
+# successes: 185 (88.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=211--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 211
+# successes: 185 (87.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=212--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 212
+# successes: 186 (87.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=213--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 213
+# successes: 187 (87.8%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=214--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 214
+# successes: 188 (87.9%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=215--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 215
+# successes: 188 (87.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=216--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 216
+# successes: 189 (87.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=217--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 217
+# successes: 190 (87.6%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=218--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 218
+# successes: 191 (87.6%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=219--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 219
+# successes: 192 (87.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=220--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 220
+# successes: 193 (87.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=221--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 221
+# successes: 193 (87.3%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=222--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 222
+# successes: 194 (87.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=223--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 223
+# successes: 195 (87.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=224--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 224
+# successes: 196 (87.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=225--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 225
+# successes: 196 (87.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=226--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 226
+# successes: 196 (86.7%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=227--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 227
+# successes: 197 (86.8%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=228--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 228
+# successes: 197 (86.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=229--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 229
+# successes: 198 (86.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=230--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 230
+# successes: 199 (86.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=231--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 231
+# successes: 199 (86.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=232--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 232
+# successes: 200 (86.2%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=233--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 233
+# successes: 201 (86.3%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=234--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 234
+# successes: 202 (86.3%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=235--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 235
+# successes: 202 (86.0%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=236--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 236
+# successes: 203 (86.0%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=237--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 237
+# successes: 204 (86.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=238--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 238
+# successes: 205 (86.1%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=239--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 239
+# successes: 205 (85.8%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=240--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 240
+# successes: 206 (85.8%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=241--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 241
+# successes: 207 (85.9%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=242--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 242
+# successes: 208 (86.0%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=243--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 243
+# successes: 208 (85.6%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=244--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: False
+# episodes completed so far: 244
+# successes: 208 (85.2%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=245--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 245
+# successes: 209 (85.3%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=246--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 246
+# successes: 210 (85.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=247--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 247
+# successes: 211 (85.4%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=248--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 248
+# successes: 212 (85.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=249--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 249
+# successes: 213 (85.5%)
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=250--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+Success: True
+# episodes completed so far: 250
+# successes: 214 (85.6%)
+Current task success rate: 0.74
+Current total success rate: 0.856
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=251--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 251
+# successes: 215 (85.7%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=252--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 252
+# successes: 216 (85.7%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=253--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 253
+# successes: 217 (85.8%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=254--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 254
+# successes: 218 (85.8%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=255--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 255
+# successes: 219 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=256--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 256
+# successes: 220 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=257--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 257
+# successes: 221 (86.0%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=258--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 258
+# successes: 222 (86.0%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=259--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 259
+# successes: 223 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=260--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 260
+# successes: 224 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=261--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 261
+# successes: 225 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=262--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 262
+# successes: 226 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=263--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 263
+# successes: 227 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=264--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 264
+# successes: 228 (86.4%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=265--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 265
+# successes: 229 (86.4%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=266--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 266
+# successes: 230 (86.5%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=267--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 267
+# successes: 230 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=268--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 268
+# successes: 231 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=269--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 269
+# successes: 232 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=270--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 270
+# successes: 233 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=271--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 271
+# successes: 234 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=272--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 272
+# successes: 235 (86.4%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=273--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 273
+# successes: 235 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=274--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 274
+# successes: 236 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=275--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 275
+# successes: 237 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=276--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 276
+# successes: 238 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=277--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 277
+# successes: 238 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=278--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 278
+# successes: 238 (85.6%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=279--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 279
+# successes: 239 (85.7%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=280--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 280
+# successes: 240 (85.7%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=281--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 281
+# successes: 241 (85.8%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=282--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 282
+# successes: 242 (85.8%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=283--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 283
+# successes: 243 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=284--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 284
+# successes: 244 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=285--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 285
+# successes: 245 (86.0%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=286--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 286
+# successes: 246 (86.0%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=287--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 287
+# successes: 247 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=288--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 288
+# successes: 248 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=289--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 289
+# successes: 249 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=290--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 290
+# successes: 250 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=291--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 291
+# successes: 251 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=292--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 292
+# successes: 252 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=293--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 293
+# successes: 253 (86.3%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=294--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 294
+# successes: 254 (86.4%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=295--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 295
+# successes: 255 (86.4%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=296--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 296
+# successes: 255 (86.1%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=297--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 297
+# successes: 256 (86.2%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=298--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: False
+# episodes completed so far: 298
+# successes: 256 (85.9%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=299--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 299
+# successes: 257 (86.0%)
+
+Task: pick up the black bowl on the ramekin and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=300--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+Success: True
+# episodes completed so far: 300
+# successes: 258 (86.0%)
+Current task success rate: 0.88
+Current total success rate: 0.86
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=301--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 301
+# successes: 259 (86.0%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=302--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 302
+# successes: 260 (86.1%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=303--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 303
+# successes: 261 (86.1%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=304--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 304
+# successes: 262 (86.2%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=305--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 305
+# successes: 263 (86.2%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=306--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 306
+# successes: 264 (86.3%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=307--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 307
+# successes: 265 (86.3%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=308--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 308
+# successes: 266 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=309--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 309
+# successes: 267 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=310--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 310
+# successes: 268 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=311--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 311
+# successes: 269 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=312--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 312
+# successes: 270 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=313--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 313
+# successes: 271 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=314--success=False--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: False
+# episodes completed so far: 314
+# successes: 271 (86.3%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=315--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 315
+# successes: 272 (86.3%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=316--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 316
+# successes: 273 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=317--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 317
+# successes: 274 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=318--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 318
+# successes: 275 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=319--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 319
+# successes: 276 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=320--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 320
+# successes: 277 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=321--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 321
+# successes: 278 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=322--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 322
+# successes: 279 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=323--success=False--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: False
+# episodes completed so far: 323
+# successes: 279 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=324--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 324
+# successes: 280 (86.4%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=325--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 325
+# successes: 281 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=326--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 326
+# successes: 282 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=327--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 327
+# successes: 283 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=328--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 328
+# successes: 284 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=329--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 329
+# successes: 285 (86.6%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=330--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 330
+# successes: 286 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=331--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 331
+# successes: 287 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=332--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 332
+# successes: 288 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=333--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 333
+# successes: 289 (86.8%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=334--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 334
+# successes: 290 (86.8%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=335--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 335
+# successes: 291 (86.9%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=336--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 336
+# successes: 292 (86.9%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=337--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 337
+# successes: 293 (86.9%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=338--success=False--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: False
+# episodes completed so far: 338
+# successes: 293 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=339--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 339
+# successes: 294 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=340--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 340
+# successes: 295 (86.8%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=341--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 341
+# successes: 296 (86.8%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=342--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 342
+# successes: 297 (86.8%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=343--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 343
+# successes: 298 (86.9%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=344--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 344
+# successes: 299 (86.9%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=345--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 345
+# successes: 300 (87.0%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=346--success=False--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: False
+# episodes completed so far: 346
+# successes: 300 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=347--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 347
+# successes: 301 (86.7%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=348--success=False--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: False
+# episodes completed so far: 348
+# successes: 301 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=349--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 349
+# successes: 302 (86.5%)
+
+Task: pick up the black bowl next to the cookie box and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=350--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+Success: True
+# episodes completed so far: 350
+# successes: 303 (86.6%)
+Current task success rate: 0.9
+Current total success rate: 0.8657142857142858
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=351--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 351
+# successes: 303 (86.3%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=352--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 352
+# successes: 303 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=353--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 353
+# successes: 304 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=354--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 354
+# successes: 305 (86.2%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=355--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 355
+# successes: 306 (86.2%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=356--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 356
+# successes: 307 (86.2%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=357--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 357
+# successes: 308 (86.3%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=358--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 358
+# successes: 309 (86.3%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=359--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 359
+# successes: 310 (86.4%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=360--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 360
+# successes: 310 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=361--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 361
+# successes: 310 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=362--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 362
+# successes: 311 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=363--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 363
+# successes: 312 (86.0%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=364--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 364
+# successes: 312 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=365--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 365
+# successes: 313 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=366--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 366
+# successes: 314 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=367--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 367
+# successes: 315 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=368--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 368
+# successes: 316 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=369--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 369
+# successes: 316 (85.6%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=370--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 370
+# successes: 317 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=371--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 371
+# successes: 318 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=372--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 372
+# successes: 319 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=373--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 373
+# successes: 320 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=374--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 374
+# successes: 320 (85.6%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=375--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 375
+# successes: 321 (85.6%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=376--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 376
+# successes: 322 (85.6%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=377--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 377
+# successes: 323 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=378--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 378
+# successes: 324 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=379--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 379
+# successes: 325 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=380--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 380
+# successes: 326 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=381--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 381
+# successes: 327 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=382--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 382
+# successes: 328 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=383--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 383
+# successes: 329 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=384--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: False
+# episodes completed so far: 384
+# successes: 329 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=385--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 385
+# successes: 330 (85.7%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=386--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 386
+# successes: 331 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=387--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 387
+# successes: 332 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=388--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 388
+# successes: 333 (85.8%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=389--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 389
+# successes: 334 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=390--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 390
+# successes: 335 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=391--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 391
+# successes: 336 (85.9%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=392--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 392
+# successes: 337 (86.0%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=393--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 393
+# successes: 338 (86.0%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=394--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 394
+# successes: 339 (86.0%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=395--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 395
+# successes: 340 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=396--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 396
+# successes: 341 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=397--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 397
+# successes: 342 (86.1%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=398--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 398
+# successes: 343 (86.2%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=399--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 399
+# successes: 344 (86.2%)
+
+Task: pick up the black bowl on the stove and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=400--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+Success: True
+# episodes completed so far: 400
+# successes: 345 (86.2%)
+Current task success rate: 0.84
+Current total success rate: 0.8625
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=401--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 401
+# successes: 346 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=402--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 402
+# successes: 347 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=403--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 403
+# successes: 347 (86.1%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=404--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 404
+# successes: 348 (86.1%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=405--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 405
+# successes: 348 (85.9%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=406--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 406
+# successes: 349 (86.0%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=407--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 407
+# successes: 350 (86.0%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=408--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 408
+# successes: 351 (86.0%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=409--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 409
+# successes: 352 (86.1%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=410--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 410
+# successes: 353 (86.1%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=411--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 411
+# successes: 354 (86.1%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=412--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 412
+# successes: 355 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=413--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 413
+# successes: 356 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=414--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 414
+# successes: 357 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=415--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 415
+# successes: 358 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=416--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 416
+# successes: 359 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=417--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 417
+# successes: 360 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=418--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 418
+# successes: 361 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=419--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 419
+# successes: 362 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=420--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 420
+# successes: 363 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=421--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 421
+# successes: 364 (86.5%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=422--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 422
+# successes: 364 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=423--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 423
+# successes: 365 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=424--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 424
+# successes: 366 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=425--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 425
+# successes: 367 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=426--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 426
+# successes: 367 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=427--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 427
+# successes: 368 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=428--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 428
+# successes: 369 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=429--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 429
+# successes: 370 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=430--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 430
+# successes: 371 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=431--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 431
+# successes: 372 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=432--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 432
+# successes: 373 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=433--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 433
+# successes: 374 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=434--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 434
+# successes: 375 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=435--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 435
+# successes: 375 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=436--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 436
+# successes: 376 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=437--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 437
+# successes: 377 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=438--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 438
+# successes: 378 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=439--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 439
+# successes: 379 (86.3%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=440--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 440
+# successes: 380 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=441--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 441
+# successes: 381 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=442--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 442
+# successes: 382 (86.4%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=443--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 443
+# successes: 382 (86.2%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=444--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 444
+# successes: 382 (86.0%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=445--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 445
+# successes: 382 (85.8%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=446--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 446
+# successes: 383 (85.9%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=447--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: False
+# episodes completed so far: 447
+# successes: 383 (85.7%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=448--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 448
+# successes: 384 (85.7%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=449--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 449
+# successes: 385 (85.7%)
+
+Task: pick up the black bowl next to the plate and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=450--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+Success: True
+# episodes completed so far: 450
+# successes: 386 (85.8%)
+Current task success rate: 0.82
+Current total success rate: 0.8577777777777778
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=451--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 451
+# successes: 387 (85.8%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=452--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 452
+# successes: 388 (85.8%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=453--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 453
+# successes: 388 (85.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=454--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 454
+# successes: 389 (85.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=455--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 455
+# successes: 389 (85.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=456--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 456
+# successes: 390 (85.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=457--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 457
+# successes: 391 (85.6%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=458--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 458
+# successes: 391 (85.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=459--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 459
+# successes: 392 (85.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=460--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 460
+# successes: 393 (85.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=461--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 461
+# successes: 394 (85.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=462--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 462
+# successes: 395 (85.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=463--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 463
+# successes: 395 (85.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=464--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 464
+# successes: 395 (85.1%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=465--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 465
+# successes: 395 (84.9%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=466--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 466
+# successes: 396 (85.0%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=467--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 467
+# successes: 397 (85.0%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=468--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 468
+# successes: 398 (85.0%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=469--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 469
+# successes: 398 (84.9%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=470--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 470
+# successes: 399 (84.9%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=471--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 471
+# successes: 399 (84.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=472--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 472
+# successes: 400 (84.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=473--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 473
+# successes: 401 (84.8%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=474--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 474
+# successes: 402 (84.8%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=475--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 475
+# successes: 402 (84.6%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=476--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 476
+# successes: 403 (84.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=477--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 477
+# successes: 404 (84.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=478--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 478
+# successes: 405 (84.7%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=479--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 479
+# successes: 405 (84.6%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=480--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 480
+# successes: 405 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=481--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 481
+# successes: 406 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=482--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 482
+# successes: 407 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=483--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 483
+# successes: 408 (84.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=484--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 484
+# successes: 409 (84.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=485--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 485
+# successes: 410 (84.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=486--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 486
+# successes: 411 (84.6%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=487--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 487
+# successes: 411 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=488--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 488
+# successes: 412 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=489--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 489
+# successes: 413 (84.5%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=490--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 490
+# successes: 413 (84.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=491--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 491
+# successes: 414 (84.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=492--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: False
+# episodes completed so far: 492
+# successes: 414 (84.1%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=493--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 493
+# successes: 415 (84.2%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=494--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 494
+# successes: 416 (84.2%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=495--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 495
+# successes: 417 (84.2%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=496--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 496
+# successes: 418 (84.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=497--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 497
+# successes: 419 (84.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=498--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 498
+# successes: 420 (84.3%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=499--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 499
+# successes: 421 (84.4%)
+
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_12_01/2026_12_01-06_02_12--episode=500--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+Success: True
+# episodes completed so far: 500
+# successes: 422 (84.4%)
+Current task success rate: 0.72
+Current total success rate: 0.844

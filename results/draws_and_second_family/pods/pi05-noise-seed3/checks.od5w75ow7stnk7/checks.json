@@ -1,0 +1,15 @@
+{
+  "label": "pi05-noise-seed3",
+  "pod_id": "od5w75ow7stnk7",
+  "time": "2026-12-01 15:15:01",
+  "check": 5,
+  "cells": [
+    "pi05_libero10_noise_seed3"
+  ],
+  "pass": true,
+  "why": "identical",
+  "actions_differ": false,
+  "xla_mode": "flags",
+  "reference_pod": "cc8xdw6ksi2m2b",
+  "decision": "PI05_GO"
+}
