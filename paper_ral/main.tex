@@ -3,6 +3,8 @@
 %                conference manuscript (ieeeconf.cls, unchanged from the PaperCept LaTeX page, US letter, 10 pt)
 %   journal.tex  defines \JournalBuild and inputs this file: the IEEEtran journal format of an accepted Letter
 % Both builds are anonymous: no author, no link to any version that names the author, no identifying PDF metadata.
+%   preprint.tex defines \PreprintBuild and inputs this file: the arXiv preprint, author named, public repository links,
+%                and the IEEE notice for a work under review
 \ifdefined\JournalBuild
   \documentclass[letterpaper, 10pt, journal, twoside]{IEEEtran}
 \else
@@ -45,10 +47,17 @@
   \newenvironment{indexterms}{\begin{keywords}}{\end{keywords}}
 \fi
 
+\ifdefined\PreprintBuild
+% Public repositories of the preprint.
+\newcommand{\RepoURL}{\url{https://github.com/lhtrongai/vla-eval-image-preprocessing}}
+\newcommand{\HarnessURL}{\url{https://github.com/lhtrongai/libero-vla-eval}}
+\hypersetup{pdftitle={\PaperTitle}, pdfauthor={Trong Hoang Le}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
+\else
 % Anonymous mirrors of this repository and of the evaluation environment it builds on.
 \newcommand{\RepoURL}{\url{https://anonymous.4open.science/r/vla-eval-image-preprocessing-163F}}
 \newcommand{\HarnessURL}{\url{https://anonymous.4open.science/r/libero-vla-eval-DB53}}
 \hypersetup{pdftitle={\PaperTitle}, pdfauthor={}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
+\fi
 \pdfinfoomitdate=1
 \pdftrailerid{}
 \pdfsuppressptexinfo=-1
@@ -59,7 +68,11 @@
 \else
   \title{\LARGE \bf \PaperTitle}
 \fi
+\ifdefined\PreprintBuild
+\author{Trong Hoang Le\thanks{This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.}\thanks{The author is with FPT University, Ho Chi Minh City, Vietnam (e-mail: lhtrongai@gmail.com).}}
+\else
 \author{Anonymous Authors}
+\fi
 
 \begin{document}
 
