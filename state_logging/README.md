@@ -7,3 +7,5 @@
 `export_traces.py <cell> <file>` reduces the state files of a cell (kept with the run archive, 88 MB) to a small file with the gripper, target and plate positions, finger contacts and actions of every step.
 
 `explore_failures.py` is exploratory and was written after the planned analysis had been read: it asks whether failures lost after the lift come back as successes more often than failures lost before it, on the earlier cells that played no part in that observation, and how the late failures ended.
+
+`rescore.py` is exploratory too: it repeats the 3 cm success test of LIBERO on the logged states and counts the flips for larger radii.
