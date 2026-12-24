@@ -1,0 +1,72 @@
+{
+ "OpenVLA-7B, LIBERO-Spatial": {
+  "episodes": 500,
+  "reference successes": 425,
+  "reference failures": 75,
+  "failures that succeed in an identical rerun": 1,
+  "failures that succeed under a sham change": {
+   "openvla7b_spatial_sham_noise_seed1": 32,
+   "openvla7b_spatial_sham_noise_seed2": 39,
+   "openvla7b_spatial_sham_noise_seed3": 38,
+   "openvla7b_spatial_sham_jpeg_q94": 37
+  },
+  "mean share": 0.487,
+  "ci95 over failed episodes": [
+   0.403,
+   0.57
+  ],
+  "success rate": {
+   "reference": 0.85,
+   "sham change on all episodes": 0.846,
+   "sham change tried only on the failures": 0.923
+  },
+  "share after two failed runs (any two runs, scored in a third)": 0.268,
+  "failures of the reference that fail under every sham change": 22
+ },
+ "OpenVLA-7B, LIBERO-Object": {
+  "episodes": 500,
+  "reference successes": 449,
+  "reference failures": 51,
+  "failures that succeed in an identical rerun": 0,
+  "failures that succeed under a sham change": {
+   "openvla7b_object_sham_noise_seed1": 37,
+   "openvla7b_object_sham_noise_seed2": 32,
+   "openvla7b_object_sham_jpeg_q94": 39
+  },
+  "mean share": 0.706,
+  "ci95 over failed episodes": [
+   0.621,
+   0.791
+  ],
+  "success rate": {
+   "reference": 0.898,
+   "sham change on all episodes": 0.888,
+   "sham change tried only on the failures": 0.97
+  },
+  "share after two failed runs (any two runs, scored in a third)": 0.547,
+  "failures of the reference that fail under every sham change": 4
+ },
+ "pi0.5, LIBERO-10": {
+  "episodes": 500,
+  "reference successes": 456,
+  "reference failures": 44,
+  "failures that succeed in an identical rerun": 1,
+  "failures that succeed under a sham change": {
+   "pi05_libero10_noise_seed1": 18,
+   "pi05_libero10_noise_seed2": 17,
+   "pi05_libero10_noise_seed3": 23
+  },
+  "mean share": 0.439,
+  "ci95 over failed episodes": [
+   0.318,
+   0.561
+  ],
+  "success rate": {
+   "reference": 0.912,
+   "sham change on all episodes": 0.919,
+   "sham change tried only on the failures": 0.951
+  },
+  "share after two failed runs (any two runs, scored in a third)": 0.209,
+  "failures of the reference that fail under every sham change": 17
+ }
+}

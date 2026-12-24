@@ -138,6 +138,7 @@ For OpenVLA-7B, most flips of the mild steps therefore reflect sensitivity to an
 | `scripts/check_image_variants.py` | Pre-run check of the image code against the official step. |
 | `scripts/paired_stats.py` | Paired statistics of every cell against its reference cell. |
 | `scripts/post_lock_checks.py` | Exploratory checks made after the results were fixed. |
+| `scripts/failure_rescue.py` | Exploratory: how many failed episodes succeed under a sham change alone (`results/failure_rescue/summary.json`). |
 | `results/<model>_spatial_<cell>/` | Per-episode records (`episodes.jsonl`) and run metadata (`run_meta.json`) of each cell. The OpenVLA-OFT reference cell holds the logs of the original script instead. |
 | `results/summary.md` | Output of `paired_stats.py` with the reading of the results. |
 | `scripts/exact_bootstrap.py` | Exact percentile bootstrap for 0/1 outcomes (paired and unpaired), used by the analysis and the paper assets. |
