@@ -5,3 +5,5 @@
 `analyze_states.py <reference cell> <changed cell> <output folder>` computes the numbers of the plan from the two cells and also writes one row per pair of episodes (`stages.jsonl`). It was written and tested on made-up cells with known answers before the pod produced any state log.
 
 `export_traces.py <cell> <file>` reduces the state files of a cell (kept with the run archive, 88 MB) to a small file with the gripper, target and plate positions, finger contacts and actions of every step.
+
+`explore_failures.py` is exploratory and was written after the planned analysis had been read: it asks whether failures lost after the lift come back as successes more often than failures lost before it, on the earlier cells that played no part in that observation, and how the late failures ended.
